@@ -385,6 +385,112 @@ textarea { width: 100%; resize: vertical; }
   .actions .btn { flex: 1 1 auto; }
 }
 
+
+/* =====================================================================
+   POP LAYER: vivid gradients, colourful accents and light motion on top
+   of the iOS base above. Remove this block to go back to plain iOS.
+   ===================================================================== */
+:root {
+  --primary: #6d28d9;                 /* violet: white text passes WCAG AA */
+  --tint: rgba(124, 58, 237, 0.12);
+  --grad: linear-gradient(135deg, #6366f1 0%, #a855f7 48%, #ec4899 100%);
+  --grad-warm: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+  --grad-ok: linear-gradient(135deg, #22c55e 0%, #14b8a6 100%);
+  --glow: 0 8px 24px -8px rgba(168, 85, 247, 0.55);
+  --bg: #f5f3ff;
+  --shadow: 0 1px 2px rgba(76, 29, 149, 0.04), 0 6px 20px -10px rgba(76, 29, 149, 0.18);
+}
+:root[data-theme="dark"] { --primary: #a78bfa; --tint: rgba(167, 139, 250, 0.16); --bg: #0c0a1a; --surface: #17142a; --surface-2: #221d3a; --bar-bg: rgba(18, 15, 34, 0.78); --glow: 0 8px 28px -8px rgba(168, 85, 247, 0.7); }
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] { --primary: #a78bfa; --tint: rgba(167, 139, 250, 0.16); --bg: #0c0a1a; --surface: #17142a; --surface-2: #221d3a; --bar-bg: rgba(18, 15, 34, 0.78); --glow: 0 8px 28px -8px rgba(168, 85, 247, 0.7); }
+}
+
+/* soft colour blobs behind everything */
+body {
+  background:
+    radial-gradient(40rem 30rem at 0% -5%, rgba(168, 85, 247, 0.16), transparent 70%),
+    radial-gradient(36rem 28rem at 100% 0%, rgba(236, 72, 153, 0.12), transparent 70%),
+    radial-gradient(40rem 30rem at 50% 110%, rgba(6, 182, 212, 0.10), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* gradient text: brand, large titles, big scores */
+.brand span, main h2, .big-score {
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.big-score span { -webkit-text-fill-color: var(--muted); }
+main h2, .big-score { width: fit-content; max-width: 100%; }
+main h2 { padding-bottom: 0.05em; }
+
+/* buttons */
+.btn.primary { background: var(--grad); color: #fff; box-shadow: var(--glow); }
+.btn.primary:hover { filter: brightness(1.06) saturate(1.1); transform: translateY(-1px); }
+.btn.primary:active { transform: scale(0.98); }
+
+/* cards: gentle entrance and lift */
+.card { transition: transform 0.2s ease, box-shadow 0.2s ease; animation: pop-in 0.45s cubic-bezier(.2, .9, .3, 1.15) both; }
+.grid .card:nth-child(2), .exercise-list .card:nth-child(2), .results .card:nth-child(2) { animation-delay: 0.05s; }
+.grid .card:nth-child(3), .exercise-list .card:nth-child(3), .results .card:nth-child(3) { animation-delay: 0.1s; }
+.grid .card:nth-child(4), .exercise-list .card:nth-child(n+4), .results .card:nth-child(n+4) { animation-delay: 0.15s; }
+@media (hover: hover) { .grid .card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px -14px rgba(76, 29, 149, 0.35); } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+
+/* dashboard: the "Next / In progress" card is the hero */
+.card.next { background: var(--grad); color: #fff; box-shadow: var(--glow); }
+.card.next h3, .card.next .muted { color: rgba(255, 255, 255, 0.82); }
+.card.next .btn { background: rgba(255, 255, 255, 0.2); color: #fff; }
+.card.next .btn.primary { background: #fff; color: #6d28d9; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.3); }
+.stat h3 { display: flex; align-items: center; gap: 0.45rem; }
+.stat h3::before { content: ''; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--dot, #a855f7); }
+.grid .stat:nth-child(1) { --dot: #6366f1; }
+.grid .stat:nth-child(2) h3::before { background: #fff; }
+.grid .stat:nth-child(3) { --dot: #f59e0b; }
+.grid .stat:nth-child(4) { --dot: #ec4899; }
+.progress { height: 10px; }
+.progress .bar { background: var(--grad); }
+.count { background: var(--bad-bg); padding: 0.05rem 0.45rem; border-radius: 99px; font-size: 0.85rem; }
+
+/* plan: every group has its own accent colour */
+.plan-group { --accent: #6366f1; --accent-bg: rgba(99, 102, 241, 0.14); }
+.plan-group:nth-child(5n+2) { --accent: #ec4899; --accent-bg: rgba(236, 72, 153, 0.14); }
+.plan-group:nth-child(5n+3) { --accent: #f59e0b; --accent-bg: rgba(245, 158, 11, 0.16); }
+.plan-group:nth-child(5n+4) { --accent: #10b981; --accent-bg: rgba(16, 185, 129, 0.15); }
+.plan-group:nth-child(5n+5) { --accent: #06b6d4; --accent-bg: rgba(6, 182, 212, 0.15); }
+.plan-group h3 { color: var(--accent); font-weight: 700; }
+.plan-item .num { background: var(--accent-bg); color: var(--accent); font-weight: 700; }
+.plan-item.done .num { background: var(--grad-ok); color: #fff; }
+.plan-item.is-next .num { background: var(--grad); color: #fff; box-shadow: var(--glow); }
+.plan-item.test .num { background: var(--grad-warm); color: #fff; }
+
+/* lesson */
+.stepper li.current .dot { background: var(--grad); }
+.exercise::before { background: var(--tint); color: var(--primary); }
+.option input:checked + span { background: var(--grad); box-shadow: var(--glow); }
+input.gap:focus, textarea:focus { box-shadow: 0 0 0 4px var(--tint); }
+.result.correct::before { background: var(--grad-ok); }
+.result.typo::before { background: var(--grad-warm); }
+.card.end { background:
+    radial-gradient(30rem 16rem at 100% 0%, rgba(236, 72, 153, 0.14), transparent 70%),
+    radial-gradient(30rem 16rem at 0% 100%, rgba(99, 102, 241, 0.14), transparent 70%), var(--surface); }
+.card.end .big-score { font-size: 3.4rem; }
+
+/* tab bar: active tab gets a colourful pill behind the icon */
+@media (max-width: 720px) {
+  .nav a .tab-icon { padding: 0.12rem 0.9rem; width: auto; height: 27px; border-radius: 99px; box-sizing: content-box; transition: background 0.2s; }
+  .nav a.active .tab-icon { background: var(--tint); }
+  .card.end .big-score { font-size: 2.8rem; }
+}
+.toast-success { background: var(--grad-ok); }
+
+@media (prefers-reduced-motion: reduce) { .card { animation: none; } }
+@media print {
+  body { background: #fff; }
+  .brand span, main h2, .big-score { background: none; color: #000; }
+  .card { animation: none; }
+}
+
 /* ---------- print (handbook → PDF) ---------- */
 @media print {
   :root, :root[data-theme] {
