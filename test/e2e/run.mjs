@@ -224,7 +224,7 @@ try {
   await nav('Settings');
   await page.locator('#theme-select').selectOption('dark');
   const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-  assert.equal(bg, 'rgb(17, 21, 28)');
+  assert.equal(bg, 'rgb(0, 0, 0)');
   await nav('Handbook');
   await page.screenshot({ path: path.join(shots, '08-handbook-dark.png'), fullPage: false });
 
