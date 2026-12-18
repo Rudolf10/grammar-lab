@@ -1,0 +1,89 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L25",
+  "title": "Countable and uncountable nouns",
+  "group": "Nouns",
+  "rules": {
+    "uncount": "uncountable nouns: information, equipment, feedback, advice, research, software, packaging, machinery (no a / an, no plural)",
+    "quantity": "quantities: much / many, a little / a few, a piece of / an item of",
+    "agreement": "uncountable noun + singular verb (the information is, the equipment was)",
+    "change": "nouns that change meaning: paper / a paper, experience / an experience, time / a time, work / a work"
+  },
+  "explanation": {
+    "summary": "Many nouns that are countable in Italian are uncountable in English: information, advice, feedback, equipment, software. They have no plural, no a / an, and take a singular verb. To count them, use a piece of / an item of.",
+    "rule": [
+      "Uncountable nouns have no plural and no a / an: information (not informations), equipment, feedback, advice, research, software, packaging, machinery, furniture, luggage, progress, evidence, knowledge.",
+      "To count them use a unit: a piece of information / advice / equipment, an item of equipment, a pallet of packaging, a software package. Or use some: Could you give me some advice?",
+      "With uncountables: much, a little, little, less, a lot of, some, any. With countables: many, a few, few, fewer, a number of. How much packaging? How many boxes?",
+      "Uncountable nouns take a singular verb and singular pronouns: The information you sent is correct. The equipment was installed last week; it works well.",
+      "Some nouns are uncountable with one meaning and countable with another: paper (material) / a paper (an article); experience (knowledge) / an experience (an event); time / a time (an occasion); work (job) / a work (of art)."
+    ],
+    "why": [
+      "English treats these nouns as a mass, like water or sand, not as separate objects. Italian \"le informazioni\", \"i consigli\", \"i feedback\" are plurals, and that is why Italians add -s.",
+      "Informations, equipments, feedbacks, advices and softwares are very common errors in emails from non-native speakers and are immediately noticed.",
+      "In formal English fewer goes with countables (fewer defects) and less with uncountables (less waste)."
+    ],
+    "table": {
+      "caption": "Uncountable nouns at work",
+      "headers": ["Uncountable", "Wrong", "How to count it"],
+      "rows": [
+        ["information", "informations", "a piece of information / some information"],
+        ["feedback", "feedbacks", "some feedback / a comment"],
+        ["equipment", "equipments", "a piece of equipment / a machine"],
+        ["advice", "an advice / advices", "a piece of advice / a tip"],
+        ["software", "softwares", "a software package / a program"],
+        ["packaging", "packagings", "a box / a packaging solution"]
+      ]
+    },
+    "examples": [
+      { "en": "Thank you for the information about the new grade.", "it": "Grazie per le informazioni sul nuovo materiale.", "note": "no plural" },
+      { "en": "The customer gave us some useful feedback on the prototypes.", "it": "Il cliente ci ha dato dei feedback utili sui prototipi.", "note": "some + uncountable" },
+      { "en": "The new equipment was installed in June.", "it": "Le nuove attrezzature sono state installate a giugno.", "note": "singular verb" },
+      { "en": "Can I give you a piece of advice? Always ask for the test method.", "it": "Posso darti un consiglio? Chiedi sempre il metodo di prova.", "note": "a piece of advice" },
+      { "en": "We use less packaging than last year, and fewer pallets.", "it": "Usiamo meno imballo dell'anno scorso, e meno pallet.", "note": "less + uncountable, fewer + plural" },
+      { "en": "How many samples do you need, and how much tape?", "it": "Quanti campioni ti servono, e quanto nastro?", "note": "many / much" },
+      { "en": "She presented a paper on structural adhesives at the conference.", "it": "Ha presentato un articolo sugli adesivi strutturali alla conferenza.", "note": "a paper = an article" }
+    ],
+    "vocabulary": [
+      { "en": "grade", "it": "tipo, qualità (di un materiale)" },
+      { "en": "evidence", "it": "prove, evidenze" },
+      { "en": "progress", "it": "progressi" },
+      { "en": "tip", "it": "consiglio pratico" },
+      { "en": "luggage", "it": "bagagli" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Thank you for the informations.", "right": "Thank you for the information.", "why": "Information is uncountable: no -s." },
+      { "wrong": "We need more feedbacks from the customer.", "right": "We need more feedback from the customer.", "why": "Feedback is uncountable." },
+      { "wrong": "The equipments are old.", "right": "The equipment is old.", "why": "Uncountable: no plural, singular verb." },
+      { "wrong": "Can you give me an advice?", "right": "Can you give me some advice / a piece of advice?", "why": "Advice is uncountable: no a / an." }
+    ],
+    "false_friends": [
+      { "word": "argument", "looks_like_it": "argomento", "actually_means_it": "discussione, litigio", "note": "\"Argomenti della riunione\" = topics / agenda items." },
+      { "word": "notice", "looks_like_it": "notizia", "actually_means_it": "avviso, preavviso", "note": "\"Notizie\" = news (uncountable: the news is good)." }
+    ],
+    "exceptions": [
+      "News is uncountable and singular, although it ends in -s: The news is good.",
+      "Data is often used as uncountable in business English (The data shows...), while science still uses it as a plural (The data show...).",
+      "Some uncountables can be countable when they mean types: two cheeses, three different adhesives, new steels."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "agreement", "prompt": "The information in the old datasheet ___ not correct any more.", "verb": "be", "answers": ["is"], "it": "Le informazioni nella vecchia scheda tecnica non sono più corrette.", "why": "Uncountable noun: singular verb (is).", "why_it": "Nome non numerabile: verbo singolare (is)." },
+    { "type": "gap_fill", "rule": "quantity", "prompt": "We only have ___ stock of the black foam, maybe 20 m².", "verb": "a little / a few", "answers": ["a little"], "it": "Abbiamo solo un po' di scorta della schiuma nera, forse 20 m².", "why": "Stock is uncountable here: a little.", "why_it": "Qui stock è non numerabile: a little." },
+    { "type": "gap_fill", "rule": "uncount", "prompt": "Could you send us some ___ about your recycling process?", "verb": "information", "answers": ["information"], "it": "Potreste mandarci qualche informazione sul vostro processo di riciclo?", "why": "Information is uncountable: no -s.", "why_it": "Information è non numerabile: niente -s." },
+    { "type": "gap_fill", "rule": "agreement", "prompt": "The new testing equipment ___ delivered yesterday.", "verb": "be", "answers": ["was"], "it": "Le nuove attrezzature di prova sono state consegnate ieri.", "why": "Equipment is uncountable: singular verb (was).", "why_it": "Equipment è non numerabile: verbo singolare (was)." },
+    { "type": "multiple_choice", "rule": "uncount", "prompt": "Thank you for your ___ on the first samples.", "options": ["feedback", "feedbacks", "a feedback"], "answer": "feedback", "it": "Grazie per i vostri riscontri sui primi campioni.", "why": "Feedback is uncountable.", "why_it": "Feedback è non numerabile." },
+    { "type": "multiple_choice", "rule": "quantity", "prompt": "How ___ cartons do we need for this order?", "options": ["many", "much", "little"], "answer": "many", "it": "Quanti cartoni ci servono per questo ordine?", "why": "Cartons is countable plural: many.", "why_it": "Cartons è numerabile plurale: many." },
+    { "type": "multiple_choice", "rule": "change", "prompt": "She has a lot of ___ in battery insulation projects.", "options": ["experience", "experiences", "an experience"], "answer": "experience", "it": "Ha molta esperienza in progetti di isolamento per batterie.", "why": "Experience = knowledge: uncountable.", "why_it": "Experience = conoscenza: non numerabile." },
+    { "type": "multiple_choice", "rule": "quantity", "prompt": "Let me give you ___ advice: always ask for the operating temperature.", "options": ["a piece of", "an", "many"], "answer": "a piece of", "it": "Lascia che ti dia un consiglio: chiedi sempre la temperatura di esercizio.", "why": "To count advice: a piece of advice.", "why_it": "Per contare advice: a piece of advice." },
+    { "type": "choose_form", "rule": "quantity", "prompt": "The new layout produces ___ waste than the old one.", "options": ["less", "fewer"], "answer": "less", "it": "Il nuovo layout produce meno sfrido di quello vecchio.", "why": "Waste is uncountable: less.", "why_it": "Waste è non numerabile: less." },
+    { "type": "choose_form", "rule": "change", "prompt": "Visiting the cell factory in Korea was ___ I will never forget.", "options": ["an experience", "experience"], "answer": "an experience", "it": "Visitare la fabbrica di celle in Corea è stata un'esperienza che non dimenticherò mai.", "why": "An experience = an event: countable.", "why_it": "An experience = un evento: numerabile." },
+    { "type": "choose_form", "rule": "uncount", "prompt": "Our ___ is designed to protect the rolls during sea transport.", "options": ["packaging", "packagings"], "answer": "packaging", "it": "Il nostro imballo è progettato per proteggere le bobine durante il trasporto via mare.", "why": "Packaging is uncountable.", "why_it": "Packaging è non numerabile." },
+    { "type": "correct_mistake", "rule": "uncount", "prompt": "We are installing new softwares for production planning.", "answers": ["We are installing new software for production planning."], "it": "Stiamo installando un nuovo software per la pianificazione della produzione.", "why": "Software is uncountable: no -s.", "why_it": "Software è non numerabile: niente -s." },
+    { "type": "correct_mistake", "rule": "agreement", "prompt": "The machinery in hall B are very old.", "answers": ["The machinery in hall B is very old."], "it": "I macchinari nel capannone B sono molto vecchi.", "why": "Machinery is uncountable: singular verb.", "why_it": "Machinery è non numerabile: verbo singolare." },
+    { "type": "correct_mistake", "rule": "change", "prompt": "We need some papers to print the drawings.", "answers": ["We need some paper to print the drawings."], "it": "Ci serve della carta per stampare i disegni.", "why": "Paper as a material is uncountable. Papers = documents or articles.", "why_it": "Paper come materiale è non numerabile. Papers = documenti o articoli." },
+    { "type": "correct_mistake", "rule": "quantity", "prompt": "There were less defects this month than last month.", "answers": ["There were fewer defects this month than last month."], "it": "Questo mese ci sono stati meno difetti del mese scorso.", "why": "Defects is countable plural: fewer.", "why_it": "Defects è numerabile plurale: fewer." },
+    { "type": "gap_fill", "rule": "change", "prompt": "I've called the forwarder three ___ today and nobody answered.", "verb": "time", "answers": ["times"], "it": "Ho chiamato lo spedizioniere tre volte oggi e nessuno ha risposto.", "why": "Time = occasion is countable: three times.", "why_it": "Time = volta è numerabile: three times." }
+  ]
+}

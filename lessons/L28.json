@@ -1,0 +1,363 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L28",
+  "title": "Adjectives and adverbs: order, comparison and position",
+  "group": "Adjectives and adverbs",
+  "rules": {
+    "adjadv": "adjective (describes a noun) vs adverb (describes a verb): good / well, careful / carefully, hard / hardly, fast / fast",
+    "eding": "-ed adjectives (how you feel: interested) vs -ing adjectives (what causes it: interesting); compound adjectives (a 2-mm-thick foam)",
+    "compare": "comparatives and superlatives (thinner, more flexible, the best), as... as, the more... the more",
+    "position": "position of adverbs: frequency adverbs before the main verb and after be; also / only / still in mid position"
+  },
+  "explanation": {
+    "summary": "Adjectives describe nouns (a good tape), adverbs describe verbs and adjectives (it sticks well, extremely thin). English has strict rules for comparatives, for compound adjectives (a two-week delay) and for the position of adverbs like always, also and still.",
+    "rule": [
+      "Adjective + noun, or after be / seem / look / become: The cut is clean. Adverb (often adjective + -ly) with a verb: The machine cuts cleanly. Irregular: good → well, fast → fast, hard → hard. Careful: hardly = almost not (We hardly sold any rolls).",
+      "-ed = how a person feels; -ing = the thing that causes the feeling: I'm interested in the results. The results are interesting. Compound adjectives before a noun: number + singular noun with hyphens: a 2-mm-thick foam, a three-day trial, a 10,000-euro order (not a 2 mm thick foam's / a three-days trial).",
+      "Comparatives: one syllable + -er (thinner, cheaper); two or more syllables more / most (more flexible, the most expensive); -y → -ier (easier). Irregular: good / better / best, bad / worse / worst, far / further. Equality: as thick as, not as cheap as. The + comparative, the + comparative: The thinner the foam, the lower the compression force.",
+      "Frequency adverbs (always, usually, often, sometimes, never) go before the main verb but after be and auxiliaries: We usually ship on Fridays. The parts are always inspected. We have never had this problem. Also, only, still follow the same rule: We also offer die-cutting. We still haven't received the payment (still before a negative auxiliary)."
+    ],
+    "why": [
+      "Italian often uses the adjective form where English needs an adverb (lavora bene = works well, not works good). In English the -ly ending is a strong signal of an adverb.",
+      "Italian puts adverbs after the verb (spediamo sempre il venerdì). English puts frequency adverbs before the main verb: we always ship on Friday.",
+      "Compound adjectives behave like a single adjective, so they never take a plural -s: a 5-year warranty (una garanzia di 5 anni)."
+    ],
+    "table": {
+      "caption": "Comparison",
+      "headers": [
+        "Adjective",
+        "Comparative",
+        "Superlative"
+      ],
+      "rows": [
+        [
+          "thin",
+          "thinner",
+          "the thinnest"
+        ],
+        [
+          "cheap",
+          "cheaper",
+          "the cheapest"
+        ],
+        [
+          "easy",
+          "easier",
+          "the easiest"
+        ],
+        [
+          "flexible",
+          "more flexible",
+          "the most flexible"
+        ],
+        [
+          "good",
+          "better",
+          "the best"
+        ],
+        [
+          "bad",
+          "worse",
+          "the worst"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "This acrylic adhesive performs well at high temperatures.",
+        "it": "Questo adesivo acrilico si comporta bene alle alte temperature.",
+        "note": "well = adverb"
+      },
+      {
+        "en": "Remove the liner carefully to avoid stretching the film.",
+        "it": "Rimuovi il liner con attenzione per evitare di allungare il film.",
+        "note": "adverb -ly"
+      },
+      {
+        "en": "The customer was very interested in our new thermal pad.",
+        "it": "Il cliente era molto interessato al nostro nuovo thermal pad.",
+        "note": "-ed = how you feel"
+      },
+      {
+        "en": "We need a 3-mm-thick EPDM gasket for this enclosure.",
+        "it": "Ci serve una guarnizione in EPDM spessa 3 mm per questo involucro.",
+        "note": "compound adjective"
+      },
+      {
+        "en": "The new foam is softer and more conformable than the old one.",
+        "it": "La nuova schiuma è più morbida e più conformabile di quella vecchia.",
+        "note": "comparatives"
+      },
+      {
+        "en": "The higher the temperature, the faster the adhesive ages.",
+        "it": "Più alta è la temperatura, più velocemente invecchia l'adesivo.",
+        "note": "the... the..."
+      },
+      {
+        "en": "We usually ship within five days, but we have never missed a deadline.",
+        "it": "Di solito spediamo entro cinque giorni, ma non abbiamo mai mancato una scadenza.",
+        "note": "frequency adverbs"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "conformable",
+        "it": "conformabile, che si adatta alle superfici"
+      },
+      {
+        "en": "enclosure",
+        "it": "involucro, contenitore"
+      },
+      {
+        "en": "compression force",
+        "it": "forza di compressione"
+      },
+      {
+        "en": "to age",
+        "it": "invecchiare"
+      },
+      {
+        "en": "warranty",
+        "it": "garanzia"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "The tape sticks very good on steel.",
+        "right": "The tape sticks very well on steel.",
+        "why": "Adverb with a verb: well."
+      },
+      {
+        "wrong": "We ship always on Friday.",
+        "right": "We always ship on Friday.",
+        "why": "Frequency adverb before the main verb."
+      },
+      {
+        "wrong": "We need a 2 mm thick foam's.",
+        "right": "We need a 2-mm-thick foam.",
+        "why": "Compound adjective: hyphens, no plural, no 's."
+      },
+      {
+        "wrong": "This solution is more cheap.",
+        "right": "This solution is cheaper.",
+        "why": "One-syllable adjective: -er."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "sensible",
+        "looks_like_it": "sensibile",
+        "actually_means_it": "ragionevole, sensato",
+        "note": "\"Sensibile\" = sensitive (a pressure-sensitive adhesive)."
+      }
+    ],
+    "exceptions": [
+      "Some adjectives end in -ly and have no adverb: friendly, costly, likely (a costly mistake). Use in a friendly way.",
+      "Late / lately and hard / hardly have different meanings: lately = recently; hardly = almost not.",
+      "Sometimes can also go at the beginning or end of a sentence: Sometimes the liner tears."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "adjadv",
+      "prompt": "Please handle the rolls ___: the edges are easily damaged.",
+      "verb": "careful",
+      "answers": [
+        "carefully"
+      ],
+      "it": "Per favore maneggiate le bobine con cura: i bordi si danneggiano facilmente.",
+      "why": "Describes the verb (handle): adverb carefully.",
+      "why_it": "Descrive il verbo (handle): avverbio carefully."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "compare",
+      "prompt": "Silicone foam is ___ than PU foam, but it works up to 200 °C.",
+      "verb": "expensive",
+      "answers": [
+        "more expensive"
+      ],
+      "it": "La schiuma siliconica è più costosa della schiuma PU, ma funziona fino a 200 °C.",
+      "why": "Three syllables: more expensive.",
+      "why_it": "Tre sillabe: more expensive."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "eding",
+      "prompt": "The results of the ageing test were really ___: no loss of adhesion after 1,000 hours.",
+      "verb": "surprise",
+      "answers": [
+        "surprising"
+      ],
+      "it": "I risultati della prova di invecchiamento sono stati davvero sorprendenti: nessuna perdita di adesione dopo 1.000 ore.",
+      "why": "The thing that causes the feeling: -ing.",
+      "why_it": "La cosa che causa la sensazione: -ing."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "compare",
+      "prompt": "This is ___ quote we have received so far.",
+      "verb": "good",
+      "answers": [
+        "the best"
+      ],
+      "it": "Questa è la migliore offerta che abbiamo ricevuto finora.",
+      "why": "Superlative of good: the best.",
+      "why_it": "Superlativo di good: the best."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "position",
+      "prompt": "We ___ the first article before starting the series.",
+      "options": [
+        "always check",
+        "check always",
+        "always checks"
+      ],
+      "answer": "always check",
+      "it": "Controlliamo sempre il primo campione prima di avviare la serie.",
+      "why": "Frequency adverb before the main verb.",
+      "why_it": "Avverbio di frequenza prima del verbo principale."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "eding",
+      "prompt": "We need a ___ trial on the customer's line.",
+      "options": [
+        "two-week",
+        "two-weeks",
+        "two weeks'"
+      ],
+      "answer": "two-week",
+      "it": "Ci serve una prova di due settimane sulla linea del cliente.",
+      "why": "Compound adjective: number + singular noun with a hyphen.",
+      "why_it": "Aggettivo composto: numero + nome singolare con trattino."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "adjadv",
+      "prompt": "We ___ have any stock left, so we can't ship this week.",
+      "options": [
+        "hardly",
+        "hard",
+        "hardy"
+      ],
+      "answer": "hardly",
+      "it": "Non abbiamo quasi più scorte, quindi non possiamo spedire questa settimana.",
+      "why": "Hardly = almost not.",
+      "why_it": "Hardly = quasi per niente."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "compare",
+      "prompt": "The thinner the adhesive layer, ___ the bond line.",
+      "options": [
+        "the more uniform",
+        "more uniform",
+        "the most uniform"
+      ],
+      "answer": "the more uniform",
+      "it": "Più è sottile lo strato di adesivo, più è uniforme la linea di incollaggio.",
+      "why": "The + comparative, the + comparative.",
+      "why_it": "The + comparativo, the + comparativo."
+    },
+    {
+      "type": "choose_form",
+      "rule": "adjadv",
+      "prompt": "The new slitter works very ___.",
+      "options": [
+        "well",
+        "good"
+      ],
+      "answer": "well",
+      "it": "La nuova taglierina funziona molto bene.",
+      "why": "With a verb (works): adverb well.",
+      "why_it": "Con un verbo (works): avverbio well."
+    },
+    {
+      "type": "choose_form",
+      "rule": "eding",
+      "prompt": "The buyer seemed ___ by the long technical presentation.",
+      "options": [
+        "bored",
+        "boring"
+      ],
+      "answer": "bored",
+      "it": "Il buyer sembrava annoiato dalla lunga presentazione tecnica.",
+      "why": "How the person feels: -ed.",
+      "why_it": "Come si sente la persona: -ed."
+    },
+    {
+      "type": "choose_form",
+      "rule": "position",
+      "prompt": "We ___ the payment for the March invoice.",
+      "options": [
+        "still haven't received",
+        "haven't still received"
+      ],
+      "answer": "still haven't received",
+      "it": "Non abbiamo ancora ricevuto il pagamento della fattura di marzo.",
+      "why": "Still goes before a negative auxiliary.",
+      "why_it": "Still va prima di un ausiliare negativo."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "position",
+      "prompt": "Our parts are inspected always before shipping.",
+      "answers": [
+        "Our parts are always inspected before shipping."
+      ],
+      "it": "I nostri pezzi sono sempre ispezionati prima della spedizione.",
+      "why": "Frequency adverb after be / the auxiliary, before the participle.",
+      "why_it": "Avverbio di frequenza dopo be / l'ausiliare, prima del participio."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "compare",
+      "prompt": "The new liner is more thin than the old one.",
+      "answers": [
+        "The new liner is thinner than the old one."
+      ],
+      "it": "Il nuovo liner è più sottile di quello vecchio.",
+      "why": "One syllable: thinner.",
+      "why_it": "Una sillaba: thinner."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "adjadv",
+      "prompt": "The adhesive bonds strong to aluminium.",
+      "answers": [
+        "The adhesive bonds strongly to aluminium.",
+        "The adhesive bonds strongly to aluminum."
+      ],
+      "it": "L'adesivo aderisce fortemente all'alluminio.",
+      "why": "With a verb: adverb strongly.",
+      "why_it": "Con un verbo: avverbio strongly."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "eding",
+      "prompt": "We offer a 5-years warranty on this product.",
+      "answers": [
+        "We offer a 5-year warranty on this product."
+      ],
+      "it": "Offriamo una garanzia di 5 anni su questo prodotto.",
+      "why": "Compound adjective: singular noun (5-year).",
+      "why_it": "Aggettivo composto: nome al singolare (5-year)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "position",
+      "prompt": "We have ___ a complaint about this tape in ten years.",
+      "verb": "never / have",
+      "answers": [
+        "never had"
+      ],
+      "it": "Non abbiamo mai avuto un reclamo su questo nastro in dieci anni.",
+      "why": "Frequency adverb between the auxiliary and the main verb.",
+      "why_it": "Avverbio di frequenza tra l'ausiliare e il verbo principale."
+    }
+  ]
+}

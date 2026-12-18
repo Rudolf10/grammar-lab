@@ -1,0 +1,85 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L14",
+  "title": "Zero and first conditional",
+  "group": "Conditionals",
+  "rules": {
+    "zero": "zero conditional: if / when + present, present (general truths, material behaviour)",
+    "first": "first conditional: if + present, will / can / should / imperative (real future possibility)",
+    "noif": "no will in the if-clause (if it arrives, not if it will arrive)",
+    "linkers": "unless (= if not), as long as / provided that (= only if), in case (as a precaution)"
+  },
+  "explanation": {
+    "summary": "Zero conditional describes things that are always true (if you heat PE, it melts). First conditional describes a real possibility in the future (if the parts arrive today, we will ship tomorrow). In both, the if-clause uses the present simple, never will.",
+    "rule": [
+      "Zero conditional: if / when + present simple, present simple. If you store acrylic tape above 40 °C, the adhesive flows. When the humidity is high, the liner curls.",
+      "First conditional: if + present simple, will + base form (or can, may, should, imperative). If you send the drawing today, we'll quote by Friday. If you need help, call me.",
+      "No will after if, even when the meaning is future: If the customer confirms (not will confirm) the order, we will start production.",
+      "unless = if not: We won't start unless we receive the PO (= if we don't receive). as long as / provided (that) = only if: We can deliver in two weeks, as long as you confirm today.",
+      "in case = as a precaution, because something might happen: Take a spare roll in case the first one is damaged. It is not the same as if."
+    ],
+    "why": [
+      "In time and condition clauses English uses the present for the future, as in Lesson 8 (when, as soon as, until). The will in the main clause is enough to show the future.",
+      "Zero conditional is very common in datasheets and technical documents, because it describes how a material always behaves.",
+      "Italians often translate \"nel caso in cui\" with in case, but in case means \"per sicurezza, nel caso\": If it rains, we'll stay inside (condition) vs I'll take an umbrella in case it rains (precaution)."
+    ],
+    "table": {
+      "caption": "Zero vs first conditional",
+      "headers": ["Type", "If-clause", "Main clause", "Example"],
+      "rows": [
+        ["Zero", "if / when + present", "present", "If you stretch the film, it loses thickness."],
+        ["First", "if + present", "will / can / imperative", "If the price goes up, we'll inform you."],
+        ["unless", "unless + present (positive)", "will", "We won't ship unless you pay the deposit."],
+        ["in case", "in case + present", "present / will / imperative", "Bring the datasheet in case they ask."]
+      ]
+    },
+    "examples": [
+      { "en": "If you heat polyethylene above 130 °C, it melts.", "it": "Se scaldi il polietilene sopra i 130 °C, fonde.", "note": "zero: always true" },
+      { "en": "When the surface energy is low, standard acrylics don't stick well.", "it": "Quando l'energia superficiale è bassa, gli acrilici standard non aderiscono bene.", "note": "zero with when" },
+      { "en": "If you send us the 3D file, we'll prepare a prototype.", "it": "Se ci mandate il file 3D, prepareremo un prototipo.", "note": "first conditional" },
+      { "en": "If the tooling arrives on Monday, we can start production on Wednesday.", "it": "Se la fustella arriva lunedì, possiamo iniziare la produzione mercoledì.", "note": "no will after if" },
+      { "en": "We won't release the order unless we receive the signed drawing.", "it": "Non rilasceremo l'ordine se non riceviamo il disegno firmato.", "note": "unless = if not" },
+      { "en": "We can keep this price as long as you order at least 5,000 parts.", "it": "Possiamo mantenere questo prezzo a patto che ordiniate almeno 5.000 pezzi.", "note": "as long as = only if" },
+      { "en": "I'll bring some extra samples in case the engineer wants to test them.", "it": "Porterò qualche campione in più nel caso l'ingegnere voglia testarli.", "note": "in case = precaution" }
+    ],
+    "vocabulary": [
+      { "en": "PO (purchase order)", "it": "ordine d'acquisto" },
+      { "en": "to release an order", "it": "rilasciare/lanciare un ordine" },
+      { "en": "deposit", "it": "acconto, anticipo" },
+      { "en": "to curl", "it": "arricciarsi, incurvarsi" },
+      { "en": "provided (that)", "it": "a condizione che" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "If the customer will confirm, we will start.", "right": "If the customer confirms, we will start.", "why": "No will in the if-clause: present simple." },
+      { "wrong": "Unless you don't pay, we won't ship.", "right": "Unless you pay, we won't ship.", "why": "Unless already contains the negative (= if not)." },
+      { "wrong": "In case the price goes up, we will inform you.", "right": "If the price goes up, we will inform you.", "why": "A condition = if. In case = as a precaution." }
+    ],
+    "false_friends": [
+      { "word": "eventual", "looks_like_it": "eventuale", "actually_means_it": "finale, che avverrà alla fine", "note": "\"Eventuali costi\" = any costs / possible costs." }
+    ],
+    "exceptions": [
+      "If you will is possible when will means willingness, in very polite requests: If you will follow me, I'll show you the lab.",
+      "Should can replace if in formal emails: Should you need further information, please contact me (= If you need...).",
+      "In the zero conditional, if and when have almost the same meaning."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "first", "prompt": "If you ___ the order today, we will deliver next Thursday.", "verb": "confirm", "answers": ["confirm"], "it": "Se confermate l'ordine oggi, consegneremo giovedì prossimo.", "why": "If-clause: present simple, even with a future meaning.", "why_it": "Frase con if: present simple, anche con significato futuro." },
+    { "type": "gap_fill", "rule": "first", "prompt": "If the resin price goes up again, we ___ our quotes.", "verb": "have to / update", "answers": ["will have to update", "'ll have to update"], "it": "Se il prezzo della resina aumenta di nuovo, dovremo aggiornare le nostre offerte.", "why": "Main clause of a first conditional: will + base form.", "why_it": "Frase principale del primo condizionale: will + forma base." },
+    { "type": "gap_fill", "rule": "zero", "prompt": "If you ___ silicone tape to an acrylic adhesive, it doesn't stick.", "verb": "apply", "answers": ["apply"], "it": "Se applichi un nastro siliconico su un adesivo acrilico, non attacca.", "why": "Zero conditional (always true): present simple in both clauses.", "why_it": "Condizionale zero (sempre vero): present simple in entrambe le frasi." },
+    { "type": "gap_fill", "rule": "noif", "prompt": "We'll call you as soon as the samples ___ back from the lab.", "verb": "come", "answers": ["come"], "it": "Vi chiameremo appena i campioni tornano dal laboratorio.", "why": "After as soon as / if / when: present simple, not will.", "why_it": "Dopo as soon as / if / when: present simple, non will." },
+    { "type": "multiple_choice", "rule": "zero", "prompt": "When PET film ___ moisture, its dimensions stay almost the same.", "options": ["absorbs", "will absorb", "would absorb"], "answer": "absorbs", "it": "Quando il film PET assorbe umidità, le sue dimensioni restano quasi invariate.", "why": "General truth about a material: present simple.", "why_it": "Verità generale su un materiale: present simple." },
+    { "type": "multiple_choice", "rule": "linkers", "prompt": "We can't start production ___ you approve the first article.", "options": ["unless", "if", "in case"], "answer": "unless", "it": "Non possiamo iniziare la produzione se non approvate il primo campione.", "why": "unless = if not.", "why_it": "unless = se non." },
+    { "type": "multiple_choice", "rule": "linkers", "prompt": "Keep a copy of the CoC ___ the customs office asks for it.", "options": ["in case", "unless", "as long as"], "answer": "in case", "it": "Tieni una copia del CoC nel caso la dogana lo richieda.", "why": "Precaution: in case.", "why_it": "Precauzione: in case." },
+    { "type": "multiple_choice", "rule": "noif", "prompt": "If the truck ___ late, the warehouse will close before unloading.", "options": ["arrives", "will arrive", "arrived"], "answer": "arrives", "it": "Se il camion arriva tardi, il magazzino chiuderà prima dello scarico.", "why": "No will in the if-clause: present simple.", "why_it": "Niente will nella frase con if: present simple." },
+    { "type": "choose_form", "rule": "linkers", "prompt": "You can use this tape outdoors ___ the temperature stays below 90 °C.", "options": ["as long as", "unless"], "answer": "as long as", "it": "Puoi usare questo nastro all'esterno purché la temperatura resti sotto i 90 °C.", "why": "Only if this condition is true: as long as.", "why_it": "Solo se questa condizione è vera: as long as." },
+    { "type": "choose_form", "rule": "first", "prompt": "If you need the technical datasheet, ___ me an email.", "options": ["send", "you will send"], "answer": "send", "it": "Se ti serve la scheda tecnica, mandami un'email.", "why": "First conditional with an imperative in the main clause.", "why_it": "Primo condizionale con l'imperativo nella frase principale." },
+    { "type": "choose_form", "rule": "zero", "prompt": "If the liner ___ too much, the parts fall off the sheet.", "options": ["curls", "would curl"], "answer": "curls", "it": "Se il liner si arriccia troppo, i pezzi cadono dal foglio.", "why": "Zero conditional: present simple.", "why_it": "Condizionale zero: present simple." },
+    { "type": "correct_mistake", "rule": "noif", "prompt": "If the customer will accept the price, we will order the material.", "answers": ["If the customer accepts the price, we will order the material.", "If the customer accepts the price, we'll order the material."], "it": "Se il cliente accetta il prezzo, ordineremo il materiale.", "why": "No will after if: accepts.", "why_it": "Niente will dopo if: accepts." },
+    { "type": "correct_mistake", "rule": "linkers", "prompt": "Unless you don't send the PO, we can't book the slot.", "answers": ["Unless you send the PO, we can't book the slot.", "If you don't send the PO, we can't book the slot."], "it": "Se non mandate l'ordine, non possiamo prenotare lo slot.", "why": "Unless already means if not: no double negative.", "why_it": "Unless significa già se non: niente doppia negazione." },
+    { "type": "correct_mistake", "rule": "first", "prompt": "If you order 10,000 parts, we give you a 5% discount next month.", "answers": ["If you order 10,000 parts, we will give you a 5% discount next month.", "If you order 10,000 parts, we'll give you a 5% discount next month."], "it": "Se ordinate 10.000 pezzi, il mese prossimo vi daremo uno sconto del 5%.", "why": "A future result: will + base form in the main clause.", "why_it": "Risultato futuro: will + forma base nella frase principale." },
+    { "type": "correct_mistake", "rule": "zero", "prompt": "If you will bend the foam too much, it cracks.", "answers": ["If you bend the foam too much, it cracks."], "it": "Se pieghi troppo la schiuma, si crepa.", "why": "Zero conditional: present simple in the if-clause.", "why_it": "Condizionale zero: present simple nella frase con if." },
+    { "type": "gap_fill", "rule": "linkers", "prompt": "We'll keep the price fixed ___ you order before the end of the month.", "verb": "only if", "answers": ["provided", "provided that", "as long as"], "it": "Manterremo il prezzo fisso a condizione che ordiniate entro fine mese.", "why": "Only if: provided (that) / as long as.", "why_it": "Solo se: provided (that) / as long as." }
+  ]
+}

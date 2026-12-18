@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L21",
+  "title": "Gerund vs infinitive",
+  "group": "Verb patterns",
+  "rules": {
+    "ing": "verb + -ing: avoid, consider, suggest, finish, keep, mind, involve, recommend",
+    "to": "verb + to + base form: agree, decide, expect, manage, plan, need, offer, aim",
+    "prep": "preposition + -ing, including look forward to / be used to / object to",
+    "purpose": "adjective + to and purpose: to / in order to + base form (not for + base form)"
+  },
+  "explanation": {
+    "summary": "When one verb follows another, the second is either -ing (gerund) or to + base form (infinitive). It depends on the first verb, so the patterns must be learned. After any preposition, the verb is always -ing.",
+    "rule": [
+      "Verb + -ing: avoid, consider, suggest, finish, keep, mind, involve, recommend, delay, postpone, risk. We should avoid using solvents. Would you mind sending it again?",
+      "Verb + to: agree, decide, expect, manage, plan, need, offer, aim, hope, promise, refuse, fail, tend. We decided to change supplier. The tape failed to pass the test.",
+      "After a preposition (of, in, on, about, for, without, before, after, by): -ing. Thank you for sending the samples. We are interested in testing your foam. Careful: in look forward to, be used to, object to, to is a preposition: I look forward to hearing from you.",
+      "Purpose (why?): to / in order to + base form. We use a primer to improve adhesion. Not: for improve. Adjectives + to: easy to apply, difficult to remove, ready to ship."
+    ],
+    "why": [
+      "Italian uses the infinitive almost everywhere (evitare di usare, grazie per aver inviato), so Italians tend to use to everywhere. English splits verbs into two families.",
+      "A useful tendency (not a rule): -ing often refers to the action itself or something already happening; to often looks forward to a future result (decide, plan, hope, expect).",
+      "\"Per + infinito\" (scopo) = to, not for. For + -ing is used only to describe the function of an object: a knife for cutting foam."
+    ],
+    "table": {
+      "caption": "Common patterns",
+      "headers": ["+ -ing", "+ to + base form", "preposition + -ing"],
+      "rows": [
+        ["avoid using", "decide to use", "thank you for using"],
+        ["consider changing", "plan to change", "interested in changing"],
+        ["finish testing", "manage to test", "before testing"],
+        ["suggest reducing", "agree to reduce", "look forward to reducing"],
+        ["keep checking", "need to check", "without checking"]
+      ]
+    },
+    "examples": [
+      { "en": "We should avoid touching the adhesive with bare hands.", "it": "Dovremmo evitare di toccare l'adesivo a mani nude.", "note": "avoid + -ing" },
+      { "en": "The customer is considering switching to a thinner foam.", "it": "Il cliente sta valutando di passare a una schiuma più sottile.", "note": "consider + -ing" },
+      { "en": "We managed to reduce the scrap rate by 3%.", "it": "Siamo riusciti a ridurre lo scarto del 3%.", "note": "manage + to" },
+      { "en": "They have agreed to share the tooling cost.", "it": "Hanno accettato di condividere il costo dell'attrezzatura.", "note": "agree + to" },
+      { "en": "Thank you for sending the drawings so quickly.", "it": "Grazie per aver inviato i disegni così velocemente.", "note": "preposition + -ing" },
+      { "en": "I look forward to receiving your feedback.", "it": "Attendo con piacere il vostro riscontro.", "note": "look forward to + -ing" },
+      { "en": "We use a corona treatment to increase the surface energy.", "it": "Usiamo un trattamento corona per aumentare l'energia superficiale.", "note": "purpose: to" }
+    ],
+    "vocabulary": [
+      { "en": "scrap rate", "it": "percentuale di scarto" },
+      { "en": "bare hands", "it": "mani nude" },
+      { "en": "to switch to", "it": "passare a" },
+      { "en": "feedback", "it": "riscontro, opinione" },
+      { "en": "to share a cost", "it": "dividere un costo" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "I look forward to hear from you.", "right": "I look forward to hearing from you.", "why": "To is a preposition here: -ing." },
+      { "wrong": "We use a primer for improve adhesion.", "right": "We use a primer to improve adhesion.", "why": "Purpose: to + base form." },
+      { "wrong": "We should avoid to use solvents.", "right": "We should avoid using solvents.", "why": "avoid + -ing." },
+      { "wrong": "Thank you for send the quote.", "right": "Thank you for sending the quote.", "why": "After a preposition: -ing." }
+    ],
+    "false_friends": [
+      { "word": "to consider", "looks_like_it": "considerare (= ritenere)", "actually_means_it": "anche: valutare, prendere in considerazione", "note": "We are considering a new supplier = stiamo valutando un nuovo fornitore." }
+    ],
+    "exceptions": [
+      "Some verbs take both with the same meaning: start, begin, continue, like, love, prefer (It started raining / to rain).",
+      "Some verbs change meaning with -ing or to (stop, remember, forget, try): see Lesson 22.",
+      "Recommend can also take that + base form: We recommend that you store the rolls horizontally."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "ing", "prompt": "Have you finished ___ the peel tests?", "verb": "run", "answers": ["running"], "it": "Hai finito di fare le prove di pelatura?", "why": "finish + -ing.", "why_it": "finish + -ing." },
+    { "type": "gap_fill", "rule": "to", "prompt": "We expect ___ the new slitter in March.", "verb": "install", "answers": ["to install"], "it": "Prevediamo di installare la nuova taglierina a marzo.", "why": "expect + to + base form.", "why_it": "expect + to + forma base." },
+    { "type": "gap_fill", "rule": "prep", "prompt": "We are interested in ___ your conductive foam in our modules.", "verb": "test", "answers": ["testing"], "it": "Siamo interessati a testare la vostra schiuma conduttiva nei nostri moduli.", "why": "After a preposition (in): -ing.", "why_it": "Dopo una preposizione (in): -ing." },
+    { "type": "gap_fill", "rule": "purpose", "prompt": "We add a PET carrier ___ the tape more stable during die-cutting.", "verb": "make", "answers": ["to make", "in order to make"], "it": "Aggiungiamo un supporto in PET per rendere il nastro più stabile durante la fustellatura.", "why": "Purpose: to / in order to + base form.", "why_it": "Scopo: to / in order to + forma base." },
+    { "type": "multiple_choice", "rule": "ing", "prompt": "Would you mind ___ the invoice again? I can't find it.", "options": ["sending", "to send", "send"], "answer": "sending", "it": "Le dispiacerebbe mandare di nuovo la fattura? Non la trovo.", "why": "mind + -ing.", "why_it": "mind + -ing." },
+    { "type": "multiple_choice", "rule": "to", "prompt": "The parts failed ___ the salt spray test.", "options": ["to pass", "passing", "pass"], "answer": "to pass", "it": "I pezzi non hanno superato la prova in nebbia salina.", "why": "fail + to + base form.", "why_it": "fail + to + forma base." },
+    { "type": "multiple_choice", "rule": "prep", "prompt": "We look forward to ___ with you on this project.", "options": ["working", "work", "be working"], "answer": "working", "it": "Non vediamo l'ora di lavorare con voi su questo progetto.", "why": "look forward to + -ing (to is a preposition).", "why_it": "look forward to + -ing (to è una preposizione)." },
+    { "type": "multiple_choice", "rule": "purpose", "prompt": "This liner is easy ___, even with gloves.", "options": ["to remove", "removing", "for remove"], "answer": "to remove", "it": "Questo liner è facile da rimuovere, anche con i guanti.", "why": "Adjective + to + base form: easy to remove.", "why_it": "Aggettivo + to + forma base: easy to remove." },
+    { "type": "choose_form", "rule": "ing", "prompt": "The project involves ___ a new adhesive for battery covers.", "options": ["developing", "to develop"], "answer": "developing", "it": "Il progetto prevede lo sviluppo di un nuovo adesivo per coperchi di batterie.", "why": "involve + -ing.", "why_it": "involve + -ing." },
+    { "type": "choose_form", "rule": "to", "prompt": "We aim ___ the scrap rate below 2% next year.", "options": ["to keep", "keeping"], "answer": "to keep", "it": "Puntiamo a mantenere lo scarto sotto il 2% l'anno prossimo.", "why": "aim + to + base form.", "why_it": "aim + to + forma base." },
+    { "type": "choose_form", "rule": "prep", "prompt": "Don't apply the tape without ___ the surface first.", "options": ["cleaning", "to clean"], "answer": "cleaning", "it": "Non applicare il nastro senza prima pulire la superficie.", "why": "After without: -ing.", "why_it": "Dopo without: -ing." },
+    { "type": "correct_mistake", "rule": "ing", "prompt": "The supplier suggested to postpone the trial.", "answers": ["The supplier suggested postponing the trial."], "it": "Il fornitore ha suggerito di rimandare la prova.", "why": "suggest + -ing.", "why_it": "suggest + -ing." },
+    { "type": "correct_mistake", "rule": "to", "prompt": "We decided changing the packaging.", "answers": ["We decided to change the packaging."], "it": "Abbiamo deciso di cambiare l'imballo.", "why": "decide + to + base form.", "why_it": "decide + to + forma base." },
+    { "type": "correct_mistake", "rule": "prep", "prompt": "I look forward to meet you at the fair.", "answers": ["I look forward to meeting you at the fair."], "it": "Non vedo l'ora di incontrarla in fiera.", "why": "look forward to + -ing.", "why_it": "look forward to + -ing." },
+    { "type": "correct_mistake", "rule": "purpose", "prompt": "I'm calling for confirm the delivery date.", "answers": ["I'm calling to confirm the delivery date.", "I'm calling in order to confirm the delivery date."], "it": "Chiamo per confermare la data di consegna.", "why": "Purpose: to + base form, not for.", "why_it": "Scopo: to + forma base, non for." },
+    { "type": "gap_fill", "rule": "ing", "prompt": "If the line keeps ___, call maintenance.", "verb": "stop", "answers": ["stopping"], "it": "Se la linea continua a fermarsi, chiama la manutenzione.", "why": "keep + -ing (= continue).", "why_it": "keep + -ing (= continuare)." }
+  ]
+}

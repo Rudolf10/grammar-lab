@@ -1,0 +1,85 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L05",
+  "title": "Present perfect simple vs continuous, for and since",
+  "group": "Tenses",
+  "rules": {
+    "forsince": "for + period, since + starting point",
+    "duration": "present perfect (not present simple) for situations that continue up to now",
+    "ppc": "present perfect continuous for an activity going on up to now (duration, effort)",
+    "result": "present perfect simple for results and quantities (how many, how much)"
+  },
+  "explanation": {
+    "summary": "For something that started in the past and is still true now, English uses the present perfect (I have worked here for 5 years), not the present like Italian (\"lavoro qui da 5 anni\"). Use for + a period, since + a starting point.",
+    "rule": [
+      "for + period of time: for six hours, for three years, for a long time. since + point in time: since 2019, since Monday, since 6 a.m., since we started the project.",
+      "Present perfect simple (have worked, have known) for states and situations that continue up to now: We have known this supplier for ten years. State verbs (know, have, be, need) always take the simple form.",
+      "Present perfect continuous (have been + -ing) for an activity that has been going on up to now, often to stress the duration or the effort: The operators have been working since 6 a.m.",
+      "Present perfect simple for results and quantities completed so far: We have die-cut 12,000 parts (how many). I have read the whole datasheet (finished result).",
+      "How long...? asks about duration: How long have you been waiting? How long have you worked here?"
+    ],
+    "why": [
+      "Italian uses the present (\"lavoro qui da\", \"aspetto da due ore\") because the situation is still true now. English looks at the whole period from the start to now, so it uses a perfect tense: have worked, have been waiting.",
+      "Simple or continuous? Continuous = the activity itself, still in progress or just stopped, often with visible effects (tired eyes, dirty hands). Simple = the result or the number achieved.",
+      "\"Da\" has two translations: for (how long: da tre giorni = for three days) and since (from when: da lunedì = since Monday). If you can count it, it is for."
+    ],
+    "table": {
+      "caption": "Up to now",
+      "headers": ["", "Form", "Example"],
+      "rows": [
+        ["State / situation", "have + past participle", "We have known them for ten years."],
+        ["Activity, duration", "have been + -ing", "We have been testing the tape since Monday."],
+        ["Result, quantity", "have + past participle", "We have tested 40 samples so far."],
+        ["for", "+ period", "for three days, for a long time"],
+        ["since", "+ starting point", "since Monday, since 2019, since we met"]
+      ]
+    },
+    "examples": [
+      { "en": "I have worked in the technical office for seven years.", "it": "Lavoro nell'ufficio tecnico da sette anni.", "note": "situation up to now" },
+      { "en": "We have supplied this customer since 2015.", "it": "Forniamo questo cliente dal 2015.", "note": "since + starting point" },
+      { "en": "The line has been running for six hours without a stop.", "it": "La linea gira da sei ore senza fermarsi.", "note": "activity, duration" },
+      { "en": "So far we have die-cut 12,000 of the 20,000 parts.", "it": "Finora abbiamo fustellato 12.000 dei 20.000 pezzi.", "note": "quantity: simple" },
+      { "en": "How long have you been waiting for the material?", "it": "Da quanto tempo state aspettando il materiale?", "note": "How long + continuous" },
+      { "en": "The machine has been down for three days.", "it": "La macchina è ferma da tre giorni.", "note": "be down: state" },
+      { "en": "My eyes are tired: I have been looking at drawings all day.", "it": "Ho gli occhi stanchi: guardo disegni da tutto il giorno.", "note": "visible effect of the activity" }
+    ],
+    "vocabulary": [
+      { "en": "to be down (machine)", "it": "essere fermo, in avaria" },
+      { "en": "roller", "it": "rullo" },
+      { "en": "so far", "it": "finora" },
+      { "en": "to supply", "it": "fornire" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "I work here since 2018.", "right": "I have worked here since 2018.", "why": "Situation still true now with since: present perfect." },
+      { "wrong": "The machine has been down since three days.", "right": "The machine has been down for three days.", "why": "Three days is a period: for." },
+      { "wrong": "How long are you working in the technical office?", "right": "How long have you worked in the technical office?", "why": "How long + present perfect (simple or continuous)." },
+      { "wrong": "We have been shipping five deliveries this week.", "right": "We have shipped five deliveries this week.", "why": "A number of completed actions: present perfect simple." }
+    ],
+    "false_friends": [
+      { "word": "since", "looks_like_it": "sin(o)", "actually_means_it": "da (un momento) / poiché", "note": "since also means \"poiché\": Since the parts are urgent, we ship by air." }
+    ],
+    "exceptions": [
+      "With live and work, simple and continuous mean almost the same: I have worked / have been working here for 7 years.",
+      "State verbs never use the continuous: We have known them for years (not have been knowing)."
+    ]
+  },
+  "exercises": [
+    { "type": "multiple_choice", "rule": "forsince", "prompt": "We have supplied this customer ___ 2015.", "options": ["for", "since", "from"], "answer": "since", "it": "Forniamo questo cliente dal 2015.", "why": "2015 is a starting point: since.", "why_it": "2015 è un punto di partenza: since." },
+    { "type": "multiple_choice", "rule": "forsince", "prompt": "The line has been running ___ six hours without a stop.", "options": ["since", "for", "during"], "answer": "for", "it": "La linea gira da sei ore senza fermarsi.", "why": "six hours is a period: for.", "why_it": "sei ore è un periodo: for." },
+    { "type": "choose_form", "rule": "forsince", "prompt": "I've known Marco ___ we started the EV project.", "options": ["since", "for"], "answer": "since", "it": "Conosco Marco da quando abbiamo iniziato il progetto EV.", "why": "\"we started the EV project\" is a starting point (from when): since.", "why_it": "\"we started the EV project\" è un punto di partenza (da quando): since." },
+    { "type": "gap_fill", "rule": "duration", "prompt": "I ___ in this company for seven years.", "verb": "work", "answers": ["have worked", "'ve worked", "have been working", "'ve been working"], "it": "Lavoro in questa azienda da sette anni.", "why": "A situation from the past up to now: present perfect, not the present simple as in Italian. With work, simple and continuous are both fine.", "why_it": "Una situazione dal passato fino ad ora: present perfect, non il presente come in italiano. Con work vanno bene sia simple sia continuous." },
+    { "type": "gap_fill", "rule": "ppc", "prompt": "The operators ___ since 6 a.m., so they need a break.", "verb": "work", "answers": ["have been working", "'ve been working"], "it": "Gli operatori lavorano dalle 6, quindi hanno bisogno di una pausa.", "why": "An activity going on up to now, with a visible effect (they are tired): present perfect continuous.", "why_it": "Un'attività in corso fino ad ora, con un effetto visibile (sono stanchi): present perfect continuous." },
+    { "type": "gap_fill", "rule": "result", "prompt": "So far we ___ 12,000 parts of the 20,000 ordered.", "verb": "die-cut", "answers": ["have die-cut", "'ve die-cut"], "it": "Finora abbiamo fustellato 12.000 dei 20.000 pezzi ordinati.", "why": "A quantity completed so far: present perfect simple. die-cut is irregular like cut (die-cut → die-cut).", "why_it": "Una quantità completata finora: present perfect simple. die-cut è irregolare come cut (die-cut → die-cut)." },
+    { "type": "multiple_choice", "rule": "ppc", "prompt": "How long ___ waiting for the material?", "options": ["have you been", "are you", "do you"], "answer": "have you been", "it": "Da quanto tempo stai aspettando il materiale?", "why": "How long + an activity up to now: present perfect continuous.", "why_it": "How long + un'attività fino ad ora: present perfect continuous." },
+    { "type": "gap_fill", "rule": "duration", "prompt": "We ___ this supplier for more than ten years.", "verb": "know", "answers": ["have known", "'ve known"], "it": "Conosciamo questo fornitore da più di dieci anni.", "why": "know is a state verb: present perfect simple, never continuous.", "why_it": "know è uno state verb: present perfect simple, mai continuous." },
+    { "type": "gap_fill", "rule": "result", "prompt": "So far today the lab ___ three peel tests.", "verb": "carry out", "answers": ["has carried out", "'s carried out"], "it": "Finora oggi il laboratorio ha eseguito tre peel test.", "why": "A number of completed tests (three): present perfect simple.", "why_it": "Un numero di test completati (tre): present perfect simple." },
+    { "type": "choose_form", "rule": "result", "prompt": "I ___ the whole datasheet: there's no information on shelf life.", "options": ["have read", "have been reading"], "answer": "have read", "it": "Ho letto tutta la scheda tecnica: non ci sono informazioni sulla shelf life.", "why": "The reading is complete (the whole datasheet) and the result matters: present perfect simple.", "why_it": "La lettura è completa (tutta la scheda) e conta il risultato: present perfect simple." },
+    { "type": "choose_form", "rule": "ppc", "prompt": "My eyes are tired: I ___ at drawings all day.", "options": ["have been looking", "have looked"], "answer": "have been looking", "it": "Ho gli occhi stanchi: guardo disegni da tutto il giorno.", "why": "Long activity with a visible effect (tired eyes): present perfect continuous.", "why_it": "Attività lunga con un effetto visibile (occhi stanchi): present perfect continuous." },
+    { "type": "multiple_choice", "rule": "ppc", "prompt": "The customer ___ for the samples for two weeks, and they still haven't arrived.", "options": ["has been waiting", "is waiting", "waits"], "answer": "has been waiting", "it": "Il cliente aspetta i campioni da due settimane e non sono ancora arrivati.", "why": "for two weeks up to now: present perfect continuous (not the present, as in Italian).", "why_it": "for two weeks fino ad ora: present perfect continuous (non il presente, come in italiano)." },
+    { "type": "correct_mistake", "rule": "duration", "prompt": "We use this acrylic adhesive since 2018.", "answers": ["We have used this acrylic adhesive since 2018.", "We've used this acrylic adhesive since 2018.", "We have been using this acrylic adhesive since 2018.", "We've been using this acrylic adhesive since 2018."], "it": "Usiamo questo adesivo acrilico dal 2018.", "why": "since + a situation continuing up to now: present perfect, not present simple.", "why_it": "since + una situazione che continua fino ad ora: present perfect, non present simple." },
+    { "type": "correct_mistake", "rule": "forsince", "prompt": "The machine has been down since three days.", "answers": ["The machine has been down for three days."], "it": "La macchina è ferma da tre giorni.", "why": "three days is a period: for, not since.", "why_it": "tre giorni è un periodo: for, non since." },
+    { "type": "correct_mistake", "rule": "result", "prompt": "We have been shipping five deliveries this week.", "answers": ["We have shipped five deliveries this week.", "We've shipped five deliveries this week."], "it": "Questa settimana abbiamo spedito cinque consegne.", "why": "A number of completed actions (five deliveries): present perfect simple.", "why_it": "Un numero di azioni completate (cinque consegne): present perfect simple." },
+    { "type": "correct_mistake", "rule": "duration", "prompt": "How long are you working in the technical office?", "answers": ["How long have you worked in the technical office?", "How long have you been working in the technical office?"], "it": "Da quanto tempo lavori nell'ufficio tecnico?", "why": "How long + a period up to now: present perfect (simple or continuous), not present continuous.", "why_it": "How long + un periodo fino ad ora: present perfect (simple o continuous), non present continuous." }
+  ]
+}

@@ -1,6 +1,5 @@
-// Checks on Claude's output beyond what the JSON schema can express.
-// Structured outputs guarantee the shape; these checks guarantee the items are usable
-// (a gap exists, the correct option is among the options, ...). Broken items are dropped.
+// Checks that an exercise is usable (a gap exists, the correct option is among the options,
+// the sentence to correct differs from the correction, ...) and tidies it up.
 
 import { normalize } from './grading.js';
 import { slugify } from './tracker.js';
@@ -58,7 +57,7 @@ export function sanitizeItem(raw) {
 export function sanitizeItems(items, { prefix, count }) {
   const clean = items.map(sanitizeItem).filter(Boolean).slice(0, count ?? items.length);
   if (!clean.length) {
-    const err = new Error('Claude returned no usable exercises. Please try again.');
+    const err = new Error('No usable exercises.');
     err.status = 502;
     throw err;
   }

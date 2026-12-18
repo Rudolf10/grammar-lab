@@ -2,10 +2,9 @@
 //
 // Strategy:
 //  - multiple_choice / choose_form: always graded locally (the answer is one of the options).
-//  - gap_fill / correct_mistake: graded locally when the answer matches an accepted
-//    answer after normalisation. Otherwise the item is "pending" and is sent to Claude,
-//    which decides between correct (valid alternative), typo (flagged but accepted) and wrong.
-//  - If Claude is not reachable, `fallbackVerdict` applies a conservative local heuristic.
+//  - gap_fill / correct_mistake: correct when the answer matches an accepted answer after
+//    normalisation (case, spaces, contractions, final full stop). Otherwise the item is
+//    "pending" and `fallbackVerdict` decides: typo (accepted, flagged) or wrong.
 
 export const CHOICE_TYPES = new Set(['multiple_choice', 'choose_form']);
 export const TEXT_TYPES = new Set(['gap_fill', 'correct_mistake']);
@@ -90,7 +89,7 @@ function typoBudget(length) {
 }
 
 /**
- * Conservative local typo detection, used only when Claude cannot adjudicate.
+ * Conservative typo detection: small spelling slips are typos, different word forms are not.
  * Returns the accepted answer the user probably meant, or null.
  */
 export function findTypoMatch(userAnswer, acceptedAnswers) {
@@ -149,7 +148,7 @@ export function gradeItemLocally(item, userAnswer) {
   return { ...base, verdict: 'pending' };
 }
 
-/** Local decision for a pending item when Claude is unavailable. */
+/** Decision for a typed answer that did not match exactly: typo or wrong. */
 export function fallbackVerdict(result, item) {
   const typoOf = findTypoMatch(result.userAnswer, item.answers);
   if (typoOf) {

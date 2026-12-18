@@ -1,0 +1,82 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L06",
+  "title": "Past continuous and past perfect",
+  "group": "Tenses",
+  "rules": {
+    "background": "past continuous for a background action interrupted by an event (was doing ... when ... happened)",
+    "while": "while + past continuous for an action in progress",
+    "pastperf": "past perfect (had + past participle) for the earlier of two past actions",
+    "by": "past perfect with by the time / already / before"
+  },
+  "explanation": {
+    "summary": "When you tell a past story (a complaint, a non-conformity), use the past continuous for the background, the past simple for the events, and the past perfect for things that happened even earlier.",
+    "rule": [
+      "Past continuous: was / were + -ing. An action in progress at a moment in the past, often interrupted by a shorter event in the past simple: We were packing the parts when the alarm went off.",
+      "while + past continuous: While the lab was testing the samples, I wrote the report. Two long actions at the same time: While I was preparing the quote, my colleague was checking the stock.",
+      "Past perfect: had + past participle (had shipped, had left). It goes one step further back: an action completed before another past action. When the customer called to cancel, the truck had already left.",
+      "Typical words with the past perfect: already, by the time, before, after, when (= after), because (for the cause in a past story)."
+    ],
+    "why": [
+      "Think of a timeline. The past simple puts events on the line in order. The past continuous is a long bar in the background. The past perfect is a point BEHIND your story's \"now\".",
+      "Compare: When the customer called, we shipped the parts (first the call, then the shipping). When the customer called, we had shipped the parts (the parts were already gone). The past perfect changes the order of events.",
+      "Italian has the same tense (trapassato prossimo: \"erano già partiti\"), so use it when Italian would use \"avevo / ero + participio\"."
+    ],
+    "table": {
+      "caption": "Telling a past story",
+      "headers": ["Tense", "Form", "Use", "Example"],
+      "rows": [
+        ["Past continuous", "was / were + -ing", "background in progress", "The line was running at full speed..."],
+        ["Past simple", "-ed / irregular", "main events", "...when the sensor failed."],
+        ["Past perfect", "had + past participle", "earlier event", "Maintenance had checked it the week before."]
+      ]
+    },
+    "examples": [
+      { "en": "We were packing the parts when the fire alarm went off.", "it": "Stavamo imballando i pezzi quando è scattato l'allarme antincendio.", "note": "background + interruption" },
+      { "en": "While the lab was testing the samples, I wrote the report.", "it": "Mentre il laboratorio testava i campioni, ho scritto il rapporto.", "note": "while + past continuous" },
+      { "en": "When the customer called to cancel, the truck had already left.", "it": "Quando il cliente ha chiamato per annullare, il camion era già partito.", "note": "earlier action" },
+      { "en": "We found out that the supplier had changed the formula.", "it": "Abbiamo scoperto che il fornitore aveva cambiato la formula.", "note": "past perfect after a past verb" },
+      { "en": "By the time we found the problem, we had produced 2,000 parts.", "it": "Quando abbiamo trovato il problema, avevamo già prodotto 2.000 pezzi.", "note": "by the time" },
+      { "en": "What were you doing when the machine stopped?", "it": "Cosa stavi facendo quando la macchina si è fermata?", "note": "question" },
+      { "en": "The parts were dirty because they had been in an open box for weeks.", "it": "I pezzi erano sporchi perché erano rimasti in una scatola aperta per settimane.", "note": "cause in a past story" }
+    ],
+    "vocabulary": [
+      { "en": "to go off (alarm)", "it": "suonare, scattare (allarme)" },
+      { "en": "sensor", "it": "sensore" },
+      { "en": "blade", "it": "lama" },
+      { "en": "to find out", "it": "scoprire" },
+      { "en": "non-conformity", "it": "non conformità" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "When I checked the email, the customer already left.", "right": "When I checked the email, the customer had already left.", "why": "\"Era già partito\": an earlier action needs the past perfect." },
+      { "wrong": "During we were testing the samples, the power went off.", "right": "While we were testing the samples, the power went off.", "why": "during + noun (during the test); while + subject + verb." },
+      { "wrong": "By the time the complaint arrived, we have already changed the supplier.", "right": "By the time the complaint arrived, we had already changed the supplier.", "why": "In a past story, the earlier action is past perfect, not present perfect." }
+    ],
+    "false_friends": [
+      { "word": "argument", "looks_like_it": "argomento", "actually_means_it": "discussione, litigio (o tesi)", "note": "\"Argomento\" = topic, subject." }
+    ],
+    "exceptions": [
+      "With before and after the order is already clear, so the past simple is also fine: We cleaned the surface before we applied the tape.",
+      "State verbs do not take the past continuous: I knew (not I was knowing) the problem."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "background", "prompt": "We ___ the parts when the fire alarm went off.", "verb": "pack", "answers": ["were packing"], "it": "Stavamo imballando i pezzi quando è scattato l'allarme antincendio.", "why": "A longer action in progress (packing) interrupted by an event (the alarm): past continuous.", "why_it": "Un'azione lunga in corso (imballare) interrotta da un evento (l'allarme): past continuous." },
+    { "type": "gap_fill", "rule": "background", "prompt": "The operator ___ the blade when the liner tore.", "verb": "change", "answers": ["was changing"], "it": "L'operatore stava cambiando la lama quando il liner si è strappato.", "why": "Background action in progress (was changing) + short event (tore): past continuous.", "why_it": "Azione di sfondo in corso (was changing) + evento breve (tore): past continuous." },
+    { "type": "gap_fill", "rule": "pastperf", "prompt": "When the customer called to cancel the order, the truck ___.", "verb": "already leave", "answers": ["had already left", "'d already left"], "it": "Quando il cliente ha chiamato per annullare l'ordine, il camion era già partito.", "why": "The truck left BEFORE the call: past perfect (had already left).", "why_it": "Il camion è partito PRIMA della telefonata: past perfect (had already left)." },
+    { "type": "gap_fill", "rule": "while", "prompt": "While the lab ___ the samples, I wrote the report.", "verb": "test", "answers": ["was testing"], "it": "Mentre il laboratorio testava i campioni, ho scritto il rapporto.", "why": "while + an action in progress: past continuous.", "why_it": "while + un'azione in corso: past continuous." },
+    { "type": "gap_fill", "rule": "by", "prompt": "By the time the new die arrived, we ___ the first parts by hand.", "verb": "cut", "answers": ["had cut", "'d cut", "had already cut", "'d already cut"], "it": "Quando è arrivata la nuova fustella, avevamo già tagliato a mano i primi pezzi.", "why": "by the time + past: the cutting was completed before the die arrived, so past perfect.", "why_it": "by the time + passato: il taglio era già concluso prima dell'arrivo della fustella, quindi past perfect." },
+    { "type": "gap_fill", "rule": "while", "prompt": "The phone rang while I ___ to the customer.", "verb": "talk", "answers": ["was talking"], "it": "Il telefono ha squillato mentre parlavo con il cliente.", "why": "while + the longer action in progress: past continuous.", "why_it": "while + l'azione più lunga in corso: past continuous." },
+    { "type": "multiple_choice", "rule": "background", "prompt": "I ___ a report when my manager called me.", "options": ["wrote", "was writing", "had written"], "answer": "was writing", "it": "Stavo scrivendo un rapporto quando mi ha chiamato il mio responsabile.", "why": "The writing was in progress and the call interrupted it: past continuous.", "why_it": "La scrittura era in corso e la chiamata l'ha interrotta: past continuous." },
+    { "type": "multiple_choice", "rule": "pastperf", "prompt": "I didn't recognise the part because the customer ___ the design.", "options": ["had changed", "was changing", "has changed"], "answer": "had changed", "it": "Non ho riconosciuto il pezzo perché il cliente aveva cambiato il design.", "why": "The design change happened before I saw the part: past perfect.", "why_it": "Il cambio di design è avvenuto prima che vedessi il pezzo: past perfect." },
+    { "type": "multiple_choice", "rule": "while", "prompt": "___ we were discussing the price, the customer asked for a discount.", "options": ["While", "During", "For"], "answer": "While", "it": "Mentre discutevamo il prezzo, il cliente ha chiesto uno sconto.", "why": "while + subject + verb; during is followed by a noun (during the meeting).", "why_it": "while + soggetto + verbo; during è seguito da un nome (during the meeting)." },
+    { "type": "choose_form", "rule": "by", "prompt": "By the time we found the problem, we ___ 2,000 defective parts.", "options": ["had produced", "have produced"], "answer": "had produced", "it": "Quando abbiamo trovato il problema, avevamo già prodotto 2.000 pezzi difettosi.", "why": "In a past story, the action before \"we found\" is past perfect.", "why_it": "In un racconto al passato, l'azione precedente a \"we found\" va al past perfect." },
+    { "type": "choose_form", "rule": "background", "prompt": "What ___ you doing when the machine stopped?", "options": ["were", "did"], "answer": "were", "it": "Cosa stavi facendo quando la macchina si è fermata?", "why": "Activity in progress at that moment: past continuous question (were you doing).", "why_it": "Attività in corso in quel momento: domanda al past continuous (were you doing)." },
+    { "type": "choose_form", "rule": "pastperf", "prompt": "We found out that the supplier ___ the adhesive formula without telling us.", "options": ["had changed", "has changed"], "answer": "had changed", "it": "Abbiamo scoperto che il fornitore aveva cambiato la formula dell'adesivo senza dircelo.", "why": "The change happened before \"we found out\" (past): past perfect.", "why_it": "Il cambiamento è avvenuto prima di \"we found out\" (passato): past perfect." },
+    { "type": "correct_mistake", "rule": "background", "prompt": "The line was run at full speed when the sensor failed.", "answers": ["The line was running at full speed when the sensor failed."], "it": "La linea stava andando a piena velocità quando il sensore si è guastato.", "why": "Past continuous = was + -ing form (running), not the past participle.", "why_it": "Past continuous = was + forma in -ing (running), non il participio passato." },
+    { "type": "correct_mistake", "rule": "pastperf", "prompt": "When I checked the email, the customer already left.", "answers": ["When I checked the email, the customer had already left."], "it": "Quando ho controllato l'email, il cliente se n'era già andato.", "why": "The customer left before I checked: past perfect (had already left).", "why_it": "Il cliente era andato via prima che controllassi: past perfect (had already left)." },
+    { "type": "correct_mistake", "rule": "while", "prompt": "During we were testing the samples, the power went off.", "answers": ["While we were testing the samples, the power went off."], "it": "Mentre testavamo i campioni, è andata via la corrente.", "why": "Before subject + verb use while; during goes before a noun.", "why_it": "Davanti a soggetto + verbo si usa while; during va davanti a un nome." },
+    { "type": "correct_mistake", "rule": "by", "prompt": "By the time the complaint arrived, we have already changed the supplier.", "answers": ["By the time the complaint arrived, we had already changed the supplier."], "it": "Quando è arrivato il reclamo, avevamo già cambiato fornitore.", "why": "Earlier action in a past story: past perfect (had changed), not present perfect.", "why_it": "Azione precedente in un racconto al passato: past perfect (had changed), non present perfect." }
+  ]
+}

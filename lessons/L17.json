@@ -1,0 +1,356 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L17",
+  "title": "The passive: present and past",
+  "group": "Passive",
+  "rules": {
+    "present": "present simple passive: am / is / are + past participle (process descriptions)",
+    "past": "past simple passive: was / were + past participle",
+    "agent": "by + agent only when it is useful; otherwise leave it out",
+    "form": "form: be is necessary, and the past participle (not the base form or the past simple)"
+  },
+  "explanation": {
+    "summary": "The passive puts the object of the action at the start of the sentence: The parts are die-cut (by the press). We use it when the action or the result is more important than who does it, which is typical in process descriptions, specifications and reports.",
+    "rule": [
+      "Form: be (in the right tense) + past participle. Present: The liner is removed. The parts are packed in boxes of 500. Past: The samples were sent on Monday. The roll was damaged.",
+      "Questions and negatives use be: Is the foam laminated in-house? The order wasn't shipped. Were the parts inspected?",
+      "Add by + agent only when it gives new, useful information: The tape was developed by 3M. Not: The parts are cut by the operator (obvious).",
+      "Only verbs with an object can be passive: We received the PO → The PO was received. Arrive, happen, occur have no passive (The problem happened, not was happened).",
+      "Use the right past participle: sent, cut, made, built, chosen, written. Irregular verbs: The roll was cut (not cutted)."
+    ],
+    "why": [
+      "In technical English the passive is natural: the reader cares about the material and the process, not about the person. Italian often uses the si passivante (si rimuove il liner) or the passive with venire (viene tagliato).",
+      "\"Viene tagliato\" = is cut, not comes cut. \"È stato spedito ieri\" = was shipped yesterday (finished time → past simple).",
+      "In complaints, the passive can also sound more neutral and less accusing: Mistakes were made / The wrong label was applied."
+    ],
+    "table": {
+      "caption": "Active and passive",
+      "headers": [
+        "Tense",
+        "Active",
+        "Passive"
+      ],
+      "rows": [
+        [
+          "Present simple",
+          "We laminate the foam.",
+          "The foam is laminated."
+        ],
+        [
+          "Present simple (neg.)",
+          "We don't use solvents.",
+          "Solvents are not used."
+        ],
+        [
+          "Past simple",
+          "The driver damaged the box.",
+          "The box was damaged (by the driver)."
+        ],
+        [
+          "Past simple (question)",
+          "Did they test the parts?",
+          "Were the parts tested?"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "First the foam is laminated with a transfer tape, then it is die-cut.",
+        "it": "Prima la schiuma viene laminata con un transfer adesivo, poi viene fustellata.",
+        "note": "process description"
+      },
+      {
+        "en": "The parts are packed in boxes of 1,000 pieces.",
+        "it": "I pezzi sono imballati in scatole da 1.000 pezzi.",
+        "note": "present passive"
+      },
+      {
+        "en": "The samples were sent by express courier on Monday.",
+        "it": "I campioni sono stati spediti con corriere espresso lunedì.",
+        "note": "past passive"
+      },
+      {
+        "en": "The wrong label was applied to three boxes.",
+        "it": "L'etichetta sbagliata è stata applicata a tre scatole.",
+        "note": "neutral, no agent"
+      },
+      {
+        "en": "Is this tape made in Europe?",
+        "it": "Questo nastro è prodotto in Europa?",
+        "note": "question"
+      },
+      {
+        "en": "The adhesive was developed by our R&D team in 2019.",
+        "it": "L'adesivo è stato sviluppato dal nostro team di R&D nel 2019.",
+        "note": "agent is useful"
+      },
+      {
+        "en": "Solvents are not used in this process.",
+        "it": "In questo processo non si usano solventi.",
+        "note": "si passivante = passive"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "transfer tape",
+        "it": "transfer adesivo (biadesivo senza supporto)"
+      },
+      {
+        "en": "in-house",
+        "it": "internamente, in casa"
+      },
+      {
+        "en": "to apply a label",
+        "it": "applicare un'etichetta"
+      },
+      {
+        "en": "to inspect",
+        "it": "ispezionare, controllare"
+      },
+      {
+        "en": "to pack",
+        "it": "imballare"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "The parts come cut on a rotary press.",
+        "right": "The parts are cut on a rotary press.",
+        "why": "\"Vengono tagliati\" = are cut: the passive uses be, not come."
+      },
+      {
+        "wrong": "The roll was cutted to 25 mm.",
+        "right": "The roll was cut to 25 mm.",
+        "why": "Irregular participle: cut."
+      },
+      {
+        "wrong": "The problem was happened during transport.",
+        "right": "The problem happened during transport.",
+        "why": "Happen has no object, so it has no passive."
+      },
+      {
+        "wrong": "The order shipped yesterday by our warehouse.",
+        "right": "The order was shipped yesterday by our warehouse.",
+        "why": "Passive with an agent needs be + past participle."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "to assist",
+        "looks_like_it": "assistere (a un evento)",
+        "actually_means_it": "aiutare",
+        "note": "\"Assistere a una prova\" = to witness / to attend a test."
+      }
+    ],
+    "exceptions": [
+      "Some verbs are naturally used in the active with a passive meaning: This tape sells well. The liner peels off easily.",
+      "In emails, too many passives can sound cold: prefer We will send... to It will be sent... when you want to sound personal.",
+      "Born is only passive: I was born in Milan."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "present",
+      "prompt": "After slitting, the rolls ___ in a plastic bag.",
+      "verb": "wrap",
+      "answers": [
+        "are wrapped"
+      ],
+      "it": "Dopo il taglio, le bobine vengono avvolte in un sacchetto di plastica.",
+      "why": "Process description: are + past participle.",
+      "why_it": "Descrizione di processo: are + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "past",
+      "prompt": "The first batch ___ on 3 March.",
+      "verb": "deliver",
+      "answers": [
+        "was delivered"
+      ],
+      "it": "Il primo lotto è stato consegnato il 3 marzo.",
+      "why": "Finished time in the past: was + past participle.",
+      "why_it": "Tempo passato concluso: was + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "form",
+      "prompt": "The gaskets ___ from a 3 mm EPDM sheet.",
+      "verb": "cut",
+      "answers": [
+        "are cut",
+        "were cut"
+      ],
+      "it": "Le guarnizioni sono tagliate da una lastra di EPDM da 3 mm.",
+      "why": "Passive: be + past participle (cut, irregular).",
+      "why_it": "Passivo: be + participio passato (cut, irregolare)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "past",
+      "prompt": "Unfortunately the boxes ___ by the forklift during unloading.",
+      "verb": "damage",
+      "answers": [
+        "were damaged"
+      ],
+      "it": "Purtroppo le scatole sono state danneggiate dal muletto durante lo scarico.",
+      "why": "Past passive with plural subject: were + past participle.",
+      "why_it": "Passivo passato con soggetto plurale: were + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "present",
+      "prompt": "The adhesive side ___ by a siliconised paper liner.",
+      "options": [
+        "is protected",
+        "protects",
+        "is protecting"
+      ],
+      "answer": "is protected",
+      "it": "Il lato adesivo è protetto da un liner di carta siliconata.",
+      "why": "The adhesive does not protect: it receives the action. Passive: is + past participle.",
+      "why_it": "L'adesivo non protegge: subisce l'azione. Passivo: is + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "agent",
+      "prompt": "In a datasheet: \"The tape ___ on 3-inch cores.\"",
+      "options": [
+        "is supplied",
+        "is supplied by us",
+        "supplies"
+      ],
+      "answer": "is supplied",
+      "it": "Il nastro è fornito su anime da 3 pollici.",
+      "why": "The agent (by us) is obvious, so we leave it out.",
+      "why_it": "L'agente (by us) è ovvio, quindi lo omettiamo."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "form",
+      "prompt": "The delay ___ during customs clearance.",
+      "options": [
+        "occurred",
+        "was occurred",
+        "is occurred"
+      ],
+      "answer": "occurred",
+      "it": "Il ritardo si è verificato durante lo sdoganamento.",
+      "why": "Occur has no object, so it cannot be passive.",
+      "why_it": "Occur non ha un oggetto, quindi non può essere passivo."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "past",
+      "prompt": "___ the parts inspected before shipment?",
+      "options": [
+        "Were",
+        "Did",
+        "Have"
+      ],
+      "answer": "Were",
+      "it": "I pezzi sono stati ispezionati prima della spedizione?",
+      "why": "Past passive question: Were + subject + past participle.",
+      "why_it": "Domanda al passivo passato: Were + soggetto + participio passato."
+    },
+    {
+      "type": "choose_form",
+      "rule": "agent",
+      "prompt": "This primer ___ by a German chemical company.",
+      "options": [
+        "is produced",
+        "produces"
+      ],
+      "answer": "is produced",
+      "it": "Questo primer è prodotto da un'azienda chimica tedesca.",
+      "why": "Passive with a useful agent: is produced by...",
+      "why_it": "Passivo con un agente utile: is produced by..."
+    },
+    {
+      "type": "choose_form",
+      "rule": "present",
+      "prompt": "Solvent-based adhesives ___ in this plant.",
+      "options": [
+        "are not used",
+        "do not use"
+      ],
+      "answer": "are not used",
+      "it": "In questo stabilimento non si usano adesivi a solvente.",
+      "why": "\"Non si usano\" = are not used (passive).",
+      "why_it": "\"Non si usano\" = are not used (passivo)."
+    },
+    {
+      "type": "choose_form",
+      "rule": "form",
+      "prompt": "The tooling was ___ last week.",
+      "options": [
+        "made",
+        "make"
+      ],
+      "answer": "made",
+      "it": "L'attrezzatura è stata realizzata la settimana scorsa.",
+      "why": "After be: past participle (made).",
+      "why_it": "Dopo be: participio passato (made)."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "present",
+      "prompt": "The film comes treated with corona before printing.",
+      "answers": [
+        "The film is treated with corona before printing.",
+        "The film is corona treated before printing."
+      ],
+      "it": "Il film viene trattato corona prima della stampa.",
+      "why": "\"Viene trattato\" = is treated: be, not come.",
+      "why_it": "\"Viene trattato\" = is treated: be, non come."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "form",
+      "prompt": "The die was builded in Germany.",
+      "answers": [
+        "The die was built in Germany."
+      ],
+      "it": "La fustella è stata costruita in Germania.",
+      "why": "Irregular participle: built.",
+      "why_it": "Participio irregolare: built."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "past",
+      "prompt": "The invoice sent to the wrong address.",
+      "answers": [
+        "The invoice was sent to the wrong address."
+      ],
+      "it": "La fattura è stata mandata all'indirizzo sbagliato.",
+      "why": "The invoice didn't send anything: passive was + past participle.",
+      "why_it": "La fattura non ha mandato niente: passivo was + participio passato."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "agent",
+      "prompt": "The parts are packed by somebody in boxes of 200.",
+      "answers": [
+        "The parts are packed in boxes of 200."
+      ],
+      "it": "I pezzi sono imballati in scatole da 200.",
+      "why": "By somebody adds no information: leave the agent out.",
+      "why_it": "By somebody non aggiunge informazioni: ometti l'agente."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "agent",
+      "prompt": "The test method ___ by the customer's quality department.",
+      "verb": "define",
+      "answers": [
+        "was defined",
+        "is defined"
+      ],
+      "it": "Il metodo di prova è stato definito dal reparto qualità del cliente.",
+      "why": "Passive + by + agent, because the agent is important here.",
+      "why_it": "Passivo + by + agente, perché qui l'agente è importante."
+    }
+  ]
+}

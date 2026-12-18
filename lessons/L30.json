@@ -1,0 +1,87 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L30",
+  "title": "Linking words and connectors",
+  "group": "Clauses",
+  "rules": {
+    "contrast": "although / even though + clause vs despite / in spite of + noun or -ing",
+    "connectors": "sentence connectors: however, therefore, moreover, in addition, as a result (new sentence or after a semicolon, with a comma); whereas for direct comparison",
+    "cause": "because / as / since + clause vs because of / due to + noun",
+    "purpose": "purpose: to / in order to / so as to + base form vs so that + subject + can / will / could"
+  },
+  "explanation": {
+    "summary": "Linking words make reports and emails clear and logical. The key point is grammar: some are followed by a full clause (subject + verb), others only by a noun or -ing, others start a new sentence.",
+    "rule": [
+      "Contrast: although / even though + subject + verb (Although the price is higher, the quality is better). despite / in spite of + noun or -ing (Despite the higher price... / Despite being more expensive...). Never despite + clause: despite the price is ✗. Use despite the fact that + clause.",
+      "Connectors that link two sentences: however (contrast), therefore / as a result / consequently (result), moreover / in addition / furthermore (addition). They start a new sentence or follow a semicolon, followed by a comma: The tape is expensive. However, it lasts twice as long. whereas compares two facts in one sentence: Acrylics resist UV, whereas rubber adhesives do not.",
+      "Cause: because / as / since + clause (because the truck was late). because of / due to + noun (because of / due to the strike). Due to is more formal and common after be: The delay was due to a customs check.",
+      "Purpose: to / in order to / so as to + base form when the subject is the same (We use a primer in order to improve adhesion). Negative: in order not to / so as not to. so that + subject + can / will / could when the subject changes: We'll send the drawing today so that you can check it."
+    ],
+    "why": [
+      "Italian \"nonostante\" can be followed by both a noun and a verb (nonostante il prezzo / nonostante sia caro). English splits it: despite + noun, although + clause.",
+      "However is not a conjunction like but: it cannot join two clauses with a simple comma. \"The tape is good, however it is expensive\" is a common mistake (comma splice).",
+      "Using precise connectors (therefore, whereas, due to) gives technical reports a professional, logical structure, especially in 8D reports and technical proposals."
+    ],
+    "table": {
+      "caption": "What follows the linker?",
+      "headers": ["Meaning", "+ clause (subject + verb)", "+ noun / -ing", "New sentence"],
+      "rows": [
+        ["Contrast", "although, even though, whereas", "despite, in spite of", "However, Nevertheless,"],
+        ["Cause", "because, as, since", "because of, due to, owing to", "—"],
+        ["Result", "so", "—", "Therefore, As a result, Consequently,"],
+        ["Purpose", "so that", "to / in order to / so as to + base form", "—"],
+        ["Addition", "—", "as well as, in addition to", "Moreover, In addition, Furthermore,"]
+      ]
+    },
+    "examples": [
+      { "en": "Although the silicone tape is more expensive, it is the only option above 150 °C.", "it": "Anche se il nastro siliconico è più costoso, è l'unica opzione sopra i 150 °C.", "note": "although + clause" },
+      { "en": "Despite the price increase, the customer confirmed the annual order.", "it": "Nonostante l'aumento di prezzo, il cliente ha confermato l'ordine annuale.", "note": "despite + noun" },
+      { "en": "The delivery was late due to a customs inspection.", "it": "La consegna era in ritardo a causa di un controllo doganale.", "note": "due to + noun" },
+      { "en": "The foam absorbed moisture. As a result, the parts swelled.", "it": "La schiuma ha assorbito umidità. Di conseguenza, i pezzi si sono gonfiati.", "note": "result: new sentence" },
+      { "en": "PET is dimensionally stable, whereas PE stretches easily.", "it": "Il PET è dimensionalmente stabile, mentre il PE si allunga facilmente.", "note": "whereas: comparison" },
+      { "en": "We changed the layout in order to reduce the waste.", "it": "Abbiamo cambiato il layout per ridurre lo sfrido.", "note": "in order to" },
+      { "en": "Please send the 3D file so that our engineers can design the tool.", "it": "Per favore mandate il file 3D così che i nostri ingegneri possano progettare l'attrezzo.", "note": "so that + new subject" }
+    ],
+    "vocabulary": [
+      { "en": "customs inspection", "it": "controllo doganale" },
+      { "en": "to swell", "it": "gonfiarsi" },
+      { "en": "dimensionally stable", "it": "dimensionalmente stabile" },
+      { "en": "annual order / blanket order", "it": "ordine annuale / ordine aperto" },
+      { "en": "nevertheless", "it": "tuttavia, ciononostante" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Despite the price is high, they ordered.", "right": "Although the price is high, they ordered. / Despite the high price, they ordered.", "why": "despite + noun; although + clause." },
+      { "wrong": "The delay was because the strike.", "right": "The delay was because of / due to the strike.", "why": "Before a noun: because of / due to." },
+      { "wrong": "The tape is good, however it is expensive.", "right": "The tape is good. However, it is expensive. / The tape is good, but it is expensive.", "why": "However starts a new sentence (or follows a semicolon)." },
+      { "wrong": "We send the drawing for you can check it.", "right": "We send the drawing so that you can check it.", "why": "Purpose with a new subject: so that + subject + can." }
+    ],
+    "false_friends": [
+      { "word": "eventually", "looks_like_it": "eventualmente", "actually_means_it": "alla fine", "note": "\"Eventualmente\" = if necessary / possibly / if needed." },
+      { "word": "consequently", "looks_like_it": "conseguentemente", "actually_means_it": "di conseguenza (stesso significato)", "note": "A true friend: use it after a full stop with a comma." }
+    ],
+    "exceptions": [
+      "However can also go in the middle of a sentence between commas: The tape, however, is expensive.",
+      "Since can mean because (Since you're here, let's start) or from a time (since 2020): the context decides.",
+      "As well as + -ing or noun, not + clause: As well as cutting the parts, we laminate them."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "contrast", "prompt": "___ the delay in the first delivery, the customer decided to continue with us.", "verb": "despite / although", "answers": ["Despite", "In spite of"], "it": "Nonostante il ritardo della prima consegna, il cliente ha deciso di continuare con noi.", "why": "Followed by a noun (the delay): despite / in spite of.", "why_it": "Seguito da un nome (the delay): despite / in spite of." },
+    { "type": "gap_fill", "rule": "cause", "prompt": "The line was stopped for two hours ___ a power failure.", "verb": "because / because of", "answers": ["because of", "due to", "owing to"], "it": "La linea è stata ferma per due ore a causa di un guasto elettrico.", "why": "Followed by a noun: because of / due to.", "why_it": "Seguito da un nome: because of / due to." },
+    { "type": "gap_fill", "rule": "purpose", "prompt": "We store the rolls vertically ___ the edges don't get damaged.", "verb": "so that / to", "answers": ["so that", "so"], "it": "Conserviamo le bobine in verticale in modo che i bordi non si danneggino.", "why": "Purpose with a different subject (the edges): so that + clause.", "why_it": "Scopo con un soggetto diverso (the edges): so that + frase." },
+    { "type": "gap_fill", "rule": "connectors", "prompt": "The adhesive passed all the tests. ___, the customer approved it for series production.", "verb": "therefore / however", "answers": ["Therefore", "As a result", "Consequently"], "it": "L'adesivo ha superato tutte le prove. Pertanto, il cliente l'ha approvato per la produzione di serie.", "why": "A result, new sentence: Therefore, / As a result,", "why_it": "Un risultato, nuova frase: Therefore, / As a result," },
+    { "type": "multiple_choice", "rule": "contrast", "prompt": "___ the foam is very soft, it recovers well after compression.", "options": ["Although", "Despite", "However"], "answer": "Although", "it": "Anche se la schiuma è molto morbida, recupera bene dopo la compressione.", "why": "Followed by a clause (subject + verb): although.", "why_it": "Seguito da una frase (soggetto + verbo): although." },
+    { "type": "multiple_choice", "rule": "connectors", "prompt": "Silicone adhesives stick to silicone surfaces, ___ acrylics do not.", "options": ["whereas", "however", "despite"], "answer": "whereas", "it": "Gli adesivi siliconici aderiscono alle superfici siliconiche, mentre gli acrilici no.", "why": "Direct comparison in one sentence: whereas.", "why_it": "Confronto diretto in una sola frase: whereas." },
+    { "type": "multiple_choice", "rule": "cause", "prompt": "We couldn't ship on Friday ___ the truck was fully booked.", "options": ["because", "because of", "due to"], "answer": "because", "it": "Non siamo riusciti a spedire venerdì perché il camion era tutto prenotato.", "why": "Followed by a clause: because.", "why_it": "Seguito da una frase: because." },
+    { "type": "multiple_choice", "rule": "purpose", "prompt": "We added a PET carrier ___ make the tape easier to handle.", "options": ["in order to", "so that", "for"], "answer": "in order to", "it": "Abbiamo aggiunto un supporto in PET per rendere il nastro più facile da maneggiare.", "why": "Same subject, + base form: in order to.", "why_it": "Stesso soggetto, + forma base: in order to." },
+    { "type": "choose_form", "rule": "contrast", "prompt": "In spite of ___ cheaper, the new tape performs better.", "options": ["being", "it is"], "answer": "being", "it": "Nonostante sia più economico, il nuovo nastro offre prestazioni migliori.", "why": "In spite of + -ing (or noun), not + clause.", "why_it": "In spite of + -ing (o nome), non + frase." },
+    { "type": "choose_form", "rule": "connectors", "prompt": "The tape is UL listed. ___, it is halogen-free.", "options": ["Moreover", "Whereas"], "answer": "Moreover", "it": "Il nastro è certificato UL. Inoltre, è privo di alogeni.", "why": "Addition, new sentence: Moreover,", "why_it": "Aggiunta, nuova frase: Moreover," },
+    { "type": "choose_form", "rule": "purpose", "prompt": "Please label each box ___ the warehouse can identify the lots.", "options": ["so that", "in order to"], "answer": "so that", "it": "Per favore etichettate ogni scatola così che il magazzino possa identificare i lotti.", "why": "New subject (the warehouse) + can: so that.", "why_it": "Nuovo soggetto (the warehouse) + can: so that." },
+    { "type": "correct_mistake", "rule": "contrast", "prompt": "Despite the samples were perfect, the customer chose a cheaper supplier.", "answers": ["Although the samples were perfect, the customer chose a cheaper supplier.", "Even though the samples were perfect, the customer chose a cheaper supplier.", "Despite the fact that the samples were perfect, the customer chose a cheaper supplier."], "it": "Anche se i campioni erano perfetti, il cliente ha scelto un fornitore più economico.", "why": "Before a clause: although / even though (or despite the fact that).", "why_it": "Prima di una frase: although / even though (o despite the fact that)." },
+    { "type": "correct_mistake", "rule": "cause", "prompt": "The shipment was delayed because the bad weather.", "answers": ["The shipment was delayed because of the bad weather.", "The shipment was delayed due to the bad weather."], "it": "La spedizione è stata ritardata a causa del maltempo.", "why": "Before a noun: because of / due to.", "why_it": "Prima di un nome: because of / due to." },
+    { "type": "correct_mistake", "rule": "connectors", "prompt": "The price is competitive, however the lead time is too long.", "answers": ["The price is competitive. However, the lead time is too long.", "The price is competitive; however, the lead time is too long.", "The price is competitive, but the lead time is too long."], "it": "Il prezzo è competitivo, però il tempo di consegna è troppo lungo.", "why": "However cannot join two clauses with a comma: new sentence, semicolon, or but.", "why_it": "However non può unire due frasi con una virgola: nuova frase, punto e virgola, o but." },
+    { "type": "correct_mistake", "rule": "purpose", "prompt": "We are calling you for discuss the new project.", "answers": ["We are calling you to discuss the new project.", "We're calling you to discuss the new project.", "We are calling you in order to discuss the new project."], "it": "La chiamiamo per discutere il nuovo progetto.", "why": "Purpose: to + base form, not for.", "why_it": "Scopo: to + forma base, non for." },
+    { "type": "gap_fill", "rule": "cause", "prompt": "___ the parts were urgent, we sent them by express courier.", "verb": "as / because of", "answers": ["As", "Because", "Since"], "it": "Dato che i pezzi erano urgenti, li abbiamo mandati con corriere espresso.", "why": "Followed by a clause: as / because / since.", "why_it": "Seguito da una frase: as / because / since." }
+  ]
+}

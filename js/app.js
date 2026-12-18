@@ -2,9 +2,10 @@
 
 import { store } from './store.js';
 import * as engine from './lesson-engine.js';
-import { toast } from './ui.js';
+import { toast, html, mount } from './ui.js';
+import { loadBuiltinLessons, setImportedLessons } from './core/content.js';
 import { renderDashboard } from './views/dashboard.js';
-import { renderPlan } from './views/plan.js';
+import { renderPlan, planEvents } from './views/plan.js';
 import { renderLesson, lessonEvents } from './views/lesson.js';
 import { renderHandbook, handbookEvents } from './views/handbook.js';
 import { renderMistakes, mistakesEvents } from './views/mistakes.js';
@@ -63,14 +64,24 @@ main.addEventListener('click', (e) => {
   if (session && session.step !== 'end' && session.planId !== btn.dataset.id
       && !confirm('A lesson is in progress. Leave it and start this one?')) return;
   if (session && session.step !== 'end' && session.planId === btn.dataset.id) return navigate('#/lesson');
-  engine.startItem(btn.dataset.id);
-  navigate('#/lesson');
+  try {
+    engine.startItem(btn.dataset.id);
+    navigate('#/lesson');
+  } catch (err) {
+    toast(err.message, 'error');
+  }
 });
+
+/** Apply the imported lessons saved in the state (after import, removal, reset). */
+function reloadLessons() {
+  setImportedLessons(Object.values(store.state.customLessons));
+}
 
 lessonEvents(main, { navigate });
 handbookEvents(main);
 mistakesEvents(main, { rerender: render });
-settingsEvents(main, { rerender: render, applyTheme });
+settingsEvents(main, { rerender: render, applyTheme, reloadLessons });
+planEvents(main, { rerender: render, reloadLessons });
 
 document.getElementById('theme-toggle').addEventListener('click', () => {
   const current = store.state.settings.theme || 'auto';
@@ -97,7 +108,18 @@ window.addEventListener('unhandledrejection', (e) => {
 });
 
 applyTheme();
-render();
+mount(main, html`<p class="muted" aria-busy="true">Loading lessons…</p>`);
+loadBuiltinLessons()
+  .then((problems) => {
+    if (problems.length) console.error('Some lessons could not be loaded:', problems);
+    reloadLessons();
+    render();
+  })
+  .catch((err) => {
+    console.error(err);
+    mount(main, html`<div class="card error-box" role="alert"><p><strong>The lessons could not be loaded.</strong></p>
+      <p>Check your connection and reload the page.</p></div>`);
+  });
 
 // Offline support and "Add to Home screen" (only over https or localhost).
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {

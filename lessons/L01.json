@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L01",
+  "title": "Present simple vs present continuous",
+  "group": "Tenses",
+  "rules": {
+    "facts": "present simple for facts, routines and specifications",
+    "now": "present continuous for actions in progress now or around now",
+    "s3": "present simple: -s with he / she / it",
+    "aux": "do / does in questions and negatives",
+    "signal": "signal words: usually, always vs now, at the moment, currently"
+  },
+  "explanation": {
+    "summary": "Use the present simple for things that are always or generally true (facts, routines, specifications). Use the present continuous for things happening now or around now, which are temporary.",
+    "rule": [
+      "Present simple: subject + base verb (+ -s with he, she, it). Questions and negatives use do / does + base verb: Does it stick? It doesn't stick.",
+      "Present continuous: subject + am / is / are + verb-ing. It describes an action in progress at the moment of speaking, or a temporary situation around now: We are testing a new adhesive this month.",
+      "Typical signal words. Present simple: always, usually, often, every day, normally, never. Present continuous: now, right now, at the moment, currently, this week, these days."
+    ],
+    "why": [
+      "English separates two ideas that Italian puts in one tense. \"Lavoro in ufficio tecnico\" (my job, permanent) is I work in the technical office. \"Sto lavorando a un'offerta\" (now, temporary) is I am working on a quotation. Italian often uses the simple present for both; English does not.",
+      "Think of the present simple as a photo of how things ARE (a rule, a property, a habit), and the present continuous as a video of something HAPPENING (it started, it is going on, it will finish). A datasheet describes properties, so it is full of present simple: The foam absorbs vibrations. A status update describes activities, so it uses the continuous: We are checking the samples.",
+      "In the present simple, the only ending is -s for he, she, it. In questions and negatives the -s moves to the auxiliary: it works → does it work? → it doesn't work. Never put -s on both."
+    ],
+    "table": {
+      "caption": "Present simple vs present continuous",
+      "headers": ["", "Present simple", "Present continuous"],
+      "rows": [
+        ["Use", "facts, properties, routines, schedules", "actions now, temporary situations, changes"],
+        ["Positive", "The liner protects the adhesive.", "We are preparing the quotation."],
+        ["Negative", "It doesn't absorb water.", "They aren't working today."],
+        ["Question", "Does the tape stick to PP?", "Are you testing the samples?"],
+        ["Signal words", "always, usually, often, every week, never", "now, at the moment, currently, this month"]
+      ]
+    },
+    "examples": [
+      { "en": "Silicone adhesives work from -40 °C to 200 °C.", "it": "Gli adesivi siliconici funzionano da -40 °C a 200 °C.", "note": "property: present simple" },
+      { "en": "We normally ship samples within three days.", "it": "Normalmente spediamo i campioni entro tre giorni.", "note": "routine: present simple" },
+      { "en": "The customer is testing our thermal pads this week.", "it": "Il cliente sta testando i nostri thermal pad questa settimana.", "note": "temporary: present continuous" },
+      { "en": "Does this foam meet UL 94 V-0?", "it": "Questa schiuma rispetta la UL 94 V-0?", "note": "question with does" },
+      { "en": "The die-cutting line isn't running at the moment.", "it": "La linea di fustellatura non è in funzione in questo momento.", "note": "now: present continuous" },
+      { "en": "Raw material prices are rising this year.", "it": "I prezzi delle materie prime stanno aumentando quest'anno.", "note": "changing situation" },
+      { "en": "The production manager approves every first article.", "it": "Il responsabile di produzione approva ogni primo campione.", "note": "routine, -s with he/she/it" }
+    ],
+    "vocabulary": [
+      { "en": "release liner", "it": "liner / carta siliconata di protezione" },
+      { "en": "first article", "it": "primo campione di produzione (FAI)" },
+      { "en": "to meet (a standard)", "it": "rispettare (una norma)" },
+      { "en": "shift", "it": "turno" },
+      { "en": "lead time", "it": "tempo di consegna" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "I am working in the technical office since 2021.", "right": "I have worked in the technical office since 2021.", "why": "With since/for English needs the present perfect (lesson 5); the Italian present (\"lavoro da\") does not translate directly." },
+      { "wrong": "The tape resist high temperatures.", "right": "The tape resists high temperatures.", "why": "Italian has no -s ending: remember it with he, she, it." },
+      { "wrong": "Does the tape resists oils?", "right": "Does the tape resist oils?", "why": "After does the verb has no -s: the -s is already in does." },
+      { "wrong": "What do you do now? I write the offer.", "right": "What are you doing now? I'm writing the offer.", "why": "Italian uses the simple present for actions in progress; English needs the continuous." }
+    ],
+    "false_friends": [
+      { "word": "actually", "looks_like_it": "attualmente", "actually_means_it": "in realtà, effettivamente", "note": "\"Attualmente\" = currently, at the moment." }
+    ],
+    "exceptions": [
+      "Some verbs (know, need, contain, belong, consist of) are almost never used in the continuous, even for now: see lesson 2.",
+      "always + present continuous can express irritation: The machine is always breaking down!"
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "s3", "prompt": "The release liner ___ the adhesive until application.", "verb": "protect", "answers": ["protects"], "it": "Il liner protegge l'adesivo fino all'applicazione.", "why": "A general function of the liner: present simple, with -s because the subject (the liner) is \"it\".", "why_it": "È una funzione generale del liner: present simple, con -s perché il soggetto (the liner) equivale a \"it\"." },
+    { "type": "gap_fill", "rule": "facts", "prompt": "We usually ___ samples within three working days.", "verb": "ship", "answers": ["ship"], "it": "Di solito spediamo i campioni entro tre giorni lavorativi.", "why": "\"Usually\" signals a routine: present simple. Subject \"we\", so no -s.", "why_it": "\"Usually\" indica un'abitudine: present simple. Soggetto \"we\", quindi niente -s." },
+    { "type": "gap_fill", "rule": "now", "prompt": "Sorry, I can't talk now: I ___ a quotation for a BESS customer.", "verb": "prepare", "answers": ["am preparing", "'m preparing"], "it": "Scusa, ora non posso parlare: sto preparando un'offerta per un cliente BESS.", "why": "The action is in progress at this moment (\"now\"): present continuous, am + -ing.", "why_it": "L'azione è in corso in questo momento (\"now\"): present continuous, am + -ing." },
+    { "type": "gap_fill", "rule": "aux", "prompt": "This closed-cell foam ___ water, so it is suitable for outdoor gaskets.", "verb": "not absorb", "answers": ["doesn't absorb", "does not absorb"], "it": "Questa schiuma a celle chiuse non assorbe acqua, quindi è adatta per guarnizioni da esterno.", "why": "A property of the material: present simple. Negative with he/she/it: doesn't + base verb (no -s on absorb).", "why_it": "È una proprietà del materiale: present simple. Negativa con he/she/it: doesn't + verbo base (niente -s su absorb)." },
+    { "type": "gap_fill", "rule": "now", "prompt": "This month the production team ___ on two shifts because of a large automotive order.", "verb": "work", "answers": ["is working", "'s working", "are working", "'re working"], "it": "Questo mese il team di produzione lavora su due turni per un grosso ordine automotive.", "why": "\"This month\" and \"because of a large order\" describe a temporary situation: present continuous.", "why_it": "\"This month\" e la causa (un grosso ordine) descrivono una situazione temporanea: present continuous." },
+    { "type": "multiple_choice", "rule": "aux", "prompt": "___ the customer need the parts on a reel or in sheets?", "options": ["Do", "Does", "Is"], "answer": "Does", "it": "Il cliente ha bisogno dei pezzi in bobina o in fogli?", "why": "Question in the present simple with a he/she/it subject (the customer): Does + subject + base verb.", "why_it": "Domanda al present simple con soggetto he/she/it (the customer): Does + soggetto + verbo base." },
+    { "type": "multiple_choice", "rule": "signal", "prompt": "At the moment we ___ a new silicone adhesive for thermal pads.", "options": ["test", "are testing", "tests"], "answer": "are testing", "it": "In questo momento stiamo testando un nuovo adesivo siliconico per thermal pad.", "why": "\"At the moment\" is a signal word for the present continuous.", "why_it": "\"At the moment\" è un indicatore del present continuous." },
+    { "type": "multiple_choice", "rule": "facts", "prompt": "PET film ___ at about 250 °C.", "options": ["melts", "is melting", "melt"], "answer": "melts", "it": "Il film PET fonde a circa 250 °C.", "why": "A physical property is always true: present simple, with -s (PET film = it).", "why_it": "Una proprietà fisica è sempre vera: present simple, con -s (PET film = it)." },
+    { "type": "multiple_choice", "rule": "now", "prompt": "Listen! The compressor ___ a strange noise.", "options": ["makes", "is making", "make"], "answer": "is making", "it": "Ascolta! Il compressore sta facendo un rumore strano.", "why": "\"Listen!\" shows that the action is happening right now: present continuous.", "why_it": "\"Listen!\" mostra che l'azione sta succedendo proprio ora: present continuous." },
+    { "type": "choose_form", "rule": "aux", "prompt": "How often ___ the quality team calibrate the peel tester?", "options": ["does", "is"], "answer": "does", "it": "Ogni quanto il team qualità calibra il peel tester?", "why": "\"How often\" asks about a routine: present simple, so the auxiliary is does (calibrate is the base verb).", "why_it": "\"How often\" chiede di un'abitudine: present simple, quindi l'ausiliare è does (calibrate è il verbo base)." },
+    { "type": "choose_form", "rule": "s3", "prompt": "The datasheet ___ the storage conditions: 23 °C and 50% RH.", "options": ["say", "says"], "answer": "says", "it": "La scheda tecnica indica le condizioni di stoccaggio: 23 °C e 50% UR.", "why": "The datasheet = it, so the present simple takes -s.", "why_it": "The datasheet = it, quindi il present simple prende la -s." },
+    { "type": "choose_form", "rule": "signal", "prompt": "We ___ customer complaints every Monday morning.", "options": ["review", "are reviewing"], "answer": "review", "it": "Esaminiamo i reclami dei clienti ogni lunedì mattina.", "why": "\"Every Monday\" is a routine: present simple.", "why_it": "\"Every Monday\" indica una routine: present simple." },
+    { "type": "correct_mistake", "rule": "s3", "prompt": "The customer want a new drawing with tighter tolerances.", "answers": ["The customer wants a new drawing with tighter tolerances."], "it": "Il cliente vuole un nuovo disegno con tolleranze più strette.", "why": "The customer = he/she: the present simple needs -s (wants).", "why_it": "The customer = lui/lei: il present simple vuole la -s (wants)." },
+    { "type": "correct_mistake", "rule": "now", "prompt": "Currently we develop a new die-cut gasket for an EV battery pack.", "answers": ["Currently we are developing a new die-cut gasket for an EV battery pack.", "Currently we're developing a new die-cut gasket for an EV battery pack."], "it": "Attualmente stiamo sviluppando una nuova guarnizione fustellata per un pacco batteria EV.", "why": "A project going on now, which will end: present continuous (are developing). \"Currently\" is a typical signal word.", "why_it": "Un progetto in corso ora, che finirà: present continuous (are developing). \"Currently\" è un indicatore tipico." },
+    { "type": "correct_mistake", "rule": "aux", "prompt": "Does the tape resists temperatures above 150 °C?", "answers": ["Does the tape resist temperatures above 150 °C?"], "it": "Il nastro resiste a temperature superiori a 150 °C?", "why": "After does, the main verb is in the base form: does ... resist (the -s is already in does).", "why_it": "Dopo does, il verbo principale è nella forma base: does ... resist (la -s è già in does)." }
+  ]
+}

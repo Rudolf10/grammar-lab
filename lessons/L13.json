@@ -1,0 +1,87 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L13",
+  "title": "Deduction and past modals",
+  "group": "Modals",
+  "rules": {
+    "present": "deduction about now: must (I'm sure it is), might / may / could (perhaps), can't (I'm sure it isn't)",
+    "past": "deduction about the past: must have / might have / can't have + past participle",
+    "regret": "should have / shouldn't have + past participle: criticism or regret about the past",
+    "unreal": "could have + past participle: a possibility that did not happen"
+  },
+  "explanation": {
+    "summary": "Must, might and can't are also used to make logical deductions. For the past we use modal + have + past participle: must have happened, can't have been, should have checked.",
+    "rule": [
+      "Present deduction: must = I'm almost sure it's true (The line is stopped: there must be a problem). might / may / could = perhaps. can't = I'm almost sure it's not true (It can't be our tape: we don't sell that colour).",
+      "The opposite of must in deductions is can't, not mustn't: It can't be the adhesive (non può essere l'adesivo).",
+      "Past deduction: modal + have + past participle. The parts must have got wet during transport. The courier might have lost the box. They can't have received the email: the address was wrong.",
+      "should have + past participle = it was the right thing, but we didn't do it (criticism, regret). We should have tested the sample at low temperature. shouldn't have = we did it, but it was wrong.",
+      "could have + past participle = it was possible, but it didn't happen. We could have used a thinner foam (but we didn't). It can also be a past deduction: The damage could have happened in the warehouse."
+    ],
+    "why": [
+      "Modals have no past form, so English adds have + past participle to move the deduction into the past. The modal says how sure you are now; have + participle says the action is in the past.",
+      "Italian uses \"deve essere stato\", \"avrei dovuto\", \"avrei potuto\": the structure is similar, but English never uses would have to translate \"avrei dovuto\".",
+      "In root-cause analysis (8D, 5 Why) these forms are essential: they separate facts from hypotheses."
+    ],
+    "table": {
+      "caption": "How sure are you?",
+      "headers": ["Certainty", "Present", "Past"],
+      "rows": [
+        ["Sure it's true", "It must be the primer.", "It must have been the primer."],
+        ["Perhaps", "It might / may / could be humidity.", "It might / may / could have been humidity."],
+        ["Sure it's not true", "It can't be our tape.", "It can't / couldn't have been our tape."],
+        ["Criticism / regret", "—", "We should have checked the label."],
+        ["Unrealised possibility", "—", "We could have shipped by air."]
+      ]
+    },
+    "examples": [
+      { "en": "The bond failed after a week: the surface must have been contaminated.", "it": "L'incollaggio ha ceduto dopo una settimana: la superficie deve essere stata contaminata.", "note": "past deduction: sure" },
+      { "en": "Nobody is answering: they might be in a meeting.", "it": "Non risponde nessuno: potrebbero essere in riunione.", "note": "present: perhaps" },
+      { "en": "It can't be our gasket: we never use black EPDM.", "it": "Non può essere la nostra guarnizione: non usiamo mai EPDM nero.", "note": "present: sure it's not" },
+      { "en": "They can't have tested the parts at 85 °C.", "it": "Non possono aver testato i pezzi a 85 °C.", "note": "past: sure it's not" },
+      { "en": "We should have asked for the surface energy of the plastic.", "it": "Avremmo dovuto chiedere l'energia superficiale della plastica.", "note": "regret" },
+      { "en": "You shouldn't have accepted such a short lead time.", "it": "Non avresti dovuto accettare un tempo di consegna così breve.", "note": "criticism" },
+      { "en": "We could have saved 10% with a wider roll.", "it": "Avremmo potuto risparmiare il 10% con una bobina più larga.", "note": "possibility not realised" }
+    ],
+    "vocabulary": [
+      { "en": "root cause", "it": "causa radice" },
+      { "en": "surface energy", "it": "energia superficiale" },
+      { "en": "gasket", "it": "guarnizione" },
+      { "en": "bond", "it": "incollaggio, legame adesivo" },
+      { "en": "primer", "it": "primer, promotore di adesione" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "It mustn't be our tape, we don't sell it.", "right": "It can't be our tape, we don't sell it.", "why": "Negative deduction = can't. Mustn't = prohibition." },
+      { "wrong": "We would have to check the label.", "right": "We should have checked the label.", "why": "\"Avremmo dovuto\" (regret) = should have + past participle." },
+      { "wrong": "They must have send the wrong file.", "right": "They must have sent the wrong file.", "why": "Modal + have + past participle (sent, not send)." },
+      { "wrong": "The box could be damaged during transport yesterday.", "right": "The box could have been damaged during transport yesterday.", "why": "Deduction about the past: could have been." }
+    ],
+    "false_friends": [
+      { "word": "to realise", "looks_like_it": "realizzare", "actually_means_it": "rendersi conto", "note": "\"Realizzare\" (un progetto, un pezzo) = to make, to produce, to carry out." }
+    ],
+    "exceptions": [
+      "couldn't have is also possible for a negative past deduction: They couldn't have known.",
+      "In American English must not is sometimes used for negative deductions (He must not be home), but can't is safer.",
+      "needn't have + past participle = we did it, but it wasn't necessary: We needn't have rushed."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "past", "prompt": "The labels are all wet: the pallet ___ outside in the rain.", "verb": "must / leave", "answers": ["must have been left"], "it": "Le etichette sono tutte bagnate: il pallet deve essere stato lasciato fuori sotto la pioggia.", "why": "Sure deduction about the past, passive: must have been + past participle.", "why_it": "Deduzione certa sul passato, al passivo: must have been + participio passato." },
+    { "type": "gap_fill", "rule": "regret", "prompt": "The tape lifted at the corners. We ___ a primer on that plastic.", "verb": "should / use", "answers": ["should have used"], "it": "Il nastro si è sollevato agli angoli. Avremmo dovuto usare un primer su quella plastica.", "why": "Regret about the past: should have + past participle.", "why_it": "Rimpianto sul passato: should have + participio passato." },
+    { "type": "gap_fill", "rule": "past", "prompt": "Anna ___ the email: she wasn't in the distribution list.", "verb": "can't / receive", "answers": ["can't have received", "cannot have received", "couldn't have received"], "it": "Anna non può aver ricevuto l'email: non era nella lista di distribuzione.", "why": "Sure it didn't happen: can't have + past participle.", "why_it": "Certi che non sia successo: can't have + participio passato." },
+    { "type": "gap_fill", "rule": "unreal", "prompt": "We ___ the samples by air, but the customer said there was no hurry.", "verb": "could / send", "answers": ["could have sent"], "it": "Avremmo potuto spedire i campioni per via aerea, ma il cliente ha detto che non c'era fretta.", "why": "Possible but not done: could have + past participle.", "why_it": "Possibile ma non fatto: could have + participio passato." },
+    { "type": "multiple_choice", "rule": "present", "prompt": "The line is stopped and the alarm is on: there ___ a problem with the unwinder.", "options": ["must be", "can't be", "mustn't be"], "answer": "must be", "it": "La linea è ferma e l'allarme è acceso: ci deve essere un problema con lo svolgitore.", "why": "Logical deduction, almost sure: must be.", "why_it": "Deduzione logica, quasi certa: must be." },
+    { "type": "multiple_choice", "rule": "present", "prompt": "That ___ be the right drawing: the dimensions don't match the sample.", "options": ["can't", "mustn't", "shouldn't have"], "answer": "can't", "it": "Quello non può essere il disegno giusto: le dimensioni non corrispondono al campione.", "why": "Negative deduction: can't. Mustn't = prohibition.", "why_it": "Deduzione negativa: can't. Mustn't = divieto." },
+    { "type": "multiple_choice", "rule": "regret", "prompt": "You ___ promised Friday without asking production first.", "options": ["shouldn't have", "mustn't have", "couldn't"], "answer": "shouldn't have", "it": "Non avresti dovuto promettere venerdì senza chiedere prima alla produzione.", "why": "Criticism of a past action: shouldn't have + past participle.", "why_it": "Critica a un'azione passata: shouldn't have + participio passato." },
+    { "type": "multiple_choice", "rule": "unreal", "prompt": "With a kiss-cut layout we ___ reduced the waste, but nobody suggested it.", "options": ["could have", "could", "can have"], "answer": "could have", "it": "Con un layout a mezzo taglio avremmo potuto ridurre lo sfrido, ma nessuno l'ha suggerito.", "why": "Unrealised possibility: could have + past participle.", "why_it": "Possibilità non realizzata: could have + participio passato." },
+    { "type": "choose_form", "rule": "past", "prompt": "I'm not sure why the box is open. The customs officers ___ it.", "options": ["might have opened", "might opened"], "answer": "might have opened", "it": "Non so perché la scatola sia aperta. Potrebbero averla aperta i doganieri.", "why": "Possible past explanation: might have + past participle.", "why_it": "Spiegazione possibile sul passato: might have + participio passato." },
+    { "type": "choose_form", "rule": "present", "prompt": "Marco isn't at his desk. He ___ in the lab; he often goes there at this time.", "options": ["could be", "must have been"], "answer": "could be", "it": "Marco non è alla scrivania. Potrebbe essere in laboratorio; ci va spesso a quest'ora.", "why": "Possibility about now: could be.", "why_it": "Possibilità sul presente: could be." },
+    { "type": "choose_form", "rule": "regret", "prompt": "We ___ the operator before changing the cutting die.", "options": ["should have trained", "would have to train"], "answer": "should have trained", "it": "Avremmo dovuto formare l'operatore prima di cambiare la fustella.", "why": "\"Avremmo dovuto\" = should have + past participle.", "why_it": "\"Avremmo dovuto\" = should have + participio passato." },
+    { "type": "correct_mistake", "rule": "present", "prompt": "It mustn't be humidity: the room is at 40% RH.", "answers": ["It can't be humidity: the room is at 40% RH."], "it": "Non può essere l'umidità: la stanza è al 40% di UR.", "why": "Negative deduction: can't.", "why_it": "Deduzione negativa: can't." },
+    { "type": "correct_mistake", "rule": "past", "prompt": "The supplier must have change the formulation.", "answers": ["The supplier must have changed the formulation."], "it": "Il fornitore deve aver cambiato la formulazione.", "why": "Modal + have + past participle: changed.", "why_it": "Modale + have + participio passato: changed." },
+    { "type": "correct_mistake", "rule": "regret", "prompt": "We would have to measure the peel strength before shipping.", "answers": ["We should have measured the peel strength before shipping."], "it": "Avremmo dovuto misurare la forza di pelatura prima della spedizione.", "why": "Regret: should have + past participle, not would have to.", "why_it": "Rimpianto: should have + participio passato, non would have to." },
+    { "type": "correct_mistake", "rule": "unreal", "prompt": "We could avoid the delay if we had ordered earlier.", "answers": ["We could have avoided the delay if we had ordered earlier."], "it": "Avremmo potuto evitare il ritardo se avessimo ordinato prima.", "why": "Unrealised past possibility: could have + past participle.", "why_it": "Possibilità passata non realizzata: could have + participio passato." },
+    { "type": "gap_fill", "rule": "unreal", "prompt": "Why didn't you call me? I ___ you with the translation.", "verb": "could / help", "answers": ["could have helped"], "it": "Perché non mi hai chiamato? Avrei potuto aiutarti con la traduzione.", "why": "I was able to, but it didn't happen: could have + past participle.", "why_it": "Ne avevo la possibilità, ma non è successo: could have + participio passato." }
+  ]
+}

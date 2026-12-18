@@ -161,14 +161,37 @@ export const TESTS = [
   { id: 'T3', kind: 'test', number: 3, group: 'Review test', title: 'Review test 3 (lessons 1–30)', covers: LESSONS.map((l) => l.id) },
 ];
 
-/** Plan order: L01..L10, T1, L11..L20, T2, L21..L30, T3 */
-export const PLAN = [
+/** Ids of the lessons shipped with the app (custom lessons are added after them). */
+export const BUILTIN_IDS = new Set(LESSONS.map((l) => l.id));
+
+const BUILTIN_PLAN = [
   ...LESSONS.slice(0, 10), TESTS[0],
   ...LESSONS.slice(10, 20), TESTS[1],
   ...LESSONS.slice(20, 30), TESTS[2],
 ];
 
+/**
+ * Plan order: L01..L10, T1, L11..L20, T2, L21..L30, T3, then imported lessons.
+ * PLAN is updated in place by setCustomLessons(), so every importer sees the current plan.
+ */
+export const PLAN = [...BUILTIN_PLAN];
 const BY_ID = new Map(PLAN.map((item) => [item.id, item]));
+
+/** Add imported lessons ({id, title, group, focus}) at the end of the plan. */
+export function setCustomLessons(lessons) {
+  const custom = lessons.map((l, i) => ({
+    id: l.id,
+    kind: 'lesson',
+    number: LESSONS.length + i + 1,
+    group: l.group || 'My lessons',
+    title: l.title,
+    focus: l.focus || [],
+    custom: true,
+  }));
+  PLAN.splice(0, PLAN.length, ...BUILTIN_PLAN, ...custom);
+  BY_ID.clear();
+  for (const item of PLAN) BY_ID.set(item.id, item);
+}
 
 export function getPlanItem(id) {
   return BY_ID.get(id) || null;
@@ -176,8 +199,9 @@ export function getPlanItem(id) {
 
 /** The lesson before `id` in the plan, skipping tests (used for the review step). */
 export function previousLesson(id) {
-  const index = LESSONS.findIndex((l) => l.id === id);
-  return index > 0 ? LESSONS[index - 1] : null;
+  const lessons = PLAN.filter((item) => item.kind === 'lesson');
+  const index = lessons.findIndex((l) => l.id === id);
+  return index > 0 ? lessons[index - 1] : null;
 }
 
 /** First plan item that is not completed yet, or null if the whole plan is done. */

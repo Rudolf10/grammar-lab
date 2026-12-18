@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L15",
+  "title": "Second and third conditional",
+  "group": "Conditionals",
+  "rules": {
+    "second": "second conditional: if + past simple, would + base form (unreal or unlikely present/future)",
+    "third": "third conditional: if + past perfect, would have + past participle (unreal past)",
+    "nowould": "no would in the if-clause (Italian condizionale/congiuntivo trap)",
+    "wereyou": "if I / he / it were... and If I were you, I'd... for advice"
+  },
+  "explanation": {
+    "summary": "Second conditional imagines a present or future situation that is unreal or unlikely (if we had a bigger press, we would cut faster). Third conditional imagines a different past (if we had checked the label, we wouldn't have shipped the wrong roll). Would never goes in the if-clause.",
+    "rule": [
+      "Second conditional: if + past simple, would / could / might + base form. If we had a second slitter, we could reduce the lead time. The past here is not past time: it means \"not real\".",
+      "Third conditional: if + past perfect (had + past participle), would have + past participle. If the operator had checked the label, he wouldn't have shipped the wrong roll.",
+      "No would in the if-clause: If I knew (not would know) the answer, I'd tell you. If we had ordered (not would have ordered) earlier, ...",
+      "With be, were is used for all persons in formal English: If the price were lower, we would buy more. If I were you, I'd ask for a sample (advice).",
+      "First or second? First = realistic (If they order, we'll ship). Second = unlikely or imaginary (If they ordered a million parts, we'd need a new line)."
+    ],
+    "why": [
+      "Italian uses congiuntivo + condizionale (se avessi, farei; se avessi avuto, avrei fatto). English uses a step back in time: present → past, past → past perfect. Would corresponds to the condizionale, so it stays in the main clause only.",
+      "The 'd contraction can mean would or had: If we'd known, we'd have called = If we had known, we would have called.",
+      "Third conditionals are typical in non-conformity analysis and lessons learned, because they describe what would have prevented the problem."
+    ],
+    "table": {
+      "caption": "Second vs third conditional",
+      "headers": ["Type", "If-clause", "Main clause", "Example"],
+      "rows": [
+        ["Second", "past simple", "would + base form", "If we had more space, we would buy a new laminator."],
+        ["Second (be)", "were", "would + base form", "If I were you, I would accept the offer."],
+        ["Third", "past perfect", "would have + past participle", "If we had tested it, we would have found the problem."],
+        ["Third (negative)", "hadn't + past participle", "wouldn't have + past participle", "If it hadn't rained, the boxes wouldn't have got wet."]
+      ]
+    },
+    "examples": [
+      { "en": "If we had a clean room, we could convert medical tapes.", "it": "Se avessimo una camera bianca, potremmo trasformare nastri medicali.", "note": "second: unreal present" },
+      { "en": "If the customer doubled the volume, we would offer a better price.", "it": "Se il cliente raddoppiasse il volume, offriremmo un prezzo migliore.", "note": "second: unlikely future" },
+      { "en": "If I were you, I would ask for a trial roll.", "it": "Se fossi in te, chiederei una bobina di prova.", "note": "advice" },
+      { "en": "If we had checked the expiry date, we wouldn't have used the old adhesive.", "it": "Se avessimo controllato la data di scadenza, non avremmo usato il vecchio adesivo.", "note": "third: unreal past" },
+      { "en": "If the forwarder had booked the truck, the goods would have arrived on time.", "it": "Se lo spedizioniere avesse prenotato il camion, la merce sarebbe arrivata in tempo.", "note": "third" },
+      { "en": "We might have won the project if our quote had been cheaper.", "it": "Avremmo potuto vincere il progetto se la nostra offerta fosse stata più economica.", "note": "might have in the main clause" },
+      { "en": "If the foam were thicker, it would fill the gap better.", "it": "Se la schiuma fosse più spessa, riempirebbe meglio la fessura.", "note": "were for all persons" }
+    ],
+    "vocabulary": [
+      { "en": "trial roll", "it": "bobina di prova" },
+      { "en": "forwarder", "it": "spedizioniere" },
+      { "en": "lessons learned", "it": "lezioni apprese" },
+      { "en": "gap (between parts)", "it": "fessura, gioco" },
+      { "en": "to double", "it": "raddoppiare" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "If I would have more time, I would study German.", "right": "If I had more time, I would study German.", "why": "No would in the if-clause: past simple." },
+      { "wrong": "If we would have known, we would have called you.", "right": "If we had known, we would have called you.", "why": "Third conditional: if + past perfect." },
+      { "wrong": "If we had checked, we would avoid the problem.", "right": "If we had checked, we would have avoided the problem.", "why": "The result is also in the past: would have + past participle." },
+      { "wrong": "If I am you, I would accept.", "right": "If I were you, I would accept.", "why": "Advice: If I were you." }
+    ],
+    "false_friends": [
+      { "word": "argument", "looks_like_it": "argomento", "actually_means_it": "discussione, litigio (o tesi a sostegno)", "note": "\"Argomento\" = topic / subject." }
+    ],
+    "exceptions": [
+      "If I was is common in informal speech, but If I were you is the fixed form for advice.",
+      "Inversion in formal writing: Had we known (= If we had known), we would have informed you.",
+      "Could and might can replace would in the main clause to show possibility instead of certainty."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "second", "prompt": "If we ___ a second shift, we could halve the lead time.", "verb": "have", "answers": ["had"], "it": "Se avessimo un secondo turno, potremmo dimezzare il tempo di consegna.", "why": "Second conditional: if + past simple.", "why_it": "Secondo condizionale: if + past simple." },
+    { "type": "gap_fill", "rule": "third", "prompt": "If the customer ___ the drawing earlier, we would have met the deadline.", "verb": "send", "answers": ["had sent", "'d sent"], "it": "Se il cliente avesse mandato prima il disegno, avremmo rispettato la scadenza.", "why": "Third conditional: if + past perfect.", "why_it": "Terzo condizionale: if + past perfect." },
+    { "type": "gap_fill", "rule": "third", "prompt": "If we had used a primer, the tape ___ off.", "verb": "not / come", "answers": ["wouldn't have come", "would not have come"], "it": "Se avessimo usato un primer, il nastro non si sarebbe staccato.", "why": "Main clause of a third conditional: would have + past participle.", "why_it": "Frase principale del terzo condizionale: would have + participio passato." },
+    { "type": "gap_fill", "rule": "second", "prompt": "If the supplier offered free shipping, we ___ more often.", "verb": "order", "answers": ["would order", "'d order"], "it": "Se il fornitore offrisse la spedizione gratuita, ordineremmo più spesso.", "why": "Second conditional: would + base form in the main clause.", "why_it": "Secondo condizionale: would + forma base nella frase principale." },
+    { "type": "multiple_choice", "rule": "nowould", "prompt": "If I ___ the answer, I would tell you immediately.", "options": ["knew", "would know", "know"], "answer": "knew", "it": "Se sapessi la risposta, te la direi subito.", "why": "No would in the if-clause: past simple.", "why_it": "Niente would nella frase con if: past simple." },
+    { "type": "multiple_choice", "rule": "wereyou", "prompt": "If I ___ you, I would ask for a written confirmation.", "options": ["were", "am", "would be"], "answer": "were", "it": "Se fossi in te, chiederei una conferma scritta.", "why": "Advice: If I were you.", "why_it": "Consiglio: If I were you." },
+    { "type": "multiple_choice", "rule": "third", "prompt": "We ___ the order if our price had been 5% lower.", "options": ["would have won", "would win", "had won"], "answer": "would have won", "it": "Avremmo vinto l'ordine se il nostro prezzo fosse stato più basso del 5%.", "why": "Unreal past result: would have + past participle.", "why_it": "Risultato irreale nel passato: would have + participio passato." },
+    { "type": "multiple_choice", "rule": "second", "prompt": "If the whole market ___ to bio-based adhesives, our costs would rise.", "options": ["switched", "will switch", "has switched"], "answer": "switched", "it": "Se tutto il mercato passasse agli adesivi bio-based, i nostri costi aumenterebbero.", "why": "Hypothetical future: if + past simple.", "why_it": "Futuro ipotetico: if + past simple." },
+    { "type": "choose_form", "rule": "nowould", "prompt": "If we ___ the risk, we would have tested more samples.", "options": ["had known", "would have known"], "answer": "had known", "it": "Se avessimo saputo del rischio, avremmo testato più campioni.", "why": "No would in the if-clause: past perfect.", "why_it": "Niente would nella frase con if: past perfect." },
+    { "type": "choose_form", "rule": "wereyou", "prompt": "If the foam ___ softer, it would compress more easily.", "options": ["were", "would be"], "answer": "were", "it": "Se la schiuma fosse più morbida, si comprimerebbe più facilmente.", "why": "If-clause with be: were (no would).", "why_it": "Frase con if e be: were (niente would)." },
+    { "type": "choose_form", "rule": "third", "prompt": "If the label hadn't fallen off, the warehouse ___ the box.", "options": ["wouldn't have lost", "wouldn't lose"], "answer": "wouldn't have lost", "it": "Se l'etichetta non si fosse staccata, il magazzino non avrebbe perso la scatola.", "why": "Past result: wouldn't have + past participle.", "why_it": "Risultato passato: wouldn't have + participio passato." },
+    { "type": "correct_mistake", "rule": "nowould", "prompt": "If we would have more space, we would buy a bigger laminator.", "answers": ["If we had more space, we would buy a bigger laminator.", "If we had more space, we'd buy a bigger laminator."], "it": "Se avessimo più spazio, compreremmo un laminatore più grande.", "why": "No would in the if-clause: had.", "why_it": "Niente would nella frase con if: had." },
+    { "type": "correct_mistake", "rule": "third", "prompt": "If we had checked the batch number, we would avoid the complaint.", "answers": ["If we had checked the batch number, we would have avoided the complaint.", "If we had checked the batch number, we'd have avoided the complaint."], "it": "Se avessimo controllato il numero di lotto, avremmo evitato il reclamo.", "why": "Unreal past: would have + past participle.", "why_it": "Passato irreale: would have + participio passato." },
+    { "type": "correct_mistake", "rule": "wereyou", "prompt": "If I am you, I would call the customer today.", "answers": ["If I were you, I would call the customer today.", "If I were you, I'd call the customer today."], "it": "Se fossi in te, chiamerei il cliente oggi.", "why": "Fixed form for advice: If I were you.", "why_it": "Forma fissa per i consigli: If I were you." },
+    { "type": "correct_mistake", "rule": "second", "prompt": "If they reduced the minimum order, we will buy from them.", "answers": ["If they reduced the minimum order, we would buy from them.", "If they reduced the minimum order, we'd buy from them."], "it": "Se riducessero l'ordine minimo, compreremmo da loro.", "why": "Second conditional: past simple + would.", "why_it": "Secondo condizionale: past simple + would." },
+    { "type": "gap_fill", "rule": "nowould", "prompt": "If the truck ___ at 8, we would have loaded it before lunch.", "verb": "arrive", "answers": ["had arrived", "'d arrived"], "it": "Se il camion fosse arrivato alle 8, l'avremmo caricato prima di pranzo.", "why": "If-clause of a third conditional: past perfect, not would have.", "why_it": "Frase con if del terzo condizionale: past perfect, non would have." }
+  ]
+}

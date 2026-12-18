@@ -6,6 +6,7 @@ import { getPlanItem, planItemAfter, nextPlanItem } from '../core/curriculum.js'
 import { score, wrongRules, CHOICE_TYPES } from '../core/grading.js';
 import * as engine from '../lesson-engine.js';
 import { renderSectionBody } from './section.js';
+import { getExplanation } from '../core/content.js';
 
 const LESSON_STEPS = [
   ['review', 'Review'], ['explanation', 'Explanation'], ['exercises', 'Exercises'],
@@ -25,23 +26,6 @@ function stepper(session) {
           <span class="dot">${i < index ? '✓' : i + 1}</span><span class="label">${label}</span>
         </li>`)}
     </ol>`;
-}
-
-function loadingOrError(key, what) {
-  const error = engine.loadError(key);
-  if (error) {
-    return html`
-      <div class="card error-box" role="alert">
-        <p><strong>Could not load ${what}.</strong></p>
-        <p>${error}</p>
-        <button class="btn" data-action="retry" data-key="${key}">Try again</button>
-      </div>`;
-  }
-  return html`
-    <div class="card loading" aria-busy="true">
-      <div class="spinner" aria-hidden="true"></div>
-      <p>Claude is preparing ${what}… This can take up to a minute.</p>
-    </div>`;
 }
 
 // ---------- exercise items ----------
@@ -100,7 +84,6 @@ const VERDICT = {
 function renderResults(set) {
   const items = new Map(set.items.map((i) => [i.id, i]));
   return html`
-    ${set.note ? html`<p class="notice">${set.note}</p>` : ''}
     <ol class="results">
       ${set.results.map((r) => {
         const item = items.get(r.id);
@@ -133,13 +116,11 @@ function scoreBadge(results) {
 
 function reviewStep(session) {
   const set = session.review;
-  if (!set) return loadingOrError('review', 'your review sentences');
   if (!set.results) {
     return html`
       <h3>Review</h3>
       <p class="muted">Three sentences on the previous lesson and on your recurring mistakes.</p>
       ${renderItems('review', set)}
-      ${engine.isLoading('grade-review') ? html`<p class="muted" aria-busy="true">Checking…</p>` : ''}
       <div class="actions"><button class="btn primary" data-action="check" data-set="review">Check answers</button></div>`;
   }
   return html`
@@ -150,28 +131,23 @@ function reviewStep(session) {
 }
 
 function explanationStep(session) {
-  const cached = store.state.lessonCache[session.planId];
-  if (!cached) return loadingOrError('explanation', 'the explanation');
+  const explanation = getExplanation(session.planId);
   return html`
     ${session.reviewSkipped ? html`<p class="muted">No review today: this is your first lesson.</p>` : ''}
     <article class="card explanation">
-      <h3>${cached.explanation.title}</h3>
-      ${renderSectionBody(cached.explanation)}
+      <h3>${explanation.title}</h3>
+      ${renderSectionBody(explanation)}
     </article>
     <div class="actions"><button class="btn primary" data-action="goto" data-step="exercises">Start the exercises</button></div>`;
 }
 
 function exercisesStep(session) {
   const set = session.main;
-  const what = session.kind === 'test' ? 'your review test (20 sentences)' : 'your exercises';
-  if (!set) return loadingOrError('main', what);
-  const checking = engine.isLoading('grade-main');
   return html`
     <h3>${session.kind === 'test' ? 'Review test' : 'Exercises'}</h3>
-    <p class="muted">${set.items.length} sentences. Small spelling mistakes are accepted but flagged.</p>
+    <p class="muted">${set.items.length} sentences. Small spelling mistakes are accepted but flagged. Contractions (doesn't / does not) are both fine.</p>
     ${renderItems('main', set)}
-    ${checking ? html`<p class="muted" aria-busy="true">Claude is checking your answers…</p>` : ''}
-    <div class="actions"><button class="btn primary" data-action="check" data-set="main" ${checking ? 'disabled' : ''}>Submit answers</button></div>`;
+    <div class="actions"><button class="btn primary" data-action="check" data-set="main">Submit answers</button></div>`;
 }
 
 function correctionStep(session) {
@@ -191,15 +167,12 @@ function correctionStep(session) {
 
 function extraStep(session) {
   const set = session.extra;
-  if (!set) return loadingOrError('extra', 'your extra round');
   if (session.step === 'extra') {
-    const checking = engine.isLoading('grade-extra');
     return html`
       <h3>Extra round</h3>
       <p class="muted">Five new sentences only on the rules you got wrong.</p>
       ${renderItems('extra', set)}
-      ${checking ? html`<p class="muted" aria-busy="true">Claude is checking your answers…</p>` : ''}
-      <div class="actions"><button class="btn primary" data-action="check" data-set="extra" ${checking ? 'disabled' : ''}>Submit answers</button></div>`;
+      <div class="actions"><button class="btn primary" data-action="check" data-set="extra">Submit answers</button></div>`;
   }
   return html`
     <h3>Extra round: correction</h3>
@@ -239,7 +212,6 @@ export function renderLesson(container) {
     return;
   }
   const item = getPlanItem(session.planId);
-  engine.ensureData();
   const body = {
     review: reviewStep,
     explanation: explanationStep,
@@ -291,14 +263,13 @@ export function lessonEvents(container, { navigate }) {
     } else if (action === 'goto') {
       engine.goTo(btn.dataset.step);
       window.scrollTo(0, 0);
-    } else if (action === 'retry') {
-      engine.retry(btn.dataset.key);
     } else if (action === 'finish') {
       engine.finish();
       window.scrollTo(0, 0);
     } else if (action === 'start') {
       engine.startItem(btn.dataset.id);
       navigate('#/lesson');
+      window.scrollTo(0, 0);
     } else if (action === 'change-topic') {
       engine.abandon();
       navigate('#/plan');

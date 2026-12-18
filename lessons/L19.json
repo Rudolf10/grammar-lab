@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L19",
+  "title": "Reported statements",
+  "group": "Reported speech",
+  "rules": {
+    "backshift": "tense backshift after a past reporting verb (is → was, will → would, has done / did → had done)",
+    "saytell": "say (something) vs tell (someone): told me, said that, said to me",
+    "timeplace": "changes of time and place words (tomorrow → the next day, here → there)",
+    "optional": "no backshift when the reporting verb is present or the fact is still true"
+  },
+  "explanation": {
+    "summary": "When we report what someone said with a past verb (said, told), the tenses usually move one step back into the past: \"We will ship on Monday\" → He said they would ship on Monday. Time and place words change too.",
+    "rule": [
+      "Backshift: present simple → past simple, present continuous → past continuous, will → would, can → could, may → might, present perfect / past simple → past perfect. \"The parts are ready\" → She said the parts were ready. \"We shipped them\" → He said they had shipped them.",
+      "tell + person (+ that): He told me (that) the price was fixed. say (+ that) without a person: He said (that) the price was fixed. With a person after say we need to: He said to me... (less common). Never: He said me.",
+      "Time and place words change when the moment and place are different: today → that day, tomorrow → the next / following day, yesterday → the day before / the previous day, next week → the following week, here → there, this → that.",
+      "No backshift when the reporting verb is in the present (He says the order is ready) or when the information is still true now (She said the plant is in Turin; it still is). Backshift is always correct, though."
+    ],
+    "why": [
+      "The backshift is logical: we are now later than the moment when the person spoke, so what was present for them is past for us.",
+      "Italian also changes tenses (ha detto che sarebbe arrivato), but Italian uses the condizionale passato where English uses would + base form: He said he would come.",
+      "Tell always needs the person who listens; say focuses on the words. This is one of the most common mistakes in emails: He said me ✗."
+    ],
+    "table": {
+      "caption": "Tense backshift",
+      "headers": ["Direct speech", "Reported speech"],
+      "rows": [
+        ["\"The roll is damaged.\"", "He said the roll was damaged."],
+        ["\"We are checking the stock.\"", "She said they were checking the stock."],
+        ["\"We will send it tomorrow.\"", "He said they would send it the next day."],
+        ["\"We have received the PO.\"", "She told me they had received the PO."],
+        ["\"We shipped it yesterday.\"", "He said they had shipped it the day before."],
+        ["\"I can come on Monday.\"", "She said she could come on Monday."]
+      ]
+    },
+    "examples": [
+      { "en": "The supplier said the material would arrive the following week.", "it": "Il fornitore ha detto che il materiale sarebbe arrivato la settimana seguente.", "note": "will → would, next week → the following week" },
+      { "en": "She told me that the samples had passed the humidity test.", "it": "Mi ha detto che i campioni avevano superato la prova in umidità.", "note": "tell + person, past perfect" },
+      { "en": "The driver said he was waiting at gate 3.", "it": "L'autista ha detto che stava aspettando al cancello 3.", "note": "continuous backshift" },
+      { "en": "Marco said he couldn't join the call.", "it": "Marco ha detto che non poteva partecipare alla call.", "note": "can → could" },
+      { "en": "The customer says the parts fit perfectly.", "it": "Il cliente dice che i pezzi si montano perfettamente.", "note": "present reporting verb: no backshift" },
+      { "en": "He told us the plant is closed in August.", "it": "Ci ha detto che lo stabilimento è chiuso ad agosto.", "note": "still true: backshift optional" },
+      { "en": "They said they had sent the invoice the day before.", "it": "Hanno detto che avevano mandato la fattura il giorno prima.", "note": "yesterday → the day before" }
+    ],
+    "vocabulary": [
+      { "en": "gate (loading dock)", "it": "baia di carico" },
+      { "en": "to fit", "it": "montarsi, adattarsi (dimensionalmente)" },
+      { "en": "to join a call", "it": "partecipare a una call" },
+      { "en": "humidity test", "it": "prova in umidità" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "He said me that the order was ready.", "right": "He told me that the order was ready.", "why": "Tell + person; say without a person." },
+      { "wrong": "She said that she will call us.", "right": "She said that she would call us.", "why": "Backshift: will → would." },
+      { "wrong": "He said they would have sent the parts.", "right": "He said they would send the parts.", "why": "\"Avrebbe spedito\" (future in the past) = would + base form." },
+      { "wrong": "He told that the price was fixed.", "right": "He said that the price was fixed. / He told me that...", "why": "Tell needs a person after it." }
+    ],
+    "false_friends": [
+      { "word": "to reclaim", "looks_like_it": "reclamare", "actually_means_it": "recuperare, bonificare", "note": "\"Fare un reclamo\" = to make / file a complaint." }
+    ],
+    "exceptions": [
+      "Would, could, should, might, must and the past perfect normally don't change: \"You should check it\" → He said I should check it.",
+      "Tell is also used without a person in fixed phrases: tell the truth, tell a lie, tell the difference.",
+      "That is often omitted after say and tell in spoken English."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "backshift", "prompt": "\"We will deliver on Monday.\" → The forwarder said they ___ on Monday.", "verb": "deliver", "answers": ["would deliver"], "it": "Lo spedizioniere ha detto che avrebbero consegnato lunedì.", "why": "Backshift: will → would.", "why_it": "Spostamento dei tempi: will → would." },
+    { "type": "gap_fill", "rule": "backshift", "prompt": "\"We have changed the liner.\" → The supplier told us they ___ the liner.", "verb": "change", "answers": ["had changed"], "it": "Il fornitore ci ha detto che avevano cambiato il liner.", "why": "Backshift: present perfect → past perfect.", "why_it": "Spostamento dei tempi: present perfect → past perfect." },
+    { "type": "gap_fill", "rule": "timeplace", "prompt": "\"I'll call you tomorrow.\" → Last Friday she said she would call me the ___ day.", "verb": "tomorrow", "answers": ["next", "following"], "it": "Venerdì scorso ha detto che mi avrebbe chiamato il giorno dopo.", "why": "tomorrow → the next / following day.", "why_it": "tomorrow → the next / following day." },
+    { "type": "gap_fill", "rule": "optional", "prompt": "The customer says the new gasket ___ much better than the old one.", "verb": "seal", "answers": ["seals"], "it": "Il cliente dice che la nuova guarnizione sigilla molto meglio della vecchia.", "why": "Reporting verb in the present (says): no backshift.", "why_it": "Verbo introduttivo al presente (says): nessuno spostamento." },
+    { "type": "multiple_choice", "rule": "saytell", "prompt": "The quality manager ___ me that the 8D was closed.", "options": ["told", "said", "said to"], "answer": "told", "it": "Il responsabile qualità mi ha detto che l'8D era chiuso.", "why": "Tell + person (me).", "why_it": "Tell + persona (me)." },
+    { "type": "multiple_choice", "rule": "saytell", "prompt": "The buyer ___ that the budget was already approved.", "options": ["said", "told", "told to"], "answer": "said", "it": "Il buyer ha detto che il budget era già approvato.", "why": "No person after the verb: said.", "why_it": "Nessuna persona dopo il verbo: said." },
+    { "type": "multiple_choice", "rule": "backshift", "prompt": "\"The press is not working.\" → The operator said the press ___ working.", "options": ["wasn't", "isn't been", "hasn't"], "answer": "wasn't", "it": "L'operatore ha detto che la pressa non funzionava.", "why": "Backshift: present continuous → past continuous.", "why_it": "Spostamento dei tempi: present continuous → past continuous." },
+    { "type": "multiple_choice", "rule": "timeplace", "prompt": "\"We sent the parts yesterday.\" → Two weeks ago they said they had sent the parts ___.", "options": ["the day before", "yesterday", "tomorrow"], "answer": "the day before", "it": "Due settimane fa hanno detto che avevano spedito i pezzi il giorno prima.", "why": "Different moment: yesterday → the day before.", "why_it": "Momento diverso: yesterday → the day before." },
+    { "type": "choose_form", "rule": "optional", "prompt": "Our agent told me the customer's head office ___ in Munich.", "options": ["is", "will be"], "answer": "is", "it": "Il nostro agente mi ha detto che la sede del cliente è a Monaco.", "why": "Still true now: no backshift needed (was is also correct).", "why_it": "Ancora vero: lo spostamento non è necessario (anche was è corretto)." },
+    { "type": "choose_form", "rule": "backshift", "prompt": "\"I can visit you in May.\" → The engineer said he ___ visit us in May.", "options": ["could", "can be"], "answer": "could", "it": "L'ingegnere ha detto che poteva venirci a trovare a maggio.", "why": "Backshift: can → could.", "why_it": "Spostamento dei tempi: can → could." },
+    { "type": "choose_form", "rule": "timeplace", "prompt": "\"Leave the samples here.\" → He asked me to leave the samples ___.", "options": ["there", "here"], "answer": "there", "it": "Mi ha chiesto di lasciare i campioni lì.", "why": "Different place: here → there.", "why_it": "Luogo diverso: here → there." },
+    { "type": "correct_mistake", "rule": "saytell", "prompt": "The forwarder said me that the truck was full.", "answers": ["The forwarder told me that the truck was full.", "The forwarder told me the truck was full.", "The forwarder said to me that the truck was full."], "it": "Lo spedizioniere mi ha detto che il camion era pieno.", "why": "Tell + person, or say to + person.", "why_it": "Tell + persona, oppure say to + persona." },
+    { "type": "correct_mistake", "rule": "backshift", "prompt": "Last week the buyer said he will send the forecast.", "answers": ["Last week the buyer said he would send the forecast."], "it": "La settimana scorsa il buyer ha detto che avrebbe mandato il forecast.", "why": "Backshift: will → would.", "why_it": "Spostamento dei tempi: will → would." },
+    { "type": "correct_mistake", "rule": "timeplace", "prompt": "In March she told me the audit was next week.", "answers": ["In March she told me the audit was the following week.", "In March she told me the audit was the next week."], "it": "A marzo mi ha detto che l'audit era la settimana seguente.", "why": "Reported from a different time: next week → the following week.", "why_it": "Riportato da un momento diverso: next week → the following week." },
+    { "type": "correct_mistake", "rule": "optional", "prompt": "The customer says that the parts were perfect.", "answers": ["The customer says that the parts are perfect.", "The customer says the parts are perfect."], "it": "Il cliente dice che i pezzi sono perfetti.", "why": "Present reporting verb (says) and present situation: no backshift.", "why_it": "Verbo introduttivo al presente (says) e situazione presente: nessuno spostamento." },
+    { "type": "gap_fill", "rule": "saytell", "prompt": "Could you ___ Laura that the meeting has moved to 3 p.m.?", "verb": "say / tell", "answers": ["tell"], "it": "Potresti dire a Laura che la riunione è stata spostata alle 15?", "why": "Person after the verb (Laura): tell.", "why_it": "Persona dopo il verbo (Laura): tell." }
+  ]
+}

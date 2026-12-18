@@ -4,7 +4,9 @@ import { html, mount, pct, formatDate } from '../ui.js';
 import { store } from '../store.js';
 import { LESSONS, TESTS, PLAN, getPlanItem, nextPlanItem } from '../core/curriculum.js';
 import { topRecurring } from '../core/tracker.js';
-import { isConfigured } from '../api.js';
+
+/** "1 rule", "2 rules" */
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 const STEP_NAMES = {
   review: 'review', explanation: 'explanation', exercises: 'exercises', correction: 'correction',
@@ -26,7 +28,6 @@ export function renderDashboard(container) {
   mount(container, html`
     <section class="dashboard">
       <h2>Dashboard</h2>
-      ${isConfigured() ? '' : html`<p class="notice">To generate lessons, add your Claude API key in <a href="#/settings">Settings</a>, or turn on Demo mode there to try the app.</p>`}
       <div class="grid">
         <div class="card stat">
           <h3>Progress</h3>
@@ -34,7 +35,7 @@ export function renderDashboard(container) {
             <div class="bar" style="width:${planPct}%"></div>
           </div>
           <p><strong>${lessonsDone}/${LESSONS.length}</strong> lessons · <strong>${testsDone}/${TESTS.length}</strong> review tests</p>
-          <p class="muted">${Object.keys(handbook).length} handbook sections · ${Object.keys(mistakes).length} rules in the tracker</p>
+          <p class="muted">${plural(Object.keys(handbook).length, 'handbook section')} · ${plural(Object.keys(mistakes).length, 'rule')} in the tracker</p>
         </div>
 
         <div class="card stat next">

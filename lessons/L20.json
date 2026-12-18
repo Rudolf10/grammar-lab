@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L20",
+  "title": "Reported questions, requests and reporting verbs",
+  "group": "Reported speech",
+  "rules": {
+    "yesno": "reported yes/no questions: asked if / whether + statement order",
+    "wh": "reported wh- questions: asked when / where / why + subject + verb (no do / did)",
+    "request": "reported requests and orders: ask / tell + person + (not) to + base form",
+    "verbs": "reporting verbs and their patterns: suggest / recommend + -ing or that, promise / agree / refuse + to, deny + -ing, confirm + that"
+  },
+  "explanation": {
+    "summary": "Reported questions use statement word order, like the indirect questions of Lesson 10, plus the backshift of Lesson 19. Requests use ask / tell + person + to. Many reporting verbs (suggest, promise, deny) are more precise than say, but each has its own pattern.",
+    "rule": [
+      "Yes/no questions: ask + (person) + if / whether + subject + verb. \"Is the tape RoHS compliant?\" → He asked (me) if the tape was RoHS compliant. No question mark, no inversion.",
+      "Wh- questions: ask + question word + subject + verb, without do / does / did. \"When will you ship?\" → She asked when we would ship. \"Why did the parts fail?\" → He asked why the parts had failed.",
+      "Requests and orders: ask / tell + person + to + base form. Negative: not to. \"Please send the CoC\" → She asked me to send the CoC. \"Don't stack the boxes\" → He told us not to stack the boxes.",
+      "Reporting verbs: promise / agree / refuse / offer + to + base form (They promised to deliver by Friday). suggest / recommend + -ing or + that + subject + base form (He suggested using a primer / suggested that we use a primer). deny / admit + -ing (They denied changing the formulation). confirm / explain + that."
+    ],
+    "why": [
+      "A reported question is no longer a question: it is information about a question. That is why the word order is the same as a statement.",
+      "Suggest is the most common trap for Italians: \"Mi ha suggerito di usare\" is not He suggested me to use, but He suggested (that) I use / He suggested using.",
+      "Reporting verbs make an email more precise and professional: The supplier confirmed / denied / promised... says much more than The supplier said."
+    ],
+    "table": {
+      "caption": "Common reporting verb patterns",
+      "headers": ["Verb", "Pattern", "Example"],
+      "rows": [
+        ["ask / tell", "+ person + (not) to + base form", "She asked me to send the drawing."],
+        ["promise / agree / refuse / offer", "+ to + base form", "They promised to ship on Friday."],
+        ["suggest / recommend", "+ -ing / + that + subject + base form", "He recommended using a primer."],
+        ["deny / admit", "+ -ing", "The supplier denied changing the resin."],
+        ["confirm / explain", "+ that", "They confirmed that the parts were ready."]
+      ]
+    },
+    "examples": [
+      { "en": "The buyer asked whether we could reduce the minimum order quantity.", "it": "Il buyer ha chiesto se potessimo ridurre il quantitativo minimo d'ordine.", "note": "yes/no question" },
+      { "en": "She asked me when the new die would be ready.", "it": "Mi ha chiesto quando sarebbe stata pronta la nuova fustella.", "note": "wh- question: statement order" },
+      { "en": "The customer asked why the delivery had been late.", "it": "Il cliente ha chiesto perché la consegna fosse stata in ritardo.", "note": "no did" },
+      { "en": "The plant manager told us not to stack more than three pallets.", "it": "Il direttore di stabilimento ci ha detto di non impilare più di tre pallet.", "note": "tell + not to" },
+      { "en": "The supplier promised to send the corrective action plan by Monday.", "it": "Il fornitore ha promesso di inviare il piano di azioni correttive entro lunedì.", "note": "promise + to" },
+      { "en": "Our application engineer suggested using a thicker foam.", "it": "Il nostro application engineer ha suggerito di usare una schiuma più spessa.", "note": "suggest + -ing" },
+      { "en": "They denied changing the adhesive formulation.", "it": "Hanno negato di aver cambiato la formulazione dell'adesivo.", "note": "deny + -ing" }
+    ],
+    "vocabulary": [
+      { "en": "minimum order quantity (MOQ)", "it": "quantitativo minimo d'ordine" },
+      { "en": "corrective action", "it": "azione correttiva" },
+      { "en": "to stack", "it": "impilare, sovrapporre" },
+      { "en": "application engineer", "it": "ingegnere applicativo" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "He asked me when will the parts arrive.", "right": "He asked me when the parts would arrive.", "why": "Statement order and backshift." },
+      { "wrong": "She suggested me to use a primer.", "right": "She suggested (that) I use a primer. / She suggested using a primer.", "why": "Suggest is never followed by person + to." },
+      { "wrong": "He told me to not open the box.", "right": "He told me not to open the box.", "why": "Negative request: not to + base form." },
+      { "wrong": "The customer asked if we can ship earlier.", "right": "The customer asked if we could ship earlier.", "why": "Backshift after asked: can → could." }
+    ],
+    "false_friends": [
+      { "word": "to pretend", "looks_like_it": "pretendere", "actually_means_it": "fingere", "note": "\"Il cliente pretende una risposta\" = the customer demands / expects an answer." },
+      { "word": "to discuss about", "looks_like_it": "discutere di", "actually_means_it": "(errore) discuss non vuole about", "note": "We discussed the price, not discussed about the price." }
+    ],
+    "exceptions": [
+      "With wh- questions about the subject, the order doesn't change: \"Who sent the file?\" → He asked who had sent the file.",
+      "Whether is preferred before or not and in formal emails: She asked whether or not the price included transport.",
+      "Recommend can also take person + to in modern English (I recommend you to...), but recommend that you / recommend + -ing are safer."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "yesno", "prompt": "\"Is the price valid until December?\" → The buyer asked ___ the price was valid until December.", "verb": "if / whether", "answers": ["if", "whether"], "it": "Il buyer ha chiesto se il prezzo fosse valido fino a dicembre.", "why": "Reported yes/no question: if / whether.", "why_it": "Domanda sì/no riportata: if / whether." },
+    { "type": "gap_fill", "rule": "wh", "prompt": "\"Where do you buy the raw material?\" → The auditor asked where we ___ the raw material.", "verb": "buy", "answers": ["bought"], "it": "L'auditor ha chiesto dove comprassimo la materia prima.", "why": "No do in reported questions; backshift: buy → bought.", "why_it": "Niente do nelle domande riportate; spostamento dei tempi: buy → bought." },
+    { "type": "gap_fill", "rule": "request", "prompt": "The customer asked us ___ the parts in antistatic bags.", "verb": "pack", "answers": ["to pack"], "it": "Il cliente ci ha chiesto di imballare i pezzi in sacchetti antistatici.", "why": "Request: ask + person + to + base form.", "why_it": "Richiesta: ask + persona + to + forma base." },
+    { "type": "gap_fill", "rule": "verbs", "prompt": "The supplier refused ___ the price for another year.", "verb": "fix", "answers": ["to fix"], "it": "Il fornitore si è rifiutato di bloccare il prezzo per un altro anno.", "why": "refuse + to + base form.", "why_it": "refuse + to + forma base." },
+    { "type": "multiple_choice", "rule": "wh", "prompt": "She asked me why ___ late.", "options": ["the truck was", "was the truck", "did the truck be"], "answer": "the truck was", "it": "Mi ha chiesto perché il camion fosse in ritardo.", "why": "Reported question: subject + verb.", "why_it": "Domanda riportata: soggetto + verbo." },
+    { "type": "multiple_choice", "rule": "request", "prompt": "The safety officer told the visitors ___ the yellow line.", "options": ["not to cross", "to not crossing", "don't cross"], "answer": "not to cross", "it": "Il responsabile della sicurezza ha detto ai visitatori di non oltrepassare la linea gialla.", "why": "Negative order: tell + person + not to + base form.", "why_it": "Ordine negativo: tell + persona + not to + forma base." },
+    { "type": "multiple_choice", "rule": "verbs", "prompt": "Our engineer ___ using a silicone adhesive for the high-temperature area.", "options": ["recommended", "promised", "agreed"], "answer": "recommended", "it": "Il nostro ingegnere ha consigliato di usare un adesivo siliconico per la zona ad alta temperatura.", "why": "recommend + -ing. Promise and agree take to + base form.", "why_it": "recommend + -ing. Promise e agree vogliono to + forma base." },
+    { "type": "multiple_choice", "rule": "yesno", "prompt": "The customer asked ___ we had any stock of the 0.5 mm foam.", "options": ["whether", "that", "do"], "answer": "whether", "it": "Il cliente ha chiesto se avessimo scorte della schiuma da 0,5 mm.", "why": "Reported yes/no question: whether / if.", "why_it": "Domanda sì/no riportata: whether / if." },
+    { "type": "choose_form", "rule": "verbs", "prompt": "The supplier denied ___ the wrong liner.", "options": ["using", "to use"], "answer": "using", "it": "Il fornitore ha negato di aver usato il liner sbagliato.", "why": "deny + -ing.", "why_it": "deny + -ing." },
+    { "type": "choose_form", "rule": "wh", "prompt": "He asked how many parts ___ per hour.", "options": ["we could produce", "could we produce"], "answer": "we could produce", "it": "Ha chiesto quanti pezzi potessimo produrre all'ora.", "why": "Statement order in reported questions.", "why_it": "Ordine affermativo nelle domande riportate." },
+    { "type": "choose_form", "rule": "request", "prompt": "My manager ___ me to prepare the cost analysis by Thursday.", "options": ["asked", "said"], "answer": "asked", "it": "Il mio responsabile mi ha chiesto di preparare l'analisi dei costi entro giovedì.", "why": "ask + person + to. Say cannot be followed by person + to.", "why_it": "ask + persona + to. Say non può essere seguito da persona + to." },
+    { "type": "correct_mistake", "rule": "verbs", "prompt": "The technician suggested me to clean the rollers.", "answers": ["The technician suggested that I clean the rollers.", "The technician suggested I clean the rollers.", "The technician suggested cleaning the rollers.", "The technician suggested that I should clean the rollers."], "it": "Il tecnico mi ha suggerito di pulire i rulli.", "why": "suggest + that + subject + base form, or suggest + -ing. Never suggest + person + to.", "why_it": "suggest + that + soggetto + forma base, oppure suggest + -ing. Mai suggest + persona + to." },
+    { "type": "correct_mistake", "rule": "wh", "prompt": "The auditor asked how often do we calibrate the gauges.", "answers": ["The auditor asked how often we calibrated the gauges.", "The auditor asked how often we calibrate the gauges."], "it": "L'auditor ha chiesto ogni quanto tariamo gli strumenti di misura.", "why": "No do in reported questions: how often we calibrated.", "why_it": "Niente do nelle domande riportate: how often we calibrated." },
+    { "type": "correct_mistake", "rule": "request", "prompt": "She told me to not send the invoice before delivery.", "answers": ["She told me not to send the invoice before delivery."], "it": "Mi ha detto di non mandare la fattura prima della consegna.", "why": "Negative request: not to + base form.", "why_it": "Richiesta negativa: not to + forma base." },
+    { "type": "correct_mistake", "rule": "yesno", "prompt": "He asked me if could we change the core diameter.", "answers": ["He asked me if we could change the core diameter.", "He asked me whether we could change the core diameter."], "it": "Mi ha chiesto se potessimo cambiare il diametro dell'anima.", "why": "After if: subject + verb (we could).", "why_it": "Dopo if: soggetto + verbo (we could)." },
+    { "type": "gap_fill", "rule": "verbs", "prompt": "Finally the forwarder agreed ___ the extra cost of the second delivery.", "verb": "cover", "answers": ["to cover"], "it": "Alla fine lo spedizioniere ha accettato di coprire il costo extra della seconda consegna.", "why": "agree + to + base form.", "why_it": "agree + to + forma base." }
+  ]
+}
