@@ -63,7 +63,7 @@ export function topRecurring(mistakes, n = 5) {
   return recurringMistakes(mistakes).slice(0, n);
 }
 
-/** Compact catalogue sent to Claude so it reuses existing rule ids instead of inventing new ones. */
+/** Compact list of the rules in the tracker. */
 export function ruleCatalog(mistakes, limit = 60) {
   return sortedMistakes(mistakes)
     .slice(0, limit)

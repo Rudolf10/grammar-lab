@@ -1,6 +1,6 @@
 // Application state held in memory and saved to localStorage after every change.
 
-import { loadState, saveState, defaultState, API_KEY_KEY } from './core/storage.js';
+import { loadState, saveState, defaultState } from './core/storage.js';
 
 export const store = {
   state: loadState(window.localStorage),
@@ -30,11 +30,4 @@ export const store = {
     this.state = defaultState();
     this.save();
   },
-};
-
-// The API key is kept apart from the state so it is never exported.
-export const apiKeyStore = {
-  get: () => window.localStorage.getItem(API_KEY_KEY) || '',
-  set: (key) => window.localStorage.setItem(API_KEY_KEY, key.trim()),
-  clear: () => window.localStorage.removeItem(API_KEY_KEY),
 };

@@ -1,13 +1,11 @@
-// Grammar handbook: sections that grow automatically from lessons and from
-// gaps found while correcting exercises. Pure functions only.
+// Grammar handbook: sections that grow automatically from completed lessons and from
+// mistakes on rules of other lessons (gaps outside the day's topic). Pure functions only.
 //
-// Section shape (same field names as Claude's explanation JSON):
+// Section shape (same field names as a lesson explanation):
 // { id, title, group, lessonId|null, createdAt, updatedAt, summary, rule:string[], why:string[],
 //   table:{caption, headers:string[], rows:string[][]}|null, examples:[{en,it,note}],
 //   vocabulary:[{en,it}], italian_mistakes:[{wrong,right,why}],
 //   false_friends:[{word,looks_like_it,actually_means_it,note}], exceptions:string[] }
-
-import { slugify } from './tracker.js';
 
 const LIST_FIELDS = ['rule', 'why', 'examples', 'vocabulary', 'italian_mistakes', 'false_friends', 'exceptions'];
 
@@ -40,7 +38,7 @@ function mergeList(existing = [], incoming = []) {
   return [out, added];
 }
 
-/** Build the handbook section for a lesson from Claude's explanation. */
+/** Build the handbook section for a lesson from its explanation. */
 export function sectionFromExplanation(lesson, explanation, date = new Date().toISOString()) {
   const section = emptySection(lesson.id, lesson.title, lesson.group, lesson.id, date);
   return {
@@ -88,28 +86,6 @@ export function upsertSection(handbook, incoming, date = new Date().toISOString(
     handbook: { ...handbook, [existing.id]: merged },
     change: { id: existing.id, title: existing.title, action: 'expanded' },
   };
-}
-
-/**
- * Apply a "gap" update proposed by Claude during correction
- * ({section_id, title, summary, rule[], examples[], italian_mistakes[]}).
- * Matches an existing section by id or by title (case-insensitive).
- */
-export function applyGapUpdate(handbook, update, date = new Date().toISOString()) {
-  const wantedId = slugify(update.section_id || update.title);
-  const byTitle = Object.values(handbook).find(
-    (s) => s.title.trim().toLowerCase() === String(update.title).trim().toLowerCase(),
-  );
-  const id = handbook[wantedId] ? wantedId : byTitle ? byTitle.id : wantedId;
-  const target = handbook[id];
-  const incoming = {
-    ...emptySection(id, target?.title || update.title, target?.group || 'Extra topics', target?.lessonId || null, date),
-    summary: update.summary || '',
-    rule: update.rule || [],
-    examples: update.examples || [],
-    italian_mistakes: update.italian_mistakes || [],
-  };
-  return upsertSection(handbook, incoming, date);
 }
 
 /** Sections in a readable order: lesson sections by lesson id, then extra topics by title. */

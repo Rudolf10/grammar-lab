@@ -1,0 +1,83 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L10",
+  "title": "Indirect questions and question tags",
+  "group": "Questions",
+  "rules": {
+    "order": "indirect questions: statement word order (subject + verb)",
+    "ifwhether": "if / whether in indirect yes/no questions",
+    "nodo": "no do / does / did in indirect questions",
+    "tags": "question tags: opposite auxiliary (isn't it? didn't they?)"
+  },
+  "explanation": {
+    "summary": "Indirect questions (Could you tell me..., Do you know..., I'd like to know...) are more polite. After the introduction, the word order is the same as in a statement, without do / does / did. Question tags (..., isn't it?) ask for confirmation.",
+    "rule": [
+      "Indirect question = polite introduction + question word + subject + verb: Could you tell me when the order will ship? (not when will the order ship). Do you know where the warehouse is?",
+      "No do / does / did: Where do you buy the material? → Can you tell me where you buy the material? Why did the parts fail? → I don't know why the parts failed.",
+      "Yes/no questions use if or whether: Is the tape RoHS compliant? → Do you know if / whether the tape is RoHS compliant?",
+      "Question tags: positive sentence → negative tag; negative sentence → positive tag. Use the same auxiliary (or do / does / did if there is none): The samples arrived yesterday, didn't they? You can send it today, can't you? This adhesive isn't suitable for PP, is it?"
+    ],
+    "why": [
+      "In an indirect question the real question is inside a bigger sentence, so it is no longer a question: it becomes a normal statement. That is why the auxiliary does not move in front of the subject.",
+      "In business emails indirect questions are the standard polite form: \"Could you let me know whether...\" sounds much softer than a direct question.",
+      "Question tags are like Italian \"vero?\" or \"no?\", but English repeats the auxiliary of the sentence. Falling intonation = you expect agreement; rising = a real question."
+    ],
+    "table": {
+      "caption": "Direct → indirect",
+      "headers": ["Direct question", "Indirect question"],
+      "rows": [
+        ["When will the order ship?", "Could you tell me when the order will ship?"],
+        ["Where is the warehouse?", "Do you know where the warehouse is?"],
+        ["How much does it cost?", "I'd like to know how much it costs."],
+        ["Is the tape RoHS compliant?", "Do you know if / whether the tape is RoHS compliant?"]
+      ]
+    },
+    "examples": [
+      { "en": "Could you tell me when the order will ship?", "it": "Potrebbe dirmi quando verrà spedito l'ordine?", "note": "statement order" },
+      { "en": "Do you know if the tape is RoHS compliant?", "it": "Sa se il nastro è conforme RoHS?", "note": "yes/no → if" },
+      { "en": "I'd like to know how much the tooling costs.", "it": "Vorrei sapere quanto costa l'attrezzatura.", "note": "no does" },
+      { "en": "Could you let me know whether you can reduce the lead time?", "it": "Potrebbe farmi sapere se potete ridurre il tempo di consegna?", "note": "whether: formal" },
+      { "en": "The samples arrived yesterday, didn't they?", "it": "I campioni sono arrivati ieri, vero?", "note": "tag with did" },
+      { "en": "This adhesive isn't suitable for PP, is it?", "it": "Questo adesivo non è adatto al PP, vero?", "note": "negative sentence → positive tag" },
+      { "en": "You haven't sent the invoice yet, have you?", "it": "Non hai ancora mandato la fattura, vero?", "note": "same auxiliary: have" }
+    ],
+    "vocabulary": [
+      { "en": "compliant (with)", "it": "conforme (a)" },
+      { "en": "tooling", "it": "attrezzatura (fustelle, utensili)" },
+      { "en": "to let someone know", "it": "far sapere a qualcuno" },
+      { "en": "warehouse", "it": "magazzino" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Could you tell me where is the warehouse?", "right": "Could you tell me where the warehouse is?", "why": "Indirect question: subject + verb." },
+      { "wrong": "I don't know why did the parts fail.", "right": "I don't know why the parts failed.", "why": "No did in indirect questions: the past goes on the verb." },
+      { "wrong": "The meeting is at three, doesn't it?", "right": "The meeting is at three, isn't it?", "why": "The tag repeats the auxiliary of the sentence (is → isn't)." }
+    ],
+    "false_friends": [
+      { "word": "to control", "looks_like_it": "controllare (verificare)", "actually_means_it": "comandare, regolare", "note": "\"Controllare\" (verificare) = check, inspect." }
+    ],
+    "exceptions": [
+      "After I am the tag is aren't I? (I'm right, aren't I?).",
+      "After imperatives and Let's: Send it today, will you? Let's start, shall we?"
+    ]
+  },
+  "exercises": [
+    { "type": "multiple_choice", "rule": "order", "prompt": "Could you tell me when ___?", "options": ["the order will ship", "will the order ship", "does the order ship"], "answer": "the order will ship", "it": "Potrebbe dirmi quando verrà spedito l'ordine?", "why": "Indirect question: subject + verb, as in a statement.", "why_it": "Domanda indiretta: soggetto + verbo, come in una frase affermativa." },
+    { "type": "multiple_choice", "rule": "ifwhether", "prompt": "Do you know ___ the tape is RoHS compliant?", "options": ["if", "that", "what"], "answer": "if", "it": "Sa se il nastro è conforme RoHS?", "why": "An indirect yes/no question is introduced by if or whether.", "why_it": "Una domanda indiretta sì/no è introdotta da if o whether." },
+    { "type": "multiple_choice", "rule": "tags", "prompt": "The samples arrived yesterday, ___?", "options": ["didn't they", "haven't they", "weren't they"], "answer": "didn't they", "it": "I campioni sono arrivati ieri, vero?", "why": "Past simple without auxiliary: the tag uses did; positive sentence → negative tag.", "why_it": "Past simple senza ausiliare: il tag usa did; frase positiva → tag negativo." },
+    { "type": "multiple_choice", "rule": "tags", "prompt": "You can send the drawing today, ___?", "options": ["can't you", "don't you", "won't you"], "answer": "can't you", "it": "Puoi mandare il disegno oggi, vero?", "why": "The tag repeats the modal of the sentence: can → can't.", "why_it": "Il tag ripete il modale della frase: can → can't." },
+    { "type": "choose_form", "rule": "nodo", "prompt": "Can you tell me where ___ the material?", "options": ["you buy", "do you buy"], "answer": "you buy", "it": "Puoi dirmi dove compri il materiale?", "why": "No do in indirect questions: subject + verb.", "why_it": "Niente do nelle domande indirette: soggetto + verbo." },
+    { "type": "choose_form", "rule": "order", "prompt": "I'd like to know how much ___.", "options": ["it costs", "does it cost"], "answer": "it costs", "it": "Vorrei sapere quanto costa.", "why": "Indirect question: statement order and no does.", "why_it": "Domanda indiretta: ordine affermativo e niente does." },
+    { "type": "choose_form", "rule": "tags", "prompt": "This adhesive isn't suitable for PP, ___?", "options": ["is it", "isn't it"], "answer": "is it", "it": "Questo adesivo non è adatto al PP, vero?", "why": "Negative sentence → positive tag.", "why_it": "Frase negativa → tag positivo." },
+    { "type": "choose_form", "rule": "ifwhether", "prompt": "The customer asked ___ we could reduce the lead time.", "options": ["whether", "that"], "answer": "whether", "it": "Il cliente ha chiesto se potessimo ridurre il tempo di consegna.", "why": "Reported yes/no question: whether (or if), not that.", "why_it": "Domanda sì/no riportata: whether (o if), non that." },
+    { "type": "gap_fill", "rule": "tags", "prompt": "The new liner works better, ___ it?", "verb": "do", "answers": ["doesn't"], "it": "Il nuovo liner funziona meglio, vero?", "why": "Present simple, he/she/it, positive: the tag is doesn't it?", "why_it": "Present simple, he/she/it, positivo: il tag è doesn't it?" },
+    { "type": "gap_fill", "rule": "tags", "prompt": "You haven't sent the invoice yet, ___ you?", "verb": "have", "answers": ["have"], "it": "Non hai ancora mandato la fattura, vero?", "why": "Negative sentence with haven't → positive tag with have.", "why_it": "Frase negativa con haven't → tag positivo con have." },
+    { "type": "gap_fill", "rule": "order", "prompt": "Do you know what time the courier ___?", "verb": "come", "answers": ["comes", "is coming", "'s coming", "will come", "'ll come"], "it": "Sai a che ora arriva il corriere?", "why": "Indirect question: subject + verb with normal form (comes), no does.", "why_it": "Domanda indiretta: soggetto + verbo nella forma normale (comes), niente does." },
+    { "type": "gap_fill", "rule": "nodo", "prompt": "Could you tell me how long the peel test ___?", "verb": "take", "answers": ["takes", "will take", "'ll take"], "it": "Potrebbe dirmi quanto dura il peel test?", "why": "No does in an indirect question: the verb takes the -s directly.", "why_it": "Niente does nella domanda indiretta: il verbo prende direttamente la -s." },
+    { "type": "correct_mistake", "rule": "order", "prompt": "Could you tell me where is the warehouse?", "answers": ["Could you tell me where the warehouse is?"], "it": "Potrebbe dirmi dov'è il magazzino?", "why": "Indirect question: subject (the warehouse) + verb (is).", "why_it": "Domanda indiretta: soggetto (the warehouse) + verbo (is)." },
+    { "type": "correct_mistake", "rule": "nodo", "prompt": "I don't know why did the parts fail.", "answers": ["I don't know why the parts failed."], "it": "Non so perché i pezzi non abbiano superato la prova.", "why": "No did in an indirect question: the past is on the verb (failed).", "why_it": "Niente did nella domanda indiretta: il passato va sul verbo (failed)." },
+    { "type": "correct_mistake", "rule": "ifwhether", "prompt": "I'd like to know are the samples ready.", "answers": ["I'd like to know if the samples are ready.", "I'd like to know whether the samples are ready."], "it": "Vorrei sapere se i campioni sono pronti.", "why": "Indirect yes/no question: if / whether + subject + verb.", "why_it": "Domanda indiretta sì/no: if / whether + soggetto + verbo." },
+    { "type": "correct_mistake", "rule": "tags", "prompt": "The meeting is at three, doesn't it?", "answers": ["The meeting is at three, isn't it?"], "it": "La riunione è alle tre, vero?", "why": "The tag repeats the verb of the sentence: is → isn't it?", "why_it": "Il tag ripete il verbo della frase: is → isn't it?" },
+    { "type": "gap_fill", "rule": "nodo", "prompt": "Can you find out why the customer ___ the last delivery?", "verb": "refuse", "answers": ["refused"], "it": "Puoi scoprire perché il cliente ha rifiutato l'ultima consegna?", "why": "Indirect question about the past: no did, the verb is in the past simple.", "why_it": "Domanda indiretta sul passato: niente did, il verbo va al past simple." }
+  ]
+}

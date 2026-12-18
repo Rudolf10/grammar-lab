@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L04",
+  "title": "Past simple vs present perfect",
+  "group": "Tenses",
+  "rules": {
+    "finished": "past simple with a finished time (yesterday, last week, in 2021, ago)",
+    "uptonow": "present perfect for a period up to now (so far, this year, recently)",
+    "yet": "present perfect with already, yet, just",
+    "ever": "present perfect with ever / never (experience)",
+    "when": "questions with when / what time → past simple"
+  },
+  "explanation": {
+    "summary": "Past simple = finished action at a finished time (yesterday, last week). Present perfect = past action connected to now: the time is not finished, the time is not said, or the result matters now.",
+    "rule": [
+      "Present perfect: have / has + past participle (shipped, sent, done). Negative: haven't / hasn't. Question: Have you...? Has it...?",
+      "Use the past simple when you say or think of WHEN it happened, and that time is over: yesterday, last week, in 2021, two days ago, on Monday, when I was in Turin. Questions with when also take the past simple.",
+      "Use the present perfect when the time is not given or not finished: already, yet, just, ever, never, so far, recently, this week / this year, up to now. It focuses on the result or the experience, not on the moment.",
+      "Position: already and just go between have and the participle (has already arrived); yet goes at the end (hasn't arrived yet); ever and never go before the participle (have never seen)."
+    ],
+    "why": [
+      "This is the most common tense mistake for Italians, because the passato prossimo covers both ideas. \"Ho spedito i campioni ieri\" = I shipped the samples yesterday (finished time). \"Ho già spedito i campioni\" = I have already shipped the samples (result now, no time).",
+      "Ask yourself: \"Is there a finished time in the sentence or in my head?\" If yes → past simple. If the sentence is about now (is it done yet? how many so far? have you ever...?) → present perfect.",
+      "A conversation often starts with the present perfect (news, result) and continues with the past simple (details): We have received your complaint. It arrived on Monday and our lab checked the parts yesterday."
+    ],
+    "table": {
+      "caption": "Which tense?",
+      "headers": ["", "Past simple", "Present perfect"],
+      "rows": [
+        ["Time", "finished, stated", "not stated or not finished"],
+        ["Signal words", "yesterday, last week, ago, in 2021, when?", "already, yet, just, ever, never, so far, this year"],
+        ["Example", "We shipped the parts on Monday.", "We have already shipped the parts."],
+        ["Question", "When did you send the quote?", "Have you sent the quote yet?"]
+      ]
+    },
+    "examples": [
+      { "en": "We have received your complaint and we are checking the parts.", "it": "Abbiamo ricevuto il vostro reclamo e stiamo controllando i pezzi.", "note": "news, result now" },
+      { "en": "The complaint arrived on Monday.", "it": "Il reclamo è arrivato lunedì.", "note": "detail with a finished time" },
+      { "en": "The customer hasn't approved the drawing yet.", "it": "Il cliente non ha ancora approvato il disegno.", "note": "yet: end of the sentence" },
+      { "en": "The lab has just finished the shear test.", "it": "Il laboratorio ha appena finito il test di taglio.", "note": "just: between has and the participle" },
+      { "en": "Have you ever worked with silicone foams?", "it": "Hai mai lavorato con schiume siliconiche?", "note": "experience" },
+      { "en": "So far this year we have had three complaints.", "it": "Finora quest'anno abbiamo avuto tre reclami.", "note": "period up to now" },
+      { "en": "When did you send the quotation?", "it": "Quando hai inviato l'offerta?", "note": "when → past simple" }
+    ],
+    "vocabulary": [
+      { "en": "salt-spray test", "it": "test in nebbia salina" },
+      { "en": "shear test", "it": "test di taglio" },
+      { "en": "so far", "it": "finora" },
+      { "en": "plant", "it": "stabilimento" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "I have spoken with the customer yesterday.", "right": "I spoke with the customer yesterday.", "why": "\"Ieri\" = finished time → past simple." },
+      { "wrong": "When have you sent the samples?", "right": "When did you send the samples?", "why": "Questions with when ask for a moment → past simple." },
+      { "wrong": "The new liner already has arrived.", "right": "The new liner has already arrived.", "why": "already goes between has and the participle." },
+      { "wrong": "Did you send the quote yet?", "right": "Have you sent the quote yet?", "why": "yet goes with the present perfect in British and international English." }
+    ],
+    "false_friends": [
+      { "word": "actual", "looks_like_it": "attuale", "actually_means_it": "reale, effettivo", "note": "\"Attuale\" = current. The actual value = il valore reale." }
+    ],
+    "exceptions": [
+      "American English often uses the past simple with just, already and yet (Did you send it yet?). In international business writing the present perfect is safer.",
+      "been and gone: He has gone to the customer (he is there now) vs He has been to the customer (he went and came back)."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "yet", "prompt": "The customer ___ the new datasheet yet.", "verb": "not receive", "answers": ["hasn't received", "has not received"], "it": "Il cliente non ha ancora ricevuto la nuova scheda tecnica.", "why": "yet = up to now, the datasheet could still arrive: present perfect negative (hasn't received).", "why_it": "yet = fino ad ora, la scheda può ancora arrivare: present perfect negativo (hasn't received)." },
+    { "type": "gap_fill", "rule": "finished", "prompt": "We ___ the first batch on 3 March.", "verb": "deliver", "answers": ["delivered"], "it": "Abbiamo consegnato il primo lotto il 3 marzo.", "why": "A precise, finished date: past simple.", "why_it": "Una data precisa e conclusa: past simple." },
+    { "type": "gap_fill", "rule": "yet", "prompt": "Good news: the lab has just ___ the salt-spray test.", "verb": "finish", "answers": ["finished"], "it": "Buone notizie: il laboratorio ha appena finito il test in nebbia salina.", "why": "has just + past participle: an action completed a moment ago, important now.", "why_it": "has just + participio passato: un'azione appena conclusa, importante ora." },
+    { "type": "gap_fill", "rule": "ever", "prompt": "We ___ this supplier before, so we don't know their quality.", "verb": "never use", "answers": ["have never used", "'ve never used"], "it": "Non abbiamo mai usato questo fornitore prima, quindi non conosciamo la sua qualità.", "why": "Experience up to now, no time given: present perfect with never (before the participle).", "why_it": "Esperienza fino ad ora, senza un tempo preciso: present perfect con never (prima del participio)." },
+    { "type": "gap_fill", "rule": "uptonow", "prompt": "Prices of silicone ___ by 8% since January.", "verb": "increase", "answers": ["have increased", "'ve increased"], "it": "I prezzi del silicone sono aumentati dell'8% da gennaio.", "why": "since January = from January up to now: present perfect.", "why_it": "since January = da gennaio fino ad ora: present perfect." },
+    { "type": "multiple_choice", "rule": "when", "prompt": "When ___ the customer send the complaint?", "options": ["did", "has", "have"], "answer": "did", "it": "Quando ha inviato il reclamo il cliente?", "why": "when asks for a moment in the past: past simple (did + base verb).", "why_it": "when chiede un momento nel passato: past simple (did + verbo base)." },
+    { "type": "multiple_choice", "rule": "finished", "prompt": "We ___ the drawing to the customer last Friday.", "options": ["sent", "have sent", "send"], "answer": "sent", "it": "Abbiamo inviato il disegno al cliente venerdì scorso.", "why": "\"Last Friday\" is a finished time: past simple.", "why_it": "\"Last Friday\" è un tempo concluso: past simple." },
+    { "type": "multiple_choice", "rule": "uptonow", "prompt": "So far this year we ___ three complaints about this tape.", "options": ["had", "have had", "have"], "answer": "have had", "it": "Finora quest'anno abbiamo avuto tre reclami su questo nastro.", "why": "\"So far this year\" is a period that is not finished: present perfect.", "why_it": "\"So far this year\" è un periodo non concluso: present perfect." },
+    { "type": "multiple_choice", "rule": "ever", "prompt": "___ you ever visited our plant in Milan?", "options": ["Did", "Have", "Were"], "answer": "Have", "it": "Hai mai visitato il nostro stabilimento di Milano?", "why": "ever asks about experience in your life up to now: present perfect (Have + participle).", "why_it": "ever chiede di un'esperienza fino ad ora: present perfect (Have + participio)." },
+    { "type": "choose_form", "rule": "finished", "prompt": "The customer ___ the samples two weeks ago.", "options": ["approved", "has approved"], "answer": "approved", "it": "Il cliente ha approvato i campioni due settimane fa.", "why": "ago = finished time: past simple.", "why_it": "ago = tempo concluso: past simple." },
+    { "type": "choose_form", "rule": "yet", "prompt": "___ you sent the quotation yet?", "options": ["Did", "Have"], "answer": "Have", "it": "Hai già inviato l'offerta?", "why": "yet in a question: present perfect (Have you sent...?).", "why_it": "yet in una domanda: present perfect (Have you sent...?)." },
+    { "type": "choose_form", "rule": "when", "prompt": "When ___ you start working with BESS customers?", "options": ["did", "have"], "answer": "did", "it": "Quando hai iniziato a lavorare con clienti BESS?", "why": "when → past simple: When did you start...?", "why_it": "when → past simple: When did you start...?" },
+    { "type": "correct_mistake", "rule": "finished", "prompt": "I have spoken with the customer yesterday.", "answers": ["I spoke with the customer yesterday.", "I spoke to the customer yesterday."], "it": "Ho parlato con il cliente ieri.", "why": "\"Yesterday\" is a finished time: past simple (spoke).", "why_it": "\"Yesterday\" è un tempo concluso: past simple (spoke)." },
+    { "type": "correct_mistake", "rule": "ever", "prompt": "I never have seen such a high peel value.", "answers": ["I have never seen such a high peel value.", "I've never seen such a high peel value."], "it": "Non ho mai visto un valore di pelatura così alto.", "why": "never goes between have and the participle: have never seen.", "why_it": "never va tra have e il participio: have never seen." },
+    { "type": "correct_mistake", "rule": "finished", "prompt": "In 2021 we have moved to a bigger plant.", "answers": ["In 2021 we moved to a bigger plant."], "it": "Nel 2021 ci siamo trasferiti in uno stabilimento più grande.", "why": "\"In 2021\" is a finished time: past simple (moved).", "why_it": "\"In 2021\" è un tempo concluso: past simple (moved)." },
+    { "type": "correct_mistake", "rule": "yet", "prompt": "The new liner already has arrived.", "answers": ["The new liner has already arrived."], "it": "Il nuovo liner è già arrivato.", "why": "already goes between has and the past participle.", "why_it": "already va tra has e il participio passato." }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L18",
+  "title": "The passive in all tenses and advanced structures",
+  "group": "Passive",
+  "rules": {
+    "perfect": "present perfect and continuous passive: has been done, is being done",
+    "modal": "future and modal passive: will be / must be / can be / should be + past participle",
+    "reporting": "it is said / believed / expected that... and is said / expected to...",
+    "causative": "have / get something done (someone else does it for you)"
+  },
+  "explanation": {
+    "summary": "Every tense has a passive: be takes the tense, the main verb is always a past participle. Advanced structures: impersonal reporting (It is expected that prices will rise) and the causative (We had the die sharpened).",
+    "rule": [
+      "Present perfect: has / have been + past participle. The order has been confirmed. Continuous: is / are being + past participle. The parts are being inspected right now. Past continuous: was being repaired.",
+      "Future and modals: will be / must be / can be / should be / might be + past participle. The goods will be shipped on Friday. The rolls must be stored below 25 °C. This tape can be cut to any width.",
+      "Impersonal reporting with say, believe, expect, report, know: It is expected that raw material prices will rise. Or: Prices are expected to rise. Past: The fire is believed to have started in the warehouse.",
+      "Causative have / get + object + past participle: someone else does the action for us. We had the die sharpened (= someone sharpened it for us). We need to get the scale calibrated. Get is more informal."
+    ],
+    "why": [
+      "The passive uses exactly the same tense logic as the active: if you know the active tense, you only change be.",
+      "Impersonal reporting is typical of formal reports and news: it presents information without saying who the source is.",
+      "\"Ho fatto riparare la macchina\" is not I made repair the machine: English says I had / got the machine repaired. The order is object + past participle."
+    ],
+    "table": {
+      "caption": "Passive in different tenses",
+      "headers": [
+        "Tense / form",
+        "Passive",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Present perfect",
+          "has / have been + pp",
+          "The drawing has been approved."
+        ],
+        [
+          "Present continuous",
+          "is / are being + pp",
+          "Your order is being processed."
+        ],
+        [
+          "Future",
+          "will be + pp",
+          "The parts will be delivered tomorrow."
+        ],
+        [
+          "Modal",
+          "must / can / should be + pp",
+          "The liner must be removed slowly."
+        ],
+        [
+          "Reporting",
+          "is said / expected to + base form",
+          "Demand is expected to grow."
+        ],
+        [
+          "Causative",
+          "have / get + object + pp",
+          "We had the machine serviced."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "Your order has been confirmed and will be shipped on Friday.",
+        "it": "Il vostro ordine è stato confermato e verrà spedito venerdì.",
+        "note": "present perfect + future"
+      },
+      {
+        "en": "The new die is being tested on the rotary line.",
+        "it": "La nuova fustella è in fase di prova sulla linea rotativa.",
+        "note": "continuous"
+      },
+      {
+        "en": "The rolls must be stored in their original packaging.",
+        "it": "Le bobine devono essere conservate nell'imballo originale.",
+        "note": "modal passive"
+      },
+      {
+        "en": "This foam can be supplied with or without adhesive.",
+        "it": "Questa schiuma può essere fornita con o senza adesivo.",
+        "note": "can be + pp"
+      },
+      {
+        "en": "Lithium demand is expected to double by 2030.",
+        "it": "Si prevede che la domanda di litio raddoppi entro il 2030.",
+        "note": "is expected to"
+      },
+      {
+        "en": "It is believed that the defect was caused by moisture.",
+        "it": "Si ritiene che il difetto sia stato causato dall'umidità.",
+        "note": "it is believed that"
+      },
+      {
+        "en": "We had the cutting die sharpened last month.",
+        "it": "Abbiamo fatto affilare la fustella il mese scorso.",
+        "note": "causative"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "to sharpen",
+        "it": "affilare"
+      },
+      {
+        "en": "to calibrate",
+        "it": "tarare, calibrare"
+      },
+      {
+        "en": "to service (a machine)",
+        "it": "fare la manutenzione (a una macchina)"
+      },
+      {
+        "en": "to process an order",
+        "it": "evadere / gestire un ordine"
+      },
+      {
+        "en": "demand",
+        "it": "domanda (di mercato)"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "We made repair the laminator.",
+        "right": "We had / got the laminator repaired.",
+        "why": "\"Far riparare\" = have / get + object + past participle."
+      },
+      {
+        "wrong": "Your order is processing.",
+        "right": "Your order is being processed.",
+        "why": "The order doesn't process anything: passive continuous."
+      },
+      {
+        "wrong": "The goods will shipped tomorrow.",
+        "right": "The goods will be shipped tomorrow.",
+        "why": "Future passive needs be: will be + past participle."
+      },
+      {
+        "wrong": "It is expected that prices to rise.",
+        "right": "It is expected that prices will rise. / Prices are expected to rise.",
+        "why": "It is expected that + full clause, or subject + is expected to."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "to process",
+        "looks_like_it": "processare (in tribunale)",
+        "actually_means_it": "lavorare, elaborare, gestire",
+        "note": "\"Processare\" (giudiziario) = to try / to put on trial."
+      }
+    ],
+    "exceptions": [
+      "Get + past participle can also replace be in informal English for events: The box got damaged.",
+      "Some verbs are rarely passive in the continuous perfect: has been being tested is grammatical but very rare.",
+      "Have someone do something (active) = ask someone to do it: I'll have Marco call you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "perfect",
+      "prompt": "The revised drawing ___ by the customer, so we can order the tooling.",
+      "verb": "approve",
+      "answers": [
+        "has been approved"
+      ],
+      "it": "Il disegno revisionato è stato approvato dal cliente, quindi possiamo ordinare l'attrezzatura.",
+      "why": "Result visible now: has been + past participle.",
+      "why_it": "Risultato visibile ora: has been + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "perfect",
+      "prompt": "Please wait: the samples ___ at the moment.",
+      "verb": "measure",
+      "answers": [
+        "are being measured"
+      ],
+      "it": "Per favore aspetta: i campioni sono in fase di misurazione in questo momento.",
+      "why": "Action in progress now, passive: are being + past participle.",
+      "why_it": "Azione in corso, passiva: are being + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "modal",
+      "prompt": "The protective film ___ within six months of delivery.",
+      "verb": "should / use",
+      "answers": [
+        "should be used"
+      ],
+      "it": "Il film protettivo dovrebbe essere usato entro sei mesi dalla consegna.",
+      "why": "Modal passive: should be + past participle.",
+      "why_it": "Passivo con modale: should be + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "causative",
+      "prompt": "We need to get the scale ___ before the audit.",
+      "verb": "calibrate",
+      "answers": [
+        "calibrated"
+      ],
+      "it": "Dobbiamo far tarare la bilancia prima dell'audit.",
+      "why": "Causative: get + object + past participle.",
+      "why_it": "Causativo: get + oggetto + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "modal",
+      "prompt": "The goods ___ by Friday, as agreed.",
+      "options": [
+        "will be delivered",
+        "will deliver",
+        "will delivered"
+      ],
+      "answer": "will be delivered",
+      "it": "La merce verrà consegnata entro venerdì, come concordato.",
+      "why": "Future passive: will be + past participle.",
+      "why_it": "Futuro passivo: will be + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "reporting",
+      "prompt": "Raw material prices ___ to rise again next quarter.",
+      "options": [
+        "are expected",
+        "expect",
+        "are expecting"
+      ],
+      "answer": "are expected",
+      "it": "Si prevede che i prezzi delle materie prime aumentino di nuovo il prossimo trimestre.",
+      "why": "Impersonal reporting: subject + is / are expected to + base form.",
+      "why_it": "Forma impersonale: soggetto + is / are expected to + forma base."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "causative",
+      "prompt": "Last month we ___ the slitter serviced by the manufacturer.",
+      "options": [
+        "had",
+        "made",
+        "did"
+      ],
+      "answer": "had",
+      "it": "Il mese scorso abbiamo fatto fare la manutenzione alla taglierina dal produttore.",
+      "why": "Causative: have + object + past participle.",
+      "why_it": "Causativo: have + oggetto + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "perfect",
+      "prompt": "Thank you for your order. It ___ and you will receive a confirmation soon.",
+      "options": [
+        "is being processed",
+        "is processing",
+        "processes"
+      ],
+      "answer": "is being processed",
+      "it": "Grazie per il suo ordine. È in fase di elaborazione e riceverà presto una conferma.",
+      "why": "The order receives the action, now: is being processed.",
+      "why_it": "L'ordine subisce l'azione, ora: is being processed."
+    },
+    {
+      "type": "choose_form",
+      "rule": "reporting",
+      "prompt": "___ that the new regulation will apply from 2027.",
+      "options": [
+        "It is said",
+        "It says"
+      ],
+      "answer": "It is said",
+      "it": "Si dice che il nuovo regolamento si applicherà dal 2027.",
+      "why": "Impersonal: It is said that...",
+      "why_it": "Impersonale: It is said that..."
+    },
+    {
+      "type": "choose_form",
+      "rule": "modal",
+      "prompt": "This tape ___ on curved surfaces.",
+      "options": [
+        "can be applied",
+        "can applied"
+      ],
+      "answer": "can be applied",
+      "it": "Questo nastro può essere applicato su superfici curve.",
+      "why": "Modal passive: can be + past participle.",
+      "why_it": "Passivo con modale: can be + participio passato."
+    },
+    {
+      "type": "choose_form",
+      "rule": "causative",
+      "prompt": "I'm going to have the presentation ___ into German.",
+      "options": [
+        "translated",
+        "translate"
+      ],
+      "answer": "translated",
+      "it": "Farò tradurre la presentazione in tedesco.",
+      "why": "Causative: have + object + past participle.",
+      "why_it": "Causativo: have + oggetto + participio passato."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "causative",
+      "prompt": "We made repair the unwinder by an external technician.",
+      "answers": [
+        "We had the unwinder repaired by an external technician.",
+        "We got the unwinder repaired by an external technician."
+      ],
+      "it": "Abbiamo fatto riparare lo svolgitore da un tecnico esterno.",
+      "why": "\"Far riparare\" = have / get + object + past participle.",
+      "why_it": "\"Far riparare\" = have / get + oggetto + participio passato."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "modal",
+      "prompt": "The labels must applied on the short side of the box.",
+      "answers": [
+        "The labels must be applied on the short side of the box."
+      ],
+      "it": "Le etichette devono essere applicate sul lato corto della scatola.",
+      "why": "Modal passive needs be: must be applied.",
+      "why_it": "Il passivo con modale richiede be: must be applied."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "perfect",
+      "prompt": "The complaint has closed last week.",
+      "answers": [
+        "The complaint was closed last week."
+      ],
+      "it": "Il reclamo è stato chiuso la settimana scorsa.",
+      "why": "Passive (the complaint didn't close itself) and finished time (last week): was closed.",
+      "why_it": "Passivo (il reclamo non si è chiuso da solo) e tempo concluso (last week): was closed."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "reporting",
+      "prompt": "The fire is believed to start in the warehouse yesterday.",
+      "answers": [
+        "The fire is believed to have started in the warehouse yesterday."
+      ],
+      "it": "Si ritiene che l'incendio sia partito ieri dal magazzino.",
+      "why": "Reporting about a past event: is believed to have + past participle.",
+      "why_it": "Forma impersonale su un evento passato: is believed to have + participio passato."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "reporting",
+      "prompt": "It ___ that the strike will last three days.",
+      "verb": "report",
+      "answers": [
+        "is reported",
+        "has been reported",
+        "was reported"
+      ],
+      "it": "Si riferisce che lo sciopero durerà tre giorni.",
+      "why": "Impersonal reporting: It is reported that...",
+      "why_it": "Forma impersonale: It is reported that..."
+    }
+  ]
+}

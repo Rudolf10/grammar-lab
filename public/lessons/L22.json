@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L22",
+  "title": "Verbs that change meaning, used to and be used to",
+  "group": "Verb patterns",
+  "rules": {
+    "stopremember": "stop / remember / forget + -ing (the action before) vs + to (the action after / the purpose)",
+    "tryregret": "try + -ing (experiment) vs try + to (make an effort); regret + -ing vs regret + to (formal announcements)",
+    "usedto": "used to + base form: past habit or state that is no longer true (didn't use to, did you use to)",
+    "beused": "be / get used to + -ing or noun: be accustomed to / become accustomed to"
+  },
+  "explanation": {
+    "summary": "A few verbs change meaning with -ing or to. Used to (past habit) and be used to (be accustomed) look similar but are completely different: the first takes the base form, the second takes -ing.",
+    "rule": [
+      "stop + -ing = finish an activity (We stopped using solvent adhesives). stop + to = stop one thing in order to do another (We stopped to check the roll).",
+      "remember / forget + to = an action you must do, after remembering (Remember to label the boxes). remember / forget + -ing = a memory of something done before (I remember sending the file; I'll never forget visiting the plant in Japan).",
+      "try + to = make an effort, it may be difficult (We tried to reach the customer, but nobody answered). try + -ing = do something as an experiment to see what happens (Try heating the surface before applying the tape).",
+      "regret + -ing = be sorry about the past (I regret accepting that deadline). regret + to = formal bad news: We regret to inform you that the product has been discontinued.",
+      "used to + base form = past habit or state that has changed: We used to buy from China (now we don't). Negative: didn't use to. Question: Did you use to...? be / get used to + -ing or noun = be (become) accustomed: I'm used to working with Germans. You'll get used to the new ERP."
+    ],
+    "why": [
+      "The to-infinitive usually looks forward (an action that comes after), while -ing looks at an action already happening or already done. This explains stop, remember and forget.",
+      "\"Ero solito / facevo\" (abitudine passata) = used to. \"Sono abituato a\" = I'm used to + -ing. Italians often mix them: I'm used to work ✗.",
+      "Used to has no present form: for present habits use usually + present simple (I usually start at 8)."
+    ],
+    "table": {
+      "caption": "Same verb, different meaning",
+      "headers": ["Verb", "+ -ing", "+ to + base form"],
+      "rows": [
+        ["stop", "We stopped using PVC. (we don't use it now)", "We stopped to have lunch. (purpose)"],
+        ["remember", "I remember sending it. (memory)", "Remember to send it. (don't forget)"],
+        ["forget", "I'll never forget visiting the plant.", "Don't forget to sign the form."],
+        ["try", "Try using a primer. (experiment)", "I tried to call you. (effort)"],
+        ["used to", "I'm used to driving on the left. (accustomed)", "I used to drive a van. (past habit)"]
+      ]
+    },
+    "examples": [
+      { "en": "We stopped using solvent-based adhesives in 2020.", "it": "Abbiamo smesso di usare adesivi a solvente nel 2020.", "note": "stop + -ing" },
+      { "en": "On the way back from the customer, we stopped to buy coffee.", "it": "Tornando dal cliente, ci siamo fermati per comprare un caffè.", "note": "stop + to (purpose)" },
+      { "en": "Please remember to attach the CoC to the delivery note.", "it": "Per favore ricordati di allegare il CoC al documento di trasporto.", "note": "remember + to" },
+      { "en": "I remember approving that drawing, but not the later revision.", "it": "Ricordo di aver approvato quel disegno, ma non la revisione successiva.", "note": "remember + -ing" },
+      { "en": "If the tape lifts, try warming the part with a heat gun.", "it": "Se il nastro si solleva, prova a scaldare il pezzo con una pistola termica.", "note": "try + -ing (experiment)" },
+      { "en": "We used to send everything by sea, but now we use rail.", "it": "Una volta spedivamo tutto via mare, ma ora usiamo il treno.", "note": "used to (past habit)" },
+      { "en": "Our operators are used to working with very thin films.", "it": "I nostri operatori sono abituati a lavorare con film molto sottili.", "note": "be used to + -ing" }
+    ],
+    "vocabulary": [
+      { "en": "heat gun", "it": "pistola termica" },
+      { "en": "delivery note", "it": "documento di trasporto (DDT)" },
+      { "en": "to discontinue a product", "it": "mettere fuori produzione un prodotto" },
+      { "en": "revision", "it": "revisione (di un disegno)" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "I'm used to work with tight deadlines.", "right": "I'm used to working with tight deadlines.", "why": "be used to + -ing." },
+      { "wrong": "Remember sending me the report tomorrow.", "right": "Remember to send me the report tomorrow.", "why": "A future task: remember + to." },
+      { "wrong": "I use to start work at 7.", "right": "I usually start work at 7.", "why": "Present habit: usually + present simple. Used to is only past." },
+      { "wrong": "We didn't used to have a lab.", "right": "We didn't use to have a lab.", "why": "After did / didn't: use to (base form)." }
+    ],
+    "false_friends": [
+      { "word": "to remember (someone)", "looks_like_it": "ricordare (a qualcuno di fare)", "actually_means_it": "ricordarsi (di qualcosa)", "note": "\"Ricordami di chiamarlo\" = remind me to call him (remind, not remember)." }
+    ],
+    "exceptions": [
+      "Would can also express repeated past actions (not states): Every Friday we would meet the production team.",
+      "Get used to describes the process of becoming accustomed: It took me months to get used to the new system.",
+      "Go on + -ing = continue the same activity; go on + to = move to a new activity."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "stopremember", "prompt": "Don't forget ___ the pallet before it leaves the warehouse.", "verb": "wrap", "answers": ["to wrap"], "it": "Non dimenticare di avvolgere il pallet prima che lasci il magazzino.", "why": "An action still to do: forget + to.", "why_it": "Un'azione ancora da fare: forget + to." },
+    { "type": "gap_fill", "rule": "tryregret", "prompt": "The tape doesn't stick to this plastic. Try ___ a primer first.", "verb": "use", "answers": ["using"], "it": "Il nastro non attacca su questa plastica. Prova a usare prima un primer.", "why": "An experiment to see if it works: try + -ing.", "why_it": "Un esperimento per vedere se funziona: try + -ing." },
+    { "type": "gap_fill", "rule": "usedto", "prompt": "Ten years ago we ___ only paper liners; now most are PET.", "verb": "use", "answers": ["used to use"], "it": "Dieci anni fa usavamo solo liner di carta; ora sono per lo più in PET.", "why": "Past habit that has changed: used to + base form.", "why_it": "Abitudine passata che è cambiata: used to + forma base." },
+    { "type": "gap_fill", "rule": "beused", "prompt": "After two years in Germany, Paolo is used to ___ meetings at 7:30.", "verb": "have", "answers": ["having"], "it": "Dopo due anni in Germania, Paolo è abituato ad avere riunioni alle 7:30.", "why": "be used to + -ing.", "why_it": "be used to + -ing." },
+    { "type": "multiple_choice", "rule": "stopremember", "prompt": "I clearly remember ___ the samples on Monday, so they must be at the customer's.", "options": ["sending", "to send", "send"], "answer": "sending", "it": "Ricordo chiaramente di aver spedito i campioni lunedì, quindi devono essere dal cliente.", "why": "A memory of a past action: remember + -ing.", "why_it": "Un ricordo di un'azione passata: remember + -ing." },
+    { "type": "multiple_choice", "rule": "tryregret", "prompt": "We regret ___ you that the 0.3 mm grade has been discontinued.", "options": ["to inform", "informing", "inform"], "answer": "to inform", "it": "Siamo spiacenti di informarvi che lo spessore da 0,3 mm è stato messo fuori produzione.", "why": "Formal bad news: regret + to.", "why_it": "Brutta notizia formale: regret + to." },
+    { "type": "multiple_choice", "rule": "usedto", "prompt": "___ you use to work for a tape manufacturer?", "options": ["Did", "Were", "Do"], "answer": "Did", "it": "Una volta lavoravi per un produttore di nastri?", "why": "Question with used to: Did you use to...?", "why_it": "Domanda con used to: Did you use to...?" },
+    { "type": "multiple_choice", "rule": "beused", "prompt": "Don't worry, you'll soon get used to ___ the new quoting tool.", "options": ["using", "use", "used"], "answer": "using", "it": "Non preoccuparti, ti abituerai presto a usare il nuovo strumento di quotazione.", "why": "get used to + -ing.", "why_it": "get used to + -ing." },
+    { "type": "choose_form", "rule": "stopremember", "prompt": "The line operator stopped ___ the blade because the cut was rough.", "options": ["to change", "changing"], "answer": "to change", "it": "L'operatore si è fermato per cambiare la lama perché il taglio era irregolare.", "why": "He stopped in order to do something else: stop + to.", "why_it": "Si è fermato per fare un'altra cosa: stop + to." },
+    { "type": "choose_form", "rule": "tryregret", "prompt": "I tried ___ the supplier all morning, but the line was always busy.", "options": ["to call", "calling"], "answer": "to call", "it": "Ho cercato di chiamare il fornitore tutta la mattina, ma la linea era sempre occupata.", "why": "An effort that didn't succeed: try + to.", "why_it": "Uno sforzo che non è riuscito: try + to." },
+    { "type": "choose_form", "rule": "beused", "prompt": "Our team ___ dealing with automotive customers.", "options": ["is used to", "used to"], "answer": "is used to", "it": "Il nostro team è abituato a trattare con clienti automotive.", "why": "Accustomed: be used to + -ing.", "why_it": "Abituato: be used to + -ing." },
+    { "type": "correct_mistake", "rule": "beused", "prompt": "I'm not used to write technical reports in English.", "answers": ["I'm not used to writing technical reports in English."], "it": "Non sono abituato a scrivere report tecnici in inglese.", "why": "be used to + -ing.", "why_it": "be used to + -ing." },
+    { "type": "correct_mistake", "rule": "usedto", "prompt": "We didn't used to have a quality lab.", "answers": ["We didn't use to have a quality lab."], "it": "Una volta non avevamo un laboratorio qualità.", "why": "After didn't: use to.", "why_it": "Dopo didn't: use to." },
+    { "type": "correct_mistake", "rule": "stopremember", "prompt": "Please remember checking the expiry date before shipping.", "answers": ["Please remember to check the expiry date before shipping."], "it": "Per favore ricordati di controllare la data di scadenza prima di spedire.", "why": "A task to do: remember + to.", "why_it": "Un compito da fare: remember + to." },
+    { "type": "correct_mistake", "rule": "tryregret", "prompt": "I regret to accept that order: it caused us a lot of problems.", "answers": ["I regret accepting that order: it caused us a lot of problems.", "I regret having accepted that order: it caused us a lot of problems."], "it": "Mi pento di aver accettato quell'ordine: ci ha causato molti problemi.", "why": "Sorry about the past: regret + -ing.", "why_it": "Dispiacere per il passato: regret + -ing." },
+    { "type": "gap_fill", "rule": "usedto", "prompt": "There ___ be a canteen in the plant, but it closed in 2019.", "verb": "use to", "answers": ["used to"], "it": "Una volta c'era una mensa nello stabilimento, ma ha chiuso nel 2019.", "why": "Past state that is no longer true: used to.", "why_it": "Stato passato non più vero: used to." }
+  ]
+}

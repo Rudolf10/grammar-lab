@@ -1,0 +1,64 @@
+{
+  "_help": [
+    "Template for a GrammarLab lesson file. Fill it in, save it as .json and import it from Plan > Add lessons.",
+    "id: a short unique code (e.g. C01, C02...). Using the id of a built-in lesson (L01...L30) replaces that lesson.",
+    "rules: short names of the grammar rules practised; every exercise refers to one of these keys.",
+    "Exercise types: gap_fill (prompt with ___ and the verb in 'verb'), multiple_choice and choose_form (prompt with ___, 'options' and the correct 'answer'), correct_mistake (prompt = wrong sentence, 'answers' = corrected sentence(s)).",
+    "'answers' can list several accepted answers, e.g. [\"doesn't stick\", \"does not stick\"]. 15 or more exercises per lesson is best.",
+    "it = Italian translation of the correct sentence; why = explanation in English; why_it = the explanation in Italian.",
+    "A file can also contain several lessons: { \"format\": \"grammarlab-lessons\", \"lessons\": [ {...}, {...} ] }",
+    "This _help field is ignored by the app."
+  ],
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "C01",
+  "title": "Make vs do",
+  "group": "My lessons",
+  "rules": {
+    "make": "make: create or produce something",
+    "do": "do: activities, tasks and work in general"
+  },
+  "explanation": {
+    "summary": "Use make when you create or produce something; use do for activities, tasks and work in general.",
+    "rule": [
+      "make + result: make a decision, make a mistake, make a proposal, make a profit, make an offer, make a change.",
+      "do + activity: do a test, do business, do your best, do a job, do research, do the paperwork."
+    ],
+    "why": [
+      "Italian uses \"fare\" for both. English asks: is there a product or result at the end (make), or is it just an activity (do)?",
+      "Many combinations are fixed: learn them as chunks (make a decision, do a test)."
+    ],
+    "table": {
+      "caption": "Common collocations at work",
+      "headers": ["make", "do"],
+      "rows": [
+        ["make a decision", "do a test"],
+        ["make a mistake", "do business with"],
+        ["make an offer", "do research"],
+        ["make a change", "do the paperwork"]
+      ]
+    },
+    "examples": [
+      { "en": "We need to make a decision on the adhesive by Friday.", "it": "Dobbiamo prendere una decisione sull'adesivo entro venerdì.", "note": "make a decision" },
+      { "en": "The lab did a peel test on the new samples.", "it": "Il laboratorio ha fatto un peel test sui nuovi campioni.", "note": "do a test" },
+      { "en": "We have done business with this supplier for ten years.", "it": "Lavoriamo con questo fornitore da dieci anni.", "note": "do business" }
+    ],
+    "vocabulary": [
+      { "en": "paperwork", "it": "pratiche, documentazione" },
+      { "en": "supplier", "it": "fornitore" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "We did a mistake in the drawing.", "right": "We made a mistake in the drawing.", "why": "\"Fare un errore\" = make a mistake." }
+    ],
+    "false_friends": [],
+    "exceptions": ["make sure (assicurarsi) and do without (fare a meno di) are fixed expressions."]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "make", "prompt": "We ___ a mistake in the last quotation.", "verb": "make", "answers": ["made"], "it": "Abbiamo fatto un errore nell'ultima offerta.", "why": "Fixed collocation: make a mistake.", "why_it": "Collocazione fissa: make a mistake." },
+    { "type": "multiple_choice", "rule": "do", "prompt": "The quality team will ___ a shear test tomorrow.", "options": ["make", "do"], "answer": "do", "it": "Il team qualità farà un test di taglio domani.", "why": "A test is an activity: do a test.", "why_it": "Un test è un'attività: do a test." },
+    { "type": "choose_form", "rule": "make", "prompt": "The customer ___ us an offer for 50,000 parts.", "options": ["did", "made"], "answer": "made", "it": "Il cliente ci ha fatto un'offerta per 50.000 pezzi.", "why": "Fixed collocation: make an offer.", "why_it": "Collocazione fissa: make an offer." },
+    { "type": "correct_mistake", "rule": "do", "prompt": "We make business with three automotive suppliers.", "answers": ["We do business with three automotive suppliers."], "it": "Lavoriamo con tre fornitori automotive.", "why": "Fixed collocation: do business with.", "why_it": "Collocazione fissa: do business with." },
+    { "type": "gap_fill", "rule": "do", "prompt": "Could you ___ the paperwork for the new customer?", "verb": "do", "answers": ["do"], "it": "Potresti fare le pratiche per il nuovo cliente?", "why": "Paperwork is a task: do the paperwork.", "why_it": "Le pratiche sono un compito: do the paperwork." },
+    { "type": "correct_mistake", "rule": "make", "prompt": "We have to do a decision before the end of the month.", "answers": ["We have to make a decision before the end of the month."], "it": "Dobbiamo prendere una decisione entro la fine del mese.", "why": "Fixed collocation: make a decision.", "why_it": "Collocazione fissa: make a decision." }
+  ]
+}

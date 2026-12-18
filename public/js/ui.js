@@ -1,5 +1,5 @@
 // Small UI helpers: safe HTML templating, toasts, file download.
-// All dynamic text (including Claude's output) goes through esc(), so it can never inject HTML.
+// All dynamic text (including imported lesson files) goes through esc(), so it can never inject HTML.
 
 class Raw {
   constructor(text) {

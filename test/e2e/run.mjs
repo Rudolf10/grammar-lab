@@ -1,6 +1,7 @@
-// End-to-end test in a real (headless) browser, with the app in demo mode (no API calls).
+// End-to-end test in a real (headless) browser with the built-in lessons.
 // Requires Playwright:  npm install --no-save playwright && npx playwright install chromium
 // Run:                  npm run test:e2e        (screenshots are saved in test/e2e/screenshots)
+// Optional env vars:    PLAYWRIGHT_MODULE (path to an installed playwright), CHROME_PATH (browser binary)
 
 import { spawn } from 'node:child_process';
 import { mkdir, readFile } from 'node:fs/promises';
@@ -34,30 +35,66 @@ const consoleErrors = [];
 let step = '';
 const log = (msg) => { step = msg; console.log(`• ${msg}`); };
 
+/** The exercises are chosen at random, so read them from the saved session. */
+const sessionSet = (page, setKey) =>
+  page.evaluate((k) => JSON.parse(localStorage.getItem('egs.state')).session[k].items, setKey);
+
+/** Swap two letters in the middle of the longest word: a typo at distance 1. */
+function makeTypo(answer) {
+  const words = answer.split(' ');
+  const i = words.reduce((best, w, j) => (w.length > words[best].length ? j : best), 0);
+  const w = words[i];
+  if (w.length < 6 || !/^[a-z]+$/i.test(w)) return null;
+  const k = Math.floor(w.length / 2);
+  if (w[k] === w[k - 1]) return null;
+  words[i] = w.slice(0, k - 1) + w[k] + w[k - 1] + w.slice(k + 1);
+  return words.join(' ');
+}
+
+/**
+ * Answers every exercise of a set: the items whose index is in `wrong` get a wrong answer,
+ * the first suitable gap fill (if `typo`) gets a typo, all the others get the right answer.
+ * Returns how many typos were made.
+ */
+async function answerSet(page, setKey, { wrong = [], typo = false } = {}) {
+  const items = await sessionSet(page, setKey);
+  let typos = 0;
+  for (const [i, item] of items.entries()) {
+    const sel = `[data-answer="${setKey}"][data-item="${item.id}"]`;
+    const isWrong = wrong.includes(i);
+    if (item.type === 'gap_fill') {
+      let value = isWrong ? 'zzz' : item.answers[0];
+      if (!isWrong && typo && !typos) {
+        const t = makeTypo(item.answers[0]);
+        if (t) { value = t; typos++; }
+      }
+      await page.locator(`input${sel}`).fill(value);
+    } else if (item.type === 'correct_mistake') {
+      await page.locator(`textarea${sel}`).fill(isWrong ? item.prompt : item.answers[0]);
+    } else {
+      const value = isWrong ? item.options.find((o) => !item.answers.includes(o)) : item.answers[0];
+      await page.evaluate(({ s, v }) => {
+        [...document.querySelectorAll(`input[type=radio]${s}`)].find((r) => r.value === v).click();
+      }, { s: sel, v: value });
+    }
+  }
+  return typos;
+}
+
 try {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
   const page = await context.newPage();
   page.on('console', (m) => m.type() === 'error' && consoleErrors.push(m.text()));
   page.on('pageerror', (e) => consoleErrors.push(e.message));
   page.on('dialog', (d) => d.accept()); // confirm() prompts: always accept
+  const nav = (name) => page.locator('.nav').getByRole('link', { name }).click();
 
-  log('Dashboard on first visit');
+  log('Dashboard on first visit: lessons loaded, lesson 1 is next');
   await page.goto(BASE);
   await page.getByRole('heading', { name: 'Dashboard' }).waitFor();
   assert.match(await page.locator('.next').innerText(), /Lesson 1: Present simple vs present continuous/);
-  assert.match(await page.locator('.dashboard .notice').innerText(), /API key/);
+  assert.match(await page.locator('.dashboard').innerText(), /0\/30/);
   await page.screenshot({ path: path.join(shots, '01-dashboard-empty.png'), fullPage: true });
-
-  log('Without a key, starting a lesson shows a clear error; then turn on demo mode');
-  await page.getByRole('button', { name: 'Start' }).click();
-  await page.locator('.error-box', { hasText: 'No Claude API key' }).waitFor();
-  await page.getByRole('button', { name: 'Leave this lesson' }).click();
-  await page.locator('.nav').getByRole('link', { name: 'Settings' }).click();
-  await page.locator('#demo-toggle').check();
-  await page.locator('#api-status', { hasText: 'Demo mode is on' }).waitFor();
-  await page.locator('.nav').getByRole('link', { name: 'Dashboard' }).click();
-  await page.locator('.dashboard').waitFor();
-  assert.equal(await page.locator('.dashboard .notice').count(), 0);
 
   log('Start lesson 1: no review (first lesson), explanation shown');
   await page.getByRole('button', { name: 'Start' }).click();
@@ -66,53 +103,47 @@ try {
   assert.equal(await page.locator('.explanation table').count(), 1);
   await page.screenshot({ path: path.join(shots, '02-explanation.png'), fullPage: true });
 
-  log('Exercises: answer 10 sentences (one typo, three mistakes)');
+  log('Exercises: 10 sentences, answer with 3 mistakes and 1 typo');
   await page.getByRole('button', { name: 'Start the exercises' }).click();
   await page.locator('.exercise').first().waitFor();
   assert.equal(await page.locator('.exercise').count(), 10);
-  const ex = (n) => page.locator('.exercise').nth(n - 1);
-  await ex(1).locator('input.gap').fill('shiped'); // typo
-  await ex(2).locator('input.gap').fill("hasn't received");
-  await ex(3).locator('input.gap').fill('work'); // wrong (present simple)
-  await ex(4).getByText('an', { exact: true }).click(); // wrong (uncountable)
-  await ex(5).getByText('hearing', { exact: true }).click();
-  await ex(6).getByText('was carried out', { exact: true }).click();
-  await ex(7).getByText('has', { exact: true }).click();
-  await ex(8).locator('textarea').fill('Yesterday the customer told us that they would send the drawing the following day.');
-  // ex 9 left unchanged → wrong
-  await ex(10).locator('textarea').fill('If the adhesive is stored above 30 °C, its shelf life decreases.');
+  const items = await sessionSet(page, 'main');
+  assert.equal(new Set(items.map((i) => i.type)).size, 4, 'all four exercise types');
+  const typos = await answerSet(page, 'main', { wrong: [1, 4, 7], typo: true });
 
   log('Reload keeps the answers (session saved in localStorage)');
+  const firstGap = items.find((i) => i.type === 'gap_fill');
+  const before = await page.locator(`input[data-item="${firstGap.id}"]`).inputValue();
   await page.reload();
   await page.locator('.exercise').first().waitFor();
-  assert.equal(await ex(1).locator('input.gap').inputValue(), 'shiped');
+  assert.equal(await page.locator(`input[data-item="${firstGap.id}"]`).inputValue(), before);
 
   await page.getByRole('button', { name: 'Submit answers' }).click();
   await page.locator('.result').first().waitFor();
-  log('Correction: 7/10, typo flagged, why + translation shown');
+  log(`Correction: 7/10, ${typos} typo flagged, why + translation shown`);
   assert.match(await page.locator('.score-line').innerText(), /7\/10/);
-  assert.equal(await page.locator('.result.typo').count(), 1);
   assert.equal(await page.locator('.result.wrong').count(), 3);
-  assert.match(await page.locator('.result.typo .typo-note').innerText(), /shiped.*shipped/);
-  assert.ok((await page.locator('.result .why-it').count()) === 10);
+  assert.equal(await page.locator('.result.typo').count(), typos);
+  if (typos) assert.match(await page.locator('.result.typo .typo-note').innerText(), /→|instead|should/i);
+  assert.equal(await page.locator('.result .why-it').count(), 10);
+  assert.equal(await page.locator('.result .translation').count(), 10);
   await page.screenshot({ path: path.join(shots, '03-correction.png'), fullPage: true });
 
-  log('Extra round on the wrong rules');
+  log('Extra round: 5 sentences on the wrong rules, all answered correctly');
   await page.getByRole('button', { name: /Extra round/ }).click();
   await page.locator('.exercise').first().waitFor();
   assert.equal(await page.locator('.exercise').count(), 5);
-  const cm = page.locator('.exercise', { hasText: 'informations' });
-  await cm.locator('textarea').fill('We need more informations about the temperature.'); // reveals a gap → handbook
+  await answerSet(page, 'extra');
   await page.getByRole('button', { name: 'Submit answers' }).click();
   await page.locator('.result').first().waitFor();
+  assert.equal(await page.locator('.result.wrong').count(), 0);
   await page.getByRole('button', { name: 'Finish' }).click();
 
   log('End screen: score and handbook additions');
   await page.locator('.end').waitFor();
   const endText = await page.locator('.end').innerText();
   assert.match(endText, /7\/10/);
-  assert.match(endText, /New section: Present simple vs present continuous/);
-  assert.match(endText, /New section: Uncountable nouns/);
+  assert.match(endText, /Present simple vs present continuous/);
   await page.screenshot({ path: path.join(shots, '04-end.png'), fullPage: true });
 
   log('Next lesson: lesson 2 starts with a 3-sentence review');
@@ -121,67 +152,81 @@ try {
   assert.equal(await page.locator('.exercise').count(), 3);
   assert.match(await page.locator('.lesson h3').first().innerText(), /Review/);
 
-  log('Dashboard: in progress, last score, recurring mistakes');
-  await page.locator('.nav').getByRole('link', { name: 'Dashboard' }).click();
+  log('Dashboard: in progress, 1/30, last score');
+  await nav('Dashboard');
   await page.locator('.dashboard').waitFor();
   const dash = await page.locator('.dashboard').innerText();
   assert.match(dash, /In progress/i);
   assert.match(dash, /1\/30/);
   assert.match(dash, /7\/10/);
-  assert.match(dash, /present perfect with for \/ since/);
   await page.screenshot({ path: path.join(shots, '05-dashboard.png'), fullPage: true });
 
-  log('Mistake tracker shows the recurring rule');
-  await page.locator('.nav').getByRole('link', { name: 'Mistakes' }).click();
+  log('Mistake tracker lists the rules of the 3 mistakes');
+  await nav('Mistakes');
   await page.locator('.mistakes').waitFor();
-  assert.ok((await page.locator('.rule .badge.recurring').count()) >= 1);
+  assert.ok((await page.locator('.rule').count()) >= 1);
 
-  log('Handbook: index, search, sections');
-  await page.locator('.nav').getByRole('link', { name: 'Handbook' }).click();
+  log('Handbook: section for lesson 1, search');
+  await nav('Handbook');
   await page.locator('.hb-section').first().waitFor();
-  assert.equal(await page.locator('.hb-section').count(), 2);
+  const sections = await page.locator('.hb-section').count();
+  assert.ok(sections >= 1);
   await page.locator('#hb-search').fill('zzzz-no-match');
   assert.equal(await page.locator('.hb-section').count(), 0);
-  await page.locator('#hb-search').fill('informations');
-  assert.equal(await page.locator('.hb-section').count(), 1);
+  await page.locator('#hb-search').fill('at the moment');
+  assert.ok((await page.locator('.hb-section').count()) >= 1);
   await page.locator('#hb-search').fill('');
   await page.screenshot({ path: path.join(shots, '06-handbook.png'), fullPage: true });
 
-  log('Plan page lists 33 items and the first one is done');
-  await page.locator('.nav').getByRole('link', { name: 'Plan' }).click();
+  log('Plan page: 33 items, lesson 1 done; import the template lesson, then remove it');
+  await nav('Plan');
   await page.locator('.plan-item').first().waitFor();
   assert.equal(await page.locator('.plan-item').count(), 33);
   assert.match(await page.locator('.plan-item').first().innerText(), /Done · best 70%/);
+  await page.locator('#lesson-file').setInputFiles(path.join(root, 'public', 'lessons', 'TEMPLATE.json'));
+  await page.locator('.toast', { hasText: 'Imported' }).waitFor();
+  await page.locator('.plan-item').nth(33).waitFor();
+  assert.equal(await page.locator('.plan-item').count(), 34);
+  assert.match(await page.locator('.plan-item').last().innerText(), /Make vs do/);
+  await page.screenshot({ path: path.join(shots, '07-plan-imported.png'), fullPage: true });
+  await page.locator('.plan-item').last().getByRole('button', { name: /Start|Redo/ }).click();
+  await page.locator('.lesson-head', { hasText: 'Make vs do' }).waitFor(); // starts with the review
+  await page.getByRole('button', { name: 'Leave this lesson' }).click();
+  await nav('Plan');
+  await page.locator('.plan-item').first().waitFor();
+  await page.getByRole('button', { name: /Remove Make vs do/ }).click();
+  await page.waitForFunction(() => document.querySelectorAll('.plan-item').length === 33);
 
-  log('Settings: API key is never exported; export → reset → import restores data');
-  await page.locator('.nav').getByRole('link', { name: 'Settings' }).click();
-  await page.locator('#api-status').filter({ hasText: 'Demo mode' }).waitFor();
-  await page.locator('#api-key').fill('sk-ant-secret-test');
-  await page.getByRole('button', { name: 'Save key' }).click();
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export JSON' }).click()]);
+  log('A broken lesson file gives a readable error');
+  await page.locator('#lesson-file').setInputFiles({ name: 'broken.json', mimeType: 'application/json', buffer: Buffer.from('{"format":"grammarlab-lesson"}') });
+  await page.locator('.toast', { hasText: 'Import failed' }).waitFor();
+  assert.equal(await page.locator('.plan-item').count(), 33);
+
+  log('Settings: export → delete → import restores the data');
+  await nav('Settings');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export my data' }).click()]);
   const exportPath = path.join(shots, 'export.json');
   await download.saveAs(exportPath);
   const exported = await readFile(exportPath, 'utf8');
-  assert.ok(!exported.includes('sk-ant-secret-test'));
   assert.equal(JSON.parse(exported).format, 'english-grammar-study');
-  await page.getByRole('button', { name: 'Delete all data' }).click();
-  await page.locator('.nav').getByRole('link', { name: 'Dashboard' }).click();
+  await page.getByRole('button', { name: 'Delete all my data' }).click();
+  await nav('Dashboard');
   await page.locator('.dashboard').waitFor();
   assert.match(await page.locator('.dashboard').innerText(), /0\/30/);
-  await page.locator('.nav').getByRole('link', { name: 'Settings' }).click();
+  await nav('Settings');
   await page.locator('#import-file').setInputFiles(exportPath);
   await page.locator('.toast', { hasText: 'Data imported' }).waitFor();
-  await page.locator('.nav').getByRole('link', { name: 'Dashboard' }).click();
+  await nav('Dashboard');
   await page.locator('.dashboard').waitFor();
   assert.match(await page.locator('.dashboard').innerText(), /1\/30/);
 
   log('Dark mode');
-  await page.locator('.nav').getByRole('link', { name: 'Settings' }).click();
+  await nav('Settings');
   await page.locator('#theme-select').selectOption('dark');
   const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
   assert.equal(bg, 'rgb(17, 21, 28)');
-  await page.locator('.nav').getByRole('link', { name: 'Handbook' }).click();
-  await page.screenshot({ path: path.join(shots, '07-handbook-dark.png'), fullPage: false });
+  await nav('Handbook');
+  await page.screenshot({ path: path.join(shots, '08-handbook-dark.png'), fullPage: false });
 
   log('Mobile layout (375 px): no horizontal scroll');
   const mobile = await browser.newContext({ viewport: { width: 375, height: 800 }, isMobile: true });
@@ -190,7 +235,7 @@ try {
   await m.goto(BASE);
   await m.evaluate((data) => localStorage.setItem('egs.state', JSON.stringify(JSON.parse(data).data)), exported);
   await m.reload(); // load the state just written
-  for (const [hash, name] of [['#/', '08-mobile-dashboard'], ['#/handbook', '09-mobile-handbook'], ['#/plan', '10-mobile-plan']]) {
+  for (const [hash, name] of [['#/', '09-mobile-dashboard'], ['#/handbook', '10-mobile-handbook'], ['#/plan', '11-mobile-plan']]) {
     await m.evaluate((h) => { location.hash = h; }, hash);
     await m.locator('main h2').first().waitFor();
     await m.waitForTimeout(100);
@@ -198,10 +243,11 @@ try {
     assert.ok(overflow <= 0, `${hash} overflows by ${overflow}px`);
     await m.screenshot({ path: path.join(shots, `${name}.png`), fullPage: true });
   }
-  await m.evaluate(() => { location.hash = '#/lesson'; });
-  await m.locator('.exercise').first().waitFor();
+  await m.locator('.plan-item').nth(1).getByRole('button', { name: /Start|Resume|Redo/ }).click();
+  await m.locator('section.lesson').waitFor();
+  await m.waitForTimeout(100);
   assert.ok((await m.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, 'lesson overflows');
-  await m.screenshot({ path: path.join(shots, '11-mobile-lesson.png'), fullPage: true });
+  await m.screenshot({ path: path.join(shots, '12-mobile-lesson.png'), fullPage: true });
 
   assert.deepEqual(consoleErrors, [], `Console errors: ${consoleErrors.join(' | ')}`);
   console.log('\nE2E OK');

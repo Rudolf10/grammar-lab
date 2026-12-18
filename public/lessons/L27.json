@@ -1,0 +1,88 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L27",
+  "title": "Determiners and quantifiers",
+  "group": "Determiners",
+  "rules": {
+    "someany": "some / any / no: some in positive sentences and offers, any in negatives and questions, no = not any",
+    "fewlittle": "few / little (not enough, negative) vs a few / a little (some, positive)",
+    "eachboth": "each / every (+ singular noun), both / either / neither (two things), all / the whole",
+    "other": "another (+ singular), other (+ plural), the other(s), others (pronoun)",
+    "agreement": "agreement: each of / one of / neither of + singular verb; a number of + plural verb; the number of + singular verb"
+  },
+  "explanation": {
+    "summary": "Determiners tell us how much or how many. Small differences change the meaning: few = almost none (negative), a few = some (positive). Each, every and the number of take a singular verb; a number of takes a plural verb.",
+    "rule": [
+      "some: positive sentences, offers and requests (We have some stock. Would you like some samples?). any: negatives and questions (We don't have any stock. Do you have any questions?). no = not any (We have no stock).",
+      "few / little = not much, not enough (negative idea): Few customers use this grade. a few / a little = some (positive): We still have a few rolls and a little time. Few / a few + plural countable; little / a little + uncountable.",
+      "each / every + singular noun and singular verb: Every roll has a label. Each part is inspected. Each = one by one, also for two; every = all of a group (3+). both = the two; either = one or the other; neither = not one and not the other: Neither option is cheap. all + plural / uncountable; the whole + singular: the whole batch.",
+      "another + singular (one more / a different one): another sample. other + plural: other suppliers. the other = the remaining one(s). others = pronoun (other ones): Some tapes are acrylic, others are silicone.",
+      "Agreement: each of / one of / neither of + plural noun + singular verb (One of the rolls is damaged). a number of (= several) + plural verb (A number of customers have complained). the number of (= the total) + singular verb (The number of complaints has dropped)."
+    ],
+    "why": [
+      "The subject of \"one of the rolls\" is one, not rolls: the verb agrees with one. Italian has the same logic, but the plural noun next to the verb makes it easy to get wrong.",
+      "Few vs a few is about the speaker's attitude: the same quantity can be few (disappointing) or a few (enough to be useful).",
+      "Another is written as one word (an + other): another thing, never an other thing."
+    ],
+    "table": {
+      "caption": "Quantifiers",
+      "headers": ["With countable plural", "With uncountable", "Meaning"],
+      "rows": [
+        ["many", "much", "a large quantity (questions / negatives)"],
+        ["a few", "a little", "some, enough (positive)"],
+        ["few", "little", "almost none (negative)"],
+        ["a number of + plural verb", "an amount of", "several / a quantity"],
+        ["some / any / no", "some / any / no", "unspecified quantity"]
+      ]
+    },
+    "examples": [
+      { "en": "We have some rolls in stock, but we don't have any 1,000 mm jumbos.", "it": "Abbiamo alcune bobine a magazzino, ma non abbiamo nessuna jumbo da 1.000 mm.", "note": "some / any" },
+      { "en": "Few suppliers can laminate foams thinner than 0.5 mm.", "it": "Pochi fornitori riescono a laminare schiume più sottili di 0,5 mm.", "note": "few = almost none" },
+      { "en": "We still have a little time before the deadline.", "it": "Abbiamo ancora un po' di tempo prima della scadenza.", "note": "a little = some" },
+      { "en": "Every box has a label with the lot number.", "it": "Ogni scatola ha un'etichetta con il numero di lotto.", "note": "every + singular" },
+      { "en": "Neither of the samples passed the test.", "it": "Nessuno dei due campioni ha superato la prova.", "note": "neither of + singular verb" },
+      { "en": "Could you send us another sample? The first one was damaged.", "it": "Potreste mandarci un altro campione? Il primo era danneggiato.", "note": "another + singular" },
+      { "en": "The number of complaints has dropped, but a number of customers are still unhappy.", "it": "Il numero di reclami è diminuito, ma diversi clienti sono ancora insoddisfatti.", "note": "the number of vs a number of" }
+    ],
+    "vocabulary": [
+      { "en": "jumbo roll / log roll", "it": "bobina madre (jumbo)" },
+      { "en": "to drop", "it": "calare, diminuire" },
+      { "en": "unhappy", "it": "insoddisfatto" },
+      { "en": "option", "it": "opzione, alternativa" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "One of the rolls are damaged.", "right": "One of the rolls is damaged.", "why": "The subject is one: singular verb." },
+      { "wrong": "Every parts are inspected.", "right": "Every part is inspected.", "why": "every + singular noun + singular verb." },
+      { "wrong": "Can you send an other sample?", "right": "Can you send another sample?", "why": "another is one word." },
+      { "wrong": "We don't have no stock.", "right": "We don't have any stock. / We have no stock.", "why": "No double negative in standard English." }
+    ],
+    "false_friends": [
+      { "word": "every", "looks_like_it": "ogni (anche 'ogni tanto')", "actually_means_it": "ogni (tutti gli elementi di un gruppo)", "note": "\"Ogni tanto\" = from time to time / every now and then." }
+    ],
+    "exceptions": [
+      "Any is used in positive sentences to mean \"it doesn't matter which\": Call me any time.",
+      "Some is used in questions when we expect yes, or in offers: Could I have some water?",
+      "Either / neither can take a plural verb in informal speech, but the singular is safer in writing."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "someany", "prompt": "Sorry, we don't have ___ black liner left; would white be OK?", "verb": "some / any", "answers": ["any"], "it": "Spiacenti, non ci resta nessun liner nero; andrebbe bene bianco?", "why": "Negative sentence: any.", "why_it": "Frase negativa: any." },
+    { "type": "gap_fill", "rule": "agreement", "prompt": "One of the pallets ___ damaged during unloading.", "verb": "be (past)", "answers": ["was"], "it": "Uno dei pallet è stato danneggiato durante lo scarico.", "why": "The subject is one: singular verb (was).", "why_it": "Il soggetto è one: verbo singolare (was)." },
+    { "type": "gap_fill", "rule": "other", "prompt": "The first prototype was too thick, so we made ___ one with a 0.8 mm foam.", "verb": "another / other", "answers": ["another"], "it": "Il primo prototipo era troppo spesso, quindi ne abbiamo fatto un altro con una schiuma da 0,8 mm.", "why": "One more / a different one + singular: another.", "why_it": "Uno in più / uno diverso + singolare: another." },
+    { "type": "gap_fill", "rule": "fewlittle", "prompt": "We have ___ days left before the holidays, so let's finish the quotes now.", "verb": "a few / a little", "answers": ["a few"], "it": "Ci restano alcuni giorni prima delle ferie, quindi finiamo le offerte adesso.", "why": "Countable plural (days), positive: a few.", "why_it": "Numerabile plurale (days), senso positivo: a few." },
+    { "type": "multiple_choice", "rule": "fewlittle", "prompt": "There is ___ demand for this old grade: maybe we should stop producing it.", "options": ["little", "a little", "few"], "answer": "little", "it": "C'è poca domanda per questo vecchio materiale: forse dovremmo smettere di produrlo.", "why": "Uncountable (demand), negative idea: little.", "why_it": "Non numerabile (demand), idea negativa: little." },
+    { "type": "multiple_choice", "rule": "eachboth", "prompt": "We tested two adhesives, but ___ of them works on PP.", "options": ["neither", "either", "both"], "answer": "neither", "it": "Abbiamo testato due adesivi, ma nessuno dei due funziona sul PP.", "why": "Not one and not the other (two things): neither.", "why_it": "Né l'uno né l'altro (due cose): neither." },
+    { "type": "multiple_choice", "rule": "agreement", "prompt": "The number of returns ___ fallen by 40% this year.", "options": ["has", "have", "are"], "answer": "has", "it": "Il numero di resi è calato del 40% quest'anno.", "why": "The number of = the total: singular verb.", "why_it": "The number of = il totale: verbo singolare." },
+    { "type": "multiple_choice", "rule": "someany", "prompt": "Would you like ___ samples of the new transfer tape?", "options": ["some", "any", "no"], "answer": "some", "it": "Gradirebbe qualche campione del nuovo transfer?", "why": "Offers: some, also in questions.", "why_it": "Offerte: some, anche nelle domande." },
+    { "type": "choose_form", "rule": "eachboth", "prompt": "___ roll is checked before packing.", "options": ["Every", "All"], "answer": "Every", "it": "Ogni bobina viene controllata prima dell'imballaggio.", "why": "Every + singular noun (roll). All + plural (all rolls).", "why_it": "Every + nome singolare (roll). All + plurale (all rolls)." },
+    { "type": "choose_form", "rule": "other", "prompt": "Some of our customers use silicone tapes; ___ prefer acrylics.", "options": ["others", "another"], "answer": "others", "it": "Alcuni dei nostri clienti usano nastri siliconici; altri preferiscono gli acrilici.", "why": "Pronoun, plural (other customers): others.", "why_it": "Pronome plurale (altri clienti): others." },
+    { "type": "choose_form", "rule": "agreement", "prompt": "A number of operators ___ asked for training on the new laminator.", "options": ["have", "has"], "answer": "have", "it": "Diversi operatori hanno chiesto una formazione sul nuovo laminatore.", "why": "A number of = several: plural verb.", "why_it": "A number of = diversi: verbo plurale." },
+    { "type": "correct_mistake", "rule": "eachboth", "prompt": "Each parts has a QR code.", "answers": ["Each part has a QR code."], "it": "Ogni pezzo ha un codice QR.", "why": "Each + singular noun.", "why_it": "Each + nome singolare." },
+    { "type": "correct_mistake", "rule": "other", "prompt": "We are looking for an other supplier in Poland.", "answers": ["We are looking for another supplier in Poland.", "We're looking for another supplier in Poland."], "it": "Stiamo cercando un altro fornitore in Polonia.", "why": "Another is one word.", "why_it": "Another si scrive tutto attaccato." },
+    { "type": "correct_mistake", "rule": "someany", "prompt": "We haven't received no answer from the customer.", "answers": ["We haven't received any answer from the customer.", "We have received no answer from the customer."], "it": "Non abbiamo ricevuto nessuna risposta dal cliente.", "why": "No double negative: haven't + any, or have + no.", "why_it": "Niente doppia negazione: haven't + any, oppure have + no." },
+    { "type": "correct_mistake", "rule": "fewlittle", "prompt": "Can you give me a few information about the delivery?", "answers": ["Can you give me a little information about the delivery?", "Can you give me some information about the delivery?"], "it": "Puoi darmi qualche informazione sulla consegna?", "why": "Information is uncountable: a little / some.", "why_it": "Information è non numerabile: a little / some." },
+    { "type": "correct_mistake", "rule": "agreement", "prompt": "Neither of the quotes include transport.", "answers": ["Neither of the quotes includes transport."], "it": "Nessuna delle due offerte include il trasporto.", "why": "Neither of + singular verb.", "why_it": "Neither of + verbo singolare." },
+    { "type": "gap_fill", "rule": "eachboth", "prompt": "___ samples passed the test, so you can choose the cheaper one.", "verb": "both / either", "answers": ["Both"], "it": "Entrambi i campioni hanno superato la prova, quindi puoi scegliere quello più economico.", "why": "The two of them: both + plural noun.", "why_it": "Tutti e due: both + nome plurale." }
+  ]
+}

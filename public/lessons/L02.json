@@ -1,0 +1,85 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L02",
+  "title": "State verbs and present tenses in technical descriptions",
+  "group": "Tenses",
+  "rules": {
+    "state": "state verbs are not used in the continuous (contain, need, consist of, belong, depend, understand)",
+    "twomean": "verbs with two meanings: have, think, weigh (state = simple, action = continuous)",
+    "spec": "present simple to describe materials, properties and datasheet values"
+  },
+  "explanation": {
+    "summary": "Some verbs describe a state, not an action: contain, need, consist of, belong, depend, know, understand. They stay in the present simple even when we talk about now. Technical descriptions and datasheets are mostly present simple.",
+    "rule": [
+      "State verbs describe situations, possession, thoughts and senses, not activities: contain, consist of, include, need, belong, depend on, cost, mean, know, understand, believe, prefer, seem.",
+      "We normally do not use them in the continuous: This kit contains two rolls (not is containing). We need the drawing now (not are needing).",
+      "Some verbs have two meanings. As a state they are simple, as an action they can be continuous: I think the silicone is better (opinion) / We are thinking about a new line (considering). The tape has a PET carrier (possession) / We are having a meeting (activity). One square metre weighs 300 g (property) / The lab is weighing the sample (action).",
+      "Datasheets and specifications describe permanent properties, so they use the present simple: The foam absorbs vibrations. The adhesive reaches full strength after 72 hours."
+    ],
+    "why": [
+      "The continuous form means \"an activity in progress, with a beginning and an end\". A state has no progress: a kit does not \"do\" containing; it simply contains. That is why the continuous sounds wrong with these verbs.",
+      "When a verb can be a state or an action, ask yourself: is something happening (a process you could film)? If yes, the continuous is possible. If it is an opinion, a property or a possession, use the simple.",
+      "Italian does not mark this difference, so \"Stiamo avendo bisogno\" does not exist, but \"We are needing\" is a common mistake because the learner applies the \"now = continuous\" rule too widely."
+    ],
+    "table": {
+      "caption": "State verbs and verbs with two meanings",
+      "headers": ["Verb", "State (simple)", "Action (continuous possible)"],
+      "rows": [
+        ["contain / consist of", "The kit contains a primer.", "—"],
+        ["need / depend on", "The price depends on the quantity.", "—"],
+        ["have", "The tape has a PET carrier.", "We are having a meeting."],
+        ["think", "I think silicone is better.", "We are thinking about a new supplier."],
+        ["weigh", "This roll weighs 4 kg.", "The operator is weighing the roll."],
+        ["see", "I see the problem (= understand).", "I'm seeing the customer tomorrow (= meeting)."]
+      ]
+    },
+    "examples": [
+      { "en": "This tape consists of a PET film coated with acrylic adhesive on both sides.", "it": "Questo nastro è composto da un film PET spalmato con adesivo acrilico su entrambi i lati.", "note": "consist of: state verb" },
+      { "en": "The final price depends on the quantity and on the format.", "it": "Il prezzo finale dipende dalla quantità e dal formato.", "note": "depend on: state verb" },
+      { "en": "We need the 3D file before we can design the die.", "it": "Ci serve il file 3D prima di poter progettare la fustella.", "note": "need: never continuous" },
+      { "en": "I think the closed-cell foam is the right choice.", "it": "Penso che la schiuma a celle chiuse sia la scelta giusta.", "note": "think = opinion" },
+      { "en": "We are thinking about a second slitting machine.", "it": "Stiamo pensando a una seconda taglierina.", "note": "think = consider" },
+      { "en": "Our thermal pads have a conductivity of 3 W/mK.", "it": "I nostri thermal pad hanno una conducibilità di 3 W/mK.", "note": "have = property" },
+      { "en": "The adhesive reaches full strength after 72 hours.", "it": "L'adesivo raggiunge la piena resistenza dopo 72 ore.", "note": "datasheet: present simple" }
+    ],
+    "vocabulary": [
+      { "en": "carrier", "it": "supporto (del nastro)" },
+      { "en": "to coat", "it": "spalmare, rivestire" },
+      { "en": "primer", "it": "promotore di adesione, primer" },
+      { "en": "die", "it": "fustella" },
+      { "en": "certificate of conformity", "it": "certificato di conformità" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "We are needing the certificate by Friday.", "right": "We need the certificate by Friday.", "why": "need is a state verb: always simple." },
+      { "wrong": "The price is depending on the quantity.", "right": "The price depends on the quantity.", "why": "depend is a state verb." },
+      { "wrong": "This adhesive is containing no solvents.", "right": "This adhesive contains no solvents.", "why": "A property of the material: present simple, and contain is a state verb." },
+      { "wrong": "He has lunch with a customer now.", "right": "He is having lunch with a customer now.", "why": "have lunch is an activity, so the continuous is correct here." }
+    ],
+    "false_friends": [
+      { "word": "consistent", "looks_like_it": "consistente", "actually_means_it": "costante, coerente", "note": "\"Consistente\" (solid, substantial) = substantial or thick." }
+    ],
+    "exceptions": [
+      "In informal spoken English you may hear \"I'm loving it\" or \"We're needing more stock\": avoid them in writing.",
+      "Verbs of the senses (see, hear, smell, taste) usually go with can for perception now: I can see a bubble under the film."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "state", "prompt": "The kit ___ two rolls of tape and a primer.", "verb": "contain", "answers": ["contains"], "it": "Il kit contiene due rotoli di nastro e un primer.", "why": "contain is a state verb: present simple, with -s (the kit = it).", "why_it": "contain è uno state verb: present simple, con -s (the kit = it)." },
+    { "type": "gap_fill", "rule": "state", "prompt": "We ___ the final drawing before we can send a quotation.", "verb": "need", "answers": ["need"], "it": "Ci serve il disegno definitivo prima di poter inviare un'offerta.", "why": "need is a state verb: never continuous, even if it is about now.", "why_it": "need è uno state verb: mai al continuous, anche se si parla di adesso." },
+    { "type": "gap_fill", "rule": "twomean", "prompt": "Sorry, Laura is busy: we ___ a meeting with the battery customer right now.", "verb": "have", "answers": ["are having", "'re having"], "it": "Scusa, Laura è occupata: stiamo facendo una riunione con il cliente batterie proprio ora.", "why": "have a meeting is an activity in progress, so the continuous is correct.", "why_it": "have a meeting è un'attività in corso, quindi il continuous è corretto." },
+    { "type": "gap_fill", "rule": "spec", "prompt": "One square metre of this foam ___ about 300 g.", "verb": "weigh", "answers": ["weighs"], "it": "Un metro quadro di questa schiuma pesa circa 300 g.", "why": "weigh as a property (how heavy it is) is a state: present simple.", "why_it": "weigh come proprietà (quanto pesa) è uno stato: present simple." },
+    { "type": "gap_fill", "rule": "twomean", "prompt": "The lab technician ___ the samples on the precision scale at the moment.", "verb": "weigh", "answers": ["is weighing", "'s weighing"], "it": "Il tecnico di laboratorio sta pesando i campioni sulla bilancia di precisione in questo momento.", "why": "Here weigh is an action (putting samples on a scale), happening now: present continuous.", "why_it": "Qui weigh è un'azione (mettere i campioni sulla bilancia), in corso ora: present continuous." },
+    { "type": "gap_fill", "rule": "spec", "prompt": "Our thermal pads ___ a thermal conductivity of 3 W/mK.", "verb": "have", "answers": ["have"], "it": "I nostri thermal pad hanno una conducibilità termica di 3 W/mK.", "why": "have = a property of the product: state, present simple.", "why_it": "have = una proprietà del prodotto: stato, present simple." },
+    { "type": "multiple_choice", "rule": "state", "prompt": "This tape ___ of a PET carrier coated on both sides with acrylic adhesive.", "options": ["consists", "is consisting", "consist"], "answer": "consists", "it": "Questo nastro è composto da un supporto PET spalmato su entrambi i lati con adesivo acrilico.", "why": "consist of is a state verb: present simple, with -s.", "why_it": "consist of è uno state verb: present simple, con -s." },
+    { "type": "multiple_choice", "rule": "twomean", "prompt": "I ___ the silicone version is the better choice for 180 °C.", "options": ["think", "am thinking", "thinks"], "answer": "think", "it": "Penso che la versione siliconica sia la scelta migliore per 180 °C.", "why": "think = have an opinion: state, present simple.", "why_it": "think = avere un'opinione: stato, present simple." },
+    { "type": "multiple_choice", "rule": "twomean", "prompt": "We ___ about moving the slitting line to the new building.", "options": ["think", "are thinking", "thinks"], "answer": "are thinking", "it": "Stiamo pensando di spostare la linea di taglio nel nuovo edificio.", "why": "think about = consider, an ongoing mental activity: continuous is correct.", "why_it": "think about = valutare, un'attività mentale in corso: il continuous è corretto." },
+    { "type": "choose_form", "rule": "state", "prompt": "These samples ___ to the automotive customer, not to us.", "options": ["belong", "are belonging"], "answer": "belong", "it": "Questi campioni appartengono al cliente automotive, non a noi.", "why": "belong is a state verb: present simple.", "why_it": "belong è uno state verb: present simple." },
+    { "type": "choose_form", "rule": "spec", "prompt": "According to the datasheet, the adhesive ___ full strength after 72 hours.", "options": ["reaches", "is reaching"], "answer": "reaches", "it": "Secondo la scheda tecnica, l'adesivo raggiunge la piena resistenza dopo 72 ore.", "why": "A general property described in a datasheet: present simple.", "why_it": "Una proprietà generale descritta in una scheda tecnica: present simple." },
+    { "type": "choose_form", "rule": "state", "prompt": "Now I ___ why the parts lift at the corners: the surface is oily.", "options": ["understand", "am understanding"], "answer": "understand", "it": "Ora capisco perché i pezzi si sollevano agli angoli: la superficie è oleosa.", "why": "understand is a state verb: present simple even with \"now\".", "why_it": "understand è uno state verb: present simple anche con \"now\"." },
+    { "type": "correct_mistake", "rule": "state", "prompt": "We are needing the certificate of conformity by Friday.", "answers": ["We need the certificate of conformity by Friday."], "it": "Ci serve il certificato di conformità entro venerdì.", "why": "need is a state verb: we need, not we are needing.", "why_it": "need è uno state verb: we need, non we are needing." },
+    { "type": "correct_mistake", "rule": "twomean", "prompt": "Marco can't answer the phone: he has lunch with a customer.", "answers": ["Marco can't answer the phone: he is having lunch with a customer.", "Marco can't answer the phone: he's having lunch with a customer."], "it": "Marco non può rispondere al telefono: sta pranzando con un cliente.", "why": "have lunch is an activity happening now: present continuous (is having).", "why_it": "have lunch è un'attività in corso adesso: present continuous (is having)." },
+    { "type": "correct_mistake", "rule": "spec", "prompt": "This primer is improving adhesion on low-energy plastics like PP and PE.", "answers": ["This primer improves adhesion on low-energy plastics like PP and PE."], "it": "Questo primer migliora l'adesione sulle plastiche a bassa energia come PP e PE.", "why": "A general property of the product: present simple (improves).", "why_it": "Una proprietà generale del prodotto: present simple (improves)." },
+    { "type": "correct_mistake", "rule": "state", "prompt": "The final price is depending on the quantity.", "answers": ["The final price depends on the quantity."], "it": "Il prezzo finale dipende dalla quantità.", "why": "depend on is a state verb: present simple (depends).", "why_it": "depend on è uno state verb: present simple (depends)." }
+  ]
+}

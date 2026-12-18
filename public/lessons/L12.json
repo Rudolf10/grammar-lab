@@ -1,0 +1,88 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L12",
+  "title": "Obligation, necessity and advice",
+  "group": "Modals",
+  "rules": {
+    "musthave": "must (obligation from the speaker, rules, written instructions) vs have to (external obligation, all tenses)",
+    "absence": "mustn't (prohibition) vs don't have to / don't need to / needn't (no obligation)",
+    "advice": "should / ought to for advice and recommendations",
+    "better": "had better ('d better) + base form for strong advice with a risk"
+  },
+  "explanation": {
+    "summary": "Must and have to both express obligation, but their negatives are completely different: mustn't = it is forbidden, don't have to = it is not necessary. Should gives advice; had better warns about a consequence.",
+    "rule": [
+      "must + base form: obligation that the speaker feels or imposes, and written rules: Operators must wear gloves. I must call the customer back.",
+      "have to: obligation from outside (customer, law, situation). It has all tenses: We had to scrap the batch. We will have to change supplier. Questions/negatives with do: Do we have to...? We don't have to...",
+      "mustn't = prohibition (non si deve). don't have to / don't need to / needn't = no obligation (non è necessario). You mustn't touch the adhesive side. You don't have to send a hard copy.",
+      "should / ought to + base form = advice, the right thing to do: You should store the tape at 23 °C. Negative: shouldn't (ought not to is rare).",
+      "had better ('d better) + base form = strong advice: if not, there is a problem. We'd better confirm the order today, or we'll lose the slot. Negative: had better not."
+    ],
+    "why": [
+      "Must has no past or future, so for the past we always use had to: \"Dovevamo\" (obbligo) = we had to, never we must.",
+      "In Italian \"non devi\" can mean both \"it's forbidden\" and \"it's not necessary\": English separates the two meanings, and confusing them in a work instruction is dangerous.",
+      "Had better looks like a past, but it refers to now or the future. It is stronger and more personal than should, so it can sound like a threat in formal emails."
+    ],
+    "table": {
+      "caption": "Obligation and its absence",
+      "headers": ["Meaning", "Form", "Example"],
+      "rows": [
+        ["Obligation", "must / have to", "Every roll must have a label."],
+        ["Prohibition", "mustn't", "You mustn't stack more than four pallets."],
+        ["No obligation", "don't have to / don't need to / needn't", "You don't need to wait for my approval."],
+        ["Past obligation", "had to", "We had to rework 500 parts."],
+        ["Advice", "should / ought to", "You should test a sample first."],
+        ["Strong advice", "had better", "We'd better tell the customer now."]
+      ]
+    },
+    "examples": [
+      { "en": "All operators must wear safety glasses in this area.", "it": "Tutti gli operatori devono indossare occhiali di sicurezza in quest'area.", "note": "rule" },
+      { "en": "The customer has to receive the 8D report within ten days.", "it": "Il cliente deve ricevere il report 8D entro dieci giorni.", "note": "external obligation" },
+      { "en": "We had to scrap the whole batch because of contamination.", "it": "Abbiamo dovuto scartare l'intero lotto per contaminazione.", "note": "past: had to" },
+      { "en": "You mustn't remove the liner before positioning the part.", "it": "Non devi rimuovere il liner prima di posizionare il pezzo.", "note": "prohibition" },
+      { "en": "You don't have to send the samples by express courier.", "it": "Non è necessario spedire i campioni con corriere espresso.", "note": "no obligation" },
+      { "en": "You should clean the surface with IPA before application.", "it": "Dovresti pulire la superficie con IPA prima dell'applicazione.", "note": "advice" },
+      { "en": "We'd better confirm the order today, or we'll lose the production slot.", "it": "Faremmo meglio a confermare l'ordine oggi, o perderemo lo slot di produzione.", "note": "strong advice" }
+    ],
+    "vocabulary": [
+      { "en": "to scrap", "it": "scartare, rottamare" },
+      { "en": "batch / lot", "it": "lotto" },
+      { "en": "production slot", "it": "finestra (slot) di produzione" },
+      { "en": "hard copy", "it": "copia cartacea" },
+      { "en": "IPA (isopropyl alcohol)", "it": "alcol isopropilico" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "You mustn't send a hard copy, a PDF is fine.", "right": "You don't have to / don't need to send a hard copy, a PDF is fine.", "why": "No obligation = don't have to. Mustn't = it is forbidden." },
+      { "wrong": "Yesterday we must stop the line.", "right": "Yesterday we had to stop the line.", "why": "Must has no past: had to." },
+      { "wrong": "You should to check the expiry date.", "right": "You should check the expiry date.", "why": "Should + base form, no to (but ought to)." },
+      { "wrong": "We had better to call them.", "right": "We had better call them.", "why": "Had better + base form, no to." }
+    ],
+    "false_friends": [
+      { "word": "to pretend", "looks_like_it": "pretendere", "actually_means_it": "fingere", "note": "\"Pretendere\" = to demand / to expect / to require." }
+    ],
+    "exceptions": [
+      "Needn't + base form is British and a bit formal: You needn't reply. Don't need to is common everywhere.",
+      "Have got to = have to in informal British English: I've got to leave now.",
+      "Must is also used for strong recommendations: You must visit our new plant!"
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "musthave", "prompt": "Last week we ___ stop the line for four hours because of a power cut.", "verb": "have to", "answers": ["had to"], "it": "La settimana scorsa abbiamo dovuto fermare la linea per quattro ore per un'interruzione di corrente.", "why": "Past obligation: had to (must has no past).", "why_it": "Obbligo passato: had to (must non ha il passato)." },
+    { "type": "gap_fill", "rule": "musthave", "prompt": "From January, every supplier ___ provide a REACH declaration.", "verb": "have to", "answers": ["will have to", "'ll have to", "has to"], "it": "Da gennaio ogni fornitore dovrà fornire una dichiarazione REACH.", "why": "Future obligation: will have to (or has to for a fixed rule).", "why_it": "Obbligo futuro: will have to (o has to per una regola fissa)." },
+    { "type": "gap_fill", "rule": "absence", "prompt": "You ___ wait for me: start the meeting without me.", "verb": "not / have to", "answers": ["don't have to", "do not have to"], "it": "Non è necessario che mi aspettiate: iniziate la riunione senza di me.", "why": "No obligation: don't have to.", "why_it": "Nessun obbligo: don't have to." },
+    { "type": "gap_fill", "rule": "better", "prompt": "It's 4 p.m. on Friday: we ___ book the courier now, or the parts won't leave until Monday.", "verb": "had better", "answers": ["had better", "'d better"], "it": "Sono le 16 di venerdì: faremmo meglio a prenotare il corriere ora, o i pezzi non partiranno fino a lunedì.", "why": "Strong advice with a risk: had better + base form.", "why_it": "Consiglio forte con un rischio: had better + forma base." },
+    { "type": "multiple_choice", "rule": "absence", "prompt": "You ___ touch the adhesive side: fingerprints reduce adhesion.", "options": ["mustn't", "don't have to", "needn't"], "answer": "mustn't", "it": "Non devi toccare il lato adesivo: le impronte riducono l'adesione.", "why": "Prohibition: mustn't.", "why_it": "Divieto: mustn't." },
+    { "type": "multiple_choice", "rule": "advice", "prompt": "I think you ___ ask for a sample before ordering 10,000 m².", "options": ["should", "must to", "had"], "answer": "should", "it": "Penso che dovresti chiedere un campione prima di ordinare 10.000 m².", "why": "Advice: should + base form.", "why_it": "Consiglio: should + forma base." },
+    { "type": "multiple_choice", "rule": "musthave", "prompt": "___ we have to send the drawings in DXF format?", "options": ["Do", "Must", "Have"], "answer": "Do", "it": "Dobbiamo mandare i disegni in formato DXF?", "why": "Have to is a normal verb: questions with do.", "why_it": "Have to è un verbo normale: domanda con do." },
+    { "type": "multiple_choice", "rule": "better", "prompt": "We'd better ___ the customer before the price list goes out.", "options": ["inform", "to inform", "informing"], "answer": "inform", "it": "Faremmo meglio a informare il cliente prima che esca il listino.", "why": "Had better + base form.", "why_it": "Had better + forma base." },
+    { "type": "choose_form", "rule": "absence", "prompt": "The certificate is in the shipment, so you ___ request it separately.", "options": ["don't need to", "mustn't"], "answer": "don't need to", "it": "Il certificato è nella spedizione, quindi non è necessario richiederlo a parte.", "why": "Not necessary: don't need to. Mustn't = forbidden.", "why_it": "Non necessario: don't need to. Mustn't = vietato." },
+    { "type": "choose_form", "rule": "advice", "prompt": "In my opinion, you ___ choose the acrylic foam: it's more resistant to UV.", "options": ["ought to", "have got"], "answer": "ought to", "it": "Secondo me dovresti scegliere la schiuma acrilica: è più resistente agli UV.", "why": "Advice: ought to + base form (= should).", "why_it": "Consiglio: ought to + forma base (= should)." },
+    { "type": "choose_form", "rule": "musthave", "prompt": "I ___ remember to call the forwarder tomorrow morning.", "options": ["must", "musts"], "answer": "must", "it": "Devo ricordarmi di chiamare lo spedizioniere domani mattina.", "why": "Personal obligation: must, never with -s.", "why_it": "Obbligo personale: must, mai con la -s." },
+    { "type": "correct_mistake", "rule": "absence", "prompt": "You mustn't print the report, I can read it on screen.", "answers": ["You don't have to print the report, I can read it on screen.", "You don't need to print the report, I can read it on screen.", "You needn't print the report, I can read it on screen."], "it": "Non è necessario stampare il report, posso leggerlo a schermo.", "why": "No obligation: don't have to / don't need to / needn't.", "why_it": "Nessun obbligo: don't have to / don't need to / needn't." },
+    { "type": "correct_mistake", "rule": "musthave", "prompt": "Yesterday I must call the customer three times.", "answers": ["Yesterday I had to call the customer three times."], "it": "Ieri ho dovuto chiamare il cliente tre volte.", "why": "Past obligation: had to.", "why_it": "Obbligo passato: had to." },
+    { "type": "correct_mistake", "rule": "advice", "prompt": "You should to keep the rolls away from direct sunlight.", "answers": ["You should keep the rolls away from direct sunlight."], "it": "Dovresti tenere le bobine lontano dalla luce diretta del sole.", "why": "Should + base form, without to.", "why_it": "Should + forma base, senza to." },
+    { "type": "correct_mistake", "rule": "better", "prompt": "You had better to check the stock before you promise a date.", "answers": ["You had better check the stock before you promise a date.", "You'd better check the stock before you promise a date."], "it": "Faresti meglio a controllare le scorte prima di promettere una data.", "why": "Had better + base form, without to.", "why_it": "Had better + forma base, senza to." },
+    { "type": "gap_fill", "rule": "advice", "prompt": "The parts are still under warranty, so the customer ___ pay for the replacement.", "verb": "not / should", "answers": ["shouldn't", "should not"], "it": "I pezzi sono ancora in garanzia, quindi il cliente non dovrebbe pagare la sostituzione.", "why": "Negative advice / the right thing: shouldn't.", "why_it": "Consiglio negativo / ciò che è giusto: shouldn't." }
+  ]
+}

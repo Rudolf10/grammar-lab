@@ -1,0 +1,377 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L23",
+  "title": "Phrasal verbs at work",
+  "group": "Vocabulary grammar",
+  "rules": {
+    "separable": "separable phrasal verbs: a pronoun object goes in the middle (send it back, not send back it)",
+    "inseparable": "inseparable phrasal verbs: the object always goes after the particle (look into it, deal with it)",
+    "threepart": "three-part phrasal verbs: run out of, come up with, get back to, catch up on, put up with",
+    "meaning": "choosing the right particle: follow up, set up, carry out, put off, sort out, peel off, fill in"
+  },
+  "explanation": {
+    "summary": "Phrasal verbs (verb + particle) are everywhere in spoken and written business English. The meaning is often not obvious from the parts, and the position of the object follows fixed rules: with a pronoun (it, them), separable verbs must split.",
+    "rule": [
+      "Separable: with a noun, the object can go before or after the particle (Send back the parts / Send the parts back). With a pronoun it MUST go in the middle: Send them back (not send back them). Examples: set up, fill in, put off, sort out, turn down, pick up, call back, peel off.",
+      "Inseparable: the object always goes after the particle, also with pronouns: look into (investigate) the problem → look into it; deal with a complaint → deal with it; go through the report → go through it; take after.",
+      "Three-part phrasal verbs are always inseparable: run out of (finish the supply), come up with (find an idea), get back to (reply later), catch up on, look forward to, put up with (tolerate).",
+      "Key work verbs: follow up (on) = check later; carry out = perform (tests, audits); set up = prepare, install; put off = postpone; sort out = solve; peel off = remove a layer; fill in = complete a form; turn down = refuse; work out = calculate / find a solution."
+    ],
+    "why": [
+      "Phrasal verbs are less formal than their Latin synonyms (postpone / put off, investigate / look into). Italians tend to use only the Latin verbs, which is correct but can sound stiff in emails and calls.",
+      "A pronoun is short and carries no new information, so English puts it before the particle, which carries the stress: Send them BACK.",
+      "A dictionary marks separable verbs with sb/sth in the middle (put sth off) and inseparable ones with sth at the end (look into sth)."
+    ],
+    "table": {
+      "caption": "Phrasal verbs at work",
+      "headers": [
+        "Phrasal verb",
+        "Meaning",
+        "Example"
+      ],
+      "rows": [
+        [
+          "follow up (on)",
+          "check later, chase",
+          "I'll follow up on the quote next week."
+        ],
+        [
+          "carry out",
+          "perform",
+          "We carried out a peel test."
+        ],
+        [
+          "set up",
+          "prepare, install",
+          "They're setting up the new laminator."
+        ],
+        [
+          "look into",
+          "investigate (inseparable)",
+          "We're looking into the complaint."
+        ],
+        [
+          "run out of",
+          "have no more",
+          "We've run out of 25 mm cores."
+        ],
+        [
+          "come up with",
+          "find (an idea)",
+          "The team came up with a cheaper solution."
+        ],
+        [
+          "put off",
+          "postpone (separable)",
+          "Can we put the meeting off until Friday?"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "The customer rejected the parts and sent them back.",
+        "it": "Il cliente ha rifiutato i pezzi e li ha rimandati indietro.",
+        "note": "separable + pronoun"
+      },
+      {
+        "en": "Our quality team is looking into the root cause.",
+        "it": "Il nostro team qualità sta indagando sulla causa radice.",
+        "note": "inseparable"
+      },
+      {
+        "en": "We have run out of the white liner, so we'll use blue.",
+        "it": "Abbiamo finito il liner bianco, quindi useremo quello blu.",
+        "note": "three-part"
+      },
+      {
+        "en": "I'll get back to you by Thursday with the price.",
+        "it": "Le farò sapere entro giovedì il prezzo.",
+        "note": "get back to"
+      },
+      {
+        "en": "Peel off the liner slowly at a 180° angle.",
+        "it": "Rimuovi il liner lentamente con un angolo di 180°.",
+        "note": "peel off"
+      },
+      {
+        "en": "Could you fill in the supplier questionnaire and return it?",
+        "it": "Potreste compilare il questionario fornitori e rimandarlo?",
+        "note": "fill in"
+      },
+      {
+        "en": "The engineers came up with a kiss-cut design that halves the waste.",
+        "it": "Gli ingegneri hanno trovato un design a mezzo taglio che dimezza lo sfrido.",
+        "note": "come up with"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "to chase (a supplier)",
+        "it": "sollecitare (un fornitore)"
+      },
+      {
+        "en": "core",
+        "it": "anima (della bobina)"
+      },
+      {
+        "en": "questionnaire",
+        "it": "questionario"
+      },
+      {
+        "en": "kiss-cut",
+        "it": "mezzo taglio"
+      },
+      {
+        "en": "to turn down an offer",
+        "it": "rifiutare un'offerta"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "Please fill in it and send it back.",
+        "right": "Please fill it in and send it back.",
+        "why": "Separable + pronoun: the pronoun goes in the middle."
+      },
+      {
+        "wrong": "We are looking the problem into.",
+        "right": "We are looking into the problem.",
+        "why": "Look into is inseparable."
+      },
+      {
+        "wrong": "We finished the stock of cores.",
+        "right": "We ran out of cores.",
+        "why": "\"Abbiamo finito le anime\" (no more supply) = run out of."
+      },
+      {
+        "wrong": "I'll come back to you tomorrow.",
+        "right": "I'll get back to you tomorrow.",
+        "why": "Reply later = get back to someone. Come back = physically return."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "to postpone",
+        "looks_like_it": "posporre (= mettere dopo nell'ordine)",
+        "actually_means_it": "rimandare (nel tempo)",
+        "note": "Same meaning as put off, more formal."
+      },
+      {
+        "word": "to sort out",
+        "looks_like_it": "sortire, assortire",
+        "actually_means_it": "risolvere, sistemare",
+        "note": "\"Sort\" alone = ordinare, classificare."
+      }
+    ],
+    "exceptions": [
+      "With a long noun object, separable verbs usually keep the object at the end: We set up a new line for medical tapes.",
+      "Some phrasal verbs have more than one meaning: pick up = collect (pick up the parts) or improve (sales are picking up).",
+      "Follow up is a verb (two words); follow-up is a noun or adjective (a follow-up email)."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "separable",
+      "prompt": "The labels are wrong. Please send ___ and we'll replace them.",
+      "verb": "them / back",
+      "answers": [
+        "them back"
+      ],
+      "it": "Le etichette sono sbagliate. Per favore rimandatele indietro e le sostituiremo.",
+      "why": "Separable verb with a pronoun: send them back.",
+      "why_it": "Verbo separabile con un pronome: send them back."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "threepart",
+      "prompt": "Production has ___ 50 mm cores; can we use 76 mm?",
+      "verb": "have no more (phrasal verb)",
+      "answers": [
+        "run out of"
+      ],
+      "it": "La produzione ha finito le anime da 50 mm; possiamo usare quelle da 76 mm?",
+      "why": "Have no more supply: run out of (present perfect: has run out of).",
+      "why_it": "Non avere più scorte: run out of (present perfect: has run out of)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "meaning",
+      "prompt": "The lab ___ a series of ageing tests last month.",
+      "verb": "perform (phrasal verb)",
+      "answers": [
+        "carried out"
+      ],
+      "it": "Il laboratorio ha eseguito una serie di prove di invecchiamento il mese scorso.",
+      "why": "Perform tests: carry out (past: carried out).",
+      "why_it": "Eseguire prove: carry out (passato: carried out)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "inseparable",
+      "prompt": "Thank you for reporting the problem. We will ___ immediately.",
+      "verb": "investigate (phrasal verb) + it",
+      "answers": [
+        "look into it"
+      ],
+      "it": "Grazie per averci segnalato il problema. Indagheremo immediatamente.",
+      "why": "Inseparable: look into it.",
+      "why_it": "Inseparabile: look into it."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "separable",
+      "prompt": "The form is attached. Could you ___ by Friday?",
+      "options": [
+        "fill it in",
+        "fill in it",
+        "fill it"
+      ],
+      "answer": "fill it in",
+      "it": "Il modulo è in allegato. Potrebbe compilarlo entro venerdì?",
+      "why": "Separable verb + pronoun: the pronoun goes in the middle.",
+      "why_it": "Verbo separabile + pronome: il pronome va in mezzo."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "meaning",
+      "prompt": "The customer is ill, so we have to ___ the visit until next month.",
+      "options": [
+        "put off",
+        "put up",
+        "put out"
+      ],
+      "answer": "put off",
+      "it": "Il cliente è malato, quindi dobbiamo rimandare la visita al mese prossimo.",
+      "why": "Postpone = put off.",
+      "why_it": "Rimandare = put off."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "threepart",
+      "prompt": "I don't have the price yet, but I'll ___ you this afternoon.",
+      "options": [
+        "get back to",
+        "come back to",
+        "get back"
+      ],
+      "answer": "get back to",
+      "it": "Non ho ancora il prezzo, ma le faccio sapere nel pomeriggio.",
+      "why": "Reply later = get back to someone.",
+      "why_it": "Rispondere più tardi = get back to qualcuno."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "inseparable",
+      "prompt": "Who is going to ___ this complaint?",
+      "options": [
+        "deal with",
+        "deal",
+        "deal it with"
+      ],
+      "answer": "deal with",
+      "it": "Chi si occuperà di questo reclamo?",
+      "why": "Handle = deal with (inseparable).",
+      "why_it": "Gestire = deal with (inseparabile)."
+    },
+    {
+      "type": "choose_form",
+      "rule": "meaning",
+      "prompt": "I sent the quote two weeks ago. I'll ___ with a call tomorrow.",
+      "options": [
+        "follow up",
+        "follow out"
+      ],
+      "answer": "follow up",
+      "it": "Ho mandato l'offerta due settimane fa. Domani farò un sollecito con una telefonata.",
+      "why": "Check later / chase = follow up.",
+      "why_it": "Ricontrollare / sollecitare = follow up."
+    },
+    {
+      "type": "choose_form",
+      "rule": "threepart",
+      "prompt": "The R&D team ___ a solution to reduce the scrap.",
+      "options": [
+        "came up with",
+        "came up"
+      ],
+      "answer": "came up with",
+      "it": "Il team R&D ha trovato una soluzione per ridurre lo scarto.",
+      "why": "Find an idea = come up with (three parts).",
+      "why_it": "Trovare un'idea = come up with (tre parti)."
+    },
+    {
+      "type": "choose_form",
+      "rule": "separable",
+      "prompt": "The meeting with the buyer? Sorry, we had to ___.",
+      "options": [
+        "put it off",
+        "put off it"
+      ],
+      "answer": "put it off",
+      "it": "La riunione con il buyer? Scusa, abbiamo dovuto rimandarla.",
+      "why": "Separable + pronoun: put it off.",
+      "why_it": "Separabile + pronome: put it off."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "separable",
+      "prompt": "The new die is ready, so we can set up it tomorrow.",
+      "answers": [
+        "The new die is ready, so we can set it up tomorrow."
+      ],
+      "it": "La nuova fustella è pronta, quindi possiamo montarla domani.",
+      "why": "Pronoun in the middle: set it up.",
+      "why_it": "Pronome in mezzo: set it up."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "inseparable",
+      "prompt": "We went the report through with the customer.",
+      "answers": [
+        "We went through the report with the customer."
+      ],
+      "it": "Abbiamo esaminato il report con il cliente.",
+      "why": "Go through (examine) is inseparable.",
+      "why_it": "Go through (esaminare) è inseparabile."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "threepart",
+      "prompt": "We have run out the transparent tape.",
+      "answers": [
+        "We have run out of the transparent tape.",
+        "We've run out of the transparent tape."
+      ],
+      "it": "Abbiamo finito il nastro trasparente.",
+      "why": "run out of + object: the of is necessary.",
+      "why_it": "run out of + oggetto: l'of è necessario."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "meaning",
+      "prompt": "Remove off the liner and press firmly for 30 seconds.",
+      "answers": [
+        "Peel off the liner and press firmly for 30 seconds.",
+        "Peel the liner off and press firmly for 30 seconds.",
+        "Remove the liner and press firmly for 30 seconds."
+      ],
+      "it": "Togli il liner e premi con forza per 30 secondi.",
+      "why": "Remove a layer = peel off (or simply remove, without off).",
+      "why_it": "Togliere uno strato = peel off (o semplicemente remove, senza off)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "inseparable",
+      "prompt": "We have to ___ these delays: the customer is losing patience.",
+      "verb": "handle (phrasal verb)",
+      "answers": [
+        "deal with",
+        "sort out"
+      ],
+      "it": "Dobbiamo affrontare questi ritardi: il cliente sta perdendo la pazienza.",
+      "why": "Handle a problem: deal with (inseparable).",
+      "why_it": "Gestire un problema: deal with (inseparabile)."
+    }
+  ]
+}

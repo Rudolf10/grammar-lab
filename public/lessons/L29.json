@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L29",
+  "title": "Relative clauses",
+  "group": "Clauses",
+  "rules": {
+    "pronoun": "relative pronouns: who (people), which (things), that (people or things), whose (possession), where (places)",
+    "nondefining": "non-defining clauses: extra information between commas, which / who only, never that",
+    "omit": "omitting the relative pronoun when it is the object (the tape we sent), not when it is the subject",
+    "whichclause": "preposition + which / whom, and which referring to the whole previous clause"
+  },
+  "explanation": {
+    "summary": "Relative clauses add information about a noun. Defining clauses identify which thing we mean (no commas); non-defining clauses add extra information (commas). That is only possible in defining clauses.",
+    "rule": [
+      "who = people, which = things, that = people or things (defining only), whose = possession (the supplier whose plant burned), where = place (the warehouse where we store the jumbos), when = time.",
+      "Defining clause: necessary to identify the noun, no commas. The tape that we use for the battery covers is out of stock. Non-defining clause: extra information, between commas, which / who, never that: Our new laminator, which we installed in May, runs at 60 m/min.",
+      "When the pronoun is the object of the clause, it can be omitted in defining clauses: The samples (that) you sent were perfect. When it is the subject it cannot: The operator who cut the parts (not The operator cut the parts...).",
+      "Preposition + which / whom is formal: the supplier with whom we work; informal: the supplier (that) we work with. Which can refer to the whole previous clause, after a comma: The truck arrived late, which delayed production (= and this delayed production). Never what in this case."
+    ],
+    "why": [
+      "Commas change the meaning: The parts which were damaged were replaced (only the damaged ones) vs The parts, which were damaged, were replaced (all the parts were damaged).",
+      "Italian \"che\" covers who, which and that, and \"il che\" = which (whole clause). Italians often write \", that\" after a comma or use what instead of which: both are mistakes.",
+      "In technical writing defining clauses are frequent, and omitting that makes sentences shorter: the foam we recommend, the temperature it can withstand."
+    ],
+    "table": {
+      "caption": "Defining vs non-defining",
+      "headers": ["Type", "Commas", "Pronouns", "Example"],
+      "rows": [
+        ["Defining", "no", "who / which / that / (omitted if object)", "The tape (that) you ordered is ready."],
+        ["Non-defining", "yes", "who / which (no that, never omitted)", "This tape, which is UL listed, is ready."],
+        ["Whole clause", "yes", "which", "They cancelled the order, which was a surprise."],
+        ["Possession", "both", "whose", "The customer whose parts failed called us."]
+      ]
+    },
+    "examples": [
+      { "en": "The engineer who approved the drawing is on holiday.", "it": "L'ingegnere che ha approvato il disegno è in ferie.", "note": "who = subject" },
+      { "en": "The foam we recommend for this gap is 3 mm thick.", "it": "La schiuma che consigliamo per questa fessura è spessa 3 mm.", "note": "object pronoun omitted" },
+      { "en": "Our Turin plant, which opened in 2015, has three rotary lines.", "it": "Il nostro stabilimento di Torino, che è stato aperto nel 2015, ha tre linee rotative.", "note": "non-defining" },
+      { "en": "We need a supplier whose materials are UL recognised.", "it": "Ci serve un fornitore i cui materiali siano riconosciuti UL.", "note": "whose" },
+      { "en": "This is the warehouse where we store the jumbo rolls.", "it": "Questo è il magazzino dove conserviamo le bobine madri.", "note": "where" },
+      { "en": "The customer moved the deadline forward, which put a lot of pressure on production.", "it": "Il cliente ha anticipato la scadenza, il che ha messo molta pressione sulla produzione.", "note": "which = the whole clause" },
+      { "en": "The adhesive with which the parts were bonded was not specified.", "it": "L'adesivo con cui sono stati incollati i pezzi non era specificato.", "note": "preposition + which (formal)" }
+    ],
+    "vocabulary": [
+      { "en": "UL recognised", "it": "riconosciuto UL (certificazione componenti)" },
+      { "en": "to move a deadline forward", "it": "anticipare una scadenza" },
+      { "en": "to bond", "it": "incollare, unire" },
+      { "en": "on holiday", "it": "in ferie" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Our CEO, that is German, will visit you.", "right": "Our CEO, who is German, will visit you.", "why": "No that after a comma (non-defining clause)." },
+      { "wrong": "The truck was late, what caused a delay.", "right": "The truck was late, which caused a delay.", "why": "Whole previous clause: which, not what." },
+      { "wrong": "The operator cut the parts is new.", "right": "The operator who cut the parts is new.", "why": "Subject pronoun cannot be omitted." },
+      { "wrong": "The supplier which plant is in Poland...", "right": "The supplier whose plant is in Poland...", "why": "Possession: whose." }
+    ],
+    "false_friends": [
+      { "word": "whose", "looks_like_it": "who's", "actually_means_it": "il cui / la cui (possesso)", "note": "who's = who is / who has (Who's responsible?)." }
+    ],
+    "exceptions": [
+      "With superlatives and all / everything / nothing, that is preferred in defining clauses: the best tape that we have, everything that we need.",
+      "Whom is formal and mainly used after prepositions; in everyday English who or that is used for objects.",
+      "The preposition can go at the end in informal English: the project we're working on."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "pronoun", "prompt": "We are looking for a converter ___ customers include major battery makers.", "verb": "relative pronoun", "answers": ["whose"], "it": "Stiamo cercando un trasformatore i cui clienti includano grandi produttori di batterie.", "why": "Possession (the converter's customers): whose.", "why_it": "Possesso (i clienti del trasformatore): whose." },
+    { "type": "gap_fill", "rule": "nondefining", "prompt": "The VHB tape, ___ we tested last year, passed all the climate tests.", "verb": "which / that", "answers": ["which"], "it": "Il nastro VHB, che abbiamo testato l'anno scorso, ha superato tutte le prove climatiche.", "why": "Non-defining clause (commas): which, never that.", "why_it": "Proposizione non restrittiva (virgole): which, mai that." },
+    { "type": "gap_fill", "rule": "pronoun", "prompt": "This is the lab ___ we carry out the peel and shear tests.", "verb": "relative word", "answers": ["where", "in which"], "it": "Questo è il laboratorio dove eseguiamo le prove di pelatura e di taglio.", "why": "Place: where (or in which).", "why_it": "Luogo: where (o in which)." },
+    { "type": "gap_fill", "rule": "whichclause", "prompt": "The customer increased the volume by 30%, ___ means we need a second shift.", "verb": "relative pronoun", "answers": ["which"], "it": "Il cliente ha aumentato il volume del 30%, il che significa che ci serve un secondo turno.", "why": "Referring to the whole previous clause: , which.", "why_it": "Riferito a tutta la frase precedente: , which." },
+    { "type": "multiple_choice", "rule": "omit", "prompt": "In which sentence can the relative pronoun be omitted? \"The samples ___ ...\"", "options": ["that you sent us were perfect", "that arrived yesterday were perfect", "that passed the test were perfect"], "answer": "that you sent us were perfect", "it": "I campioni che ci avete mandato erano perfetti.", "why": "Only when the pronoun is the object (you sent them) can it be omitted.", "why_it": "Solo quando il pronome è complemento oggetto (you sent them) si può omettere." },
+    { "type": "multiple_choice", "rule": "nondefining", "prompt": "Mr Weber, ___ is the new purchasing manager, wants to meet us.", "options": ["who", "that", "which"], "answer": "who", "it": "Il signor Weber, che è il nuovo responsabile acquisti, vuole incontrarci.", "why": "Non-defining, a person: who (never that after a comma).", "why_it": "Non restrittiva, una persona: who (mai that dopo una virgola)." },
+    { "type": "multiple_choice", "rule": "whichclause", "prompt": "The supplier ___ we have worked for ten years is closing its Italian plant.", "options": ["with whom", "with who's", "whose"], "answer": "with whom", "it": "Il fornitore con cui lavoriamo da dieci anni sta chiudendo lo stabilimento italiano.", "why": "Formal: preposition + whom (a company as a group of people; with which is also possible).", "why_it": "Formale: preposizione + whom (azienda come gruppo di persone; è possibile anche with which)." },
+    { "type": "multiple_choice", "rule": "pronoun", "prompt": "The operator ___ found the defect has been thanked by the plant manager.", "options": ["who", "which", "whose"], "answer": "who", "it": "L'operatore che ha trovato il difetto è stato ringraziato dal direttore di stabilimento.", "why": "A person, subject of the clause: who.", "why_it": "Una persona, soggetto della frase: who." },
+    { "type": "choose_form", "rule": "omit", "prompt": "The thermal pad ___ is too soft for this application.", "options": ["you proposed", "you proposed it"], "answer": "you proposed", "it": "Il thermal pad che hai proposto è troppo morbido per questa applicazione.", "why": "Object pronoun omitted; don't repeat the object (it).", "why_it": "Pronome oggetto omesso; non ripetere l'oggetto (it)." },
+    { "type": "choose_form", "rule": "whichclause", "prompt": "The audit went very well, ___ was great news for the whole team.", "options": ["which", "what"], "answer": "which", "it": "L'audit è andato molto bene, il che è stata un'ottima notizia per tutto il team.", "why": "Whole previous clause: which.", "why_it": "Tutta la frase precedente: which." },
+    { "type": "choose_form", "rule": "nondefining", "prompt": "Our new catalogue, ___ you can download from the website, includes the EMI shielding range.", "options": ["which", "that"], "answer": "which", "it": "Il nostro nuovo catalogo, che puoi scaricare dal sito, include la gamma di schermature EMI.", "why": "Non-defining clause: which.", "why_it": "Proposizione non restrittiva: which." },
+    { "type": "correct_mistake", "rule": "nondefining", "prompt": "Our Polish plant, that produces the foams, is ISO 14001 certified.", "answers": ["Our Polish plant, which produces the foams, is ISO 14001 certified."], "it": "Il nostro stabilimento polacco, che produce le schiume, è certificato ISO 14001.", "why": "After a comma: which, never that.", "why_it": "Dopo la virgola: which, mai that." },
+    { "type": "correct_mistake", "rule": "omit", "prompt": "The technician repaired the press is from Germany.", "answers": ["The technician who repaired the press is from Germany.", "The technician that repaired the press is from Germany."], "it": "Il tecnico che ha riparato la pressa viene dalla Germania.", "why": "Subject pronoun cannot be omitted: who / that repaired.", "why_it": "Il pronome soggetto non si può omettere: who / that repaired." },
+    { "type": "correct_mistake", "rule": "whichclause", "prompt": "They paid the invoice two months late, what is unacceptable.", "answers": ["They paid the invoice two months late, which is unacceptable."], "it": "Hanno pagato la fattura con due mesi di ritardo, il che è inaccettabile.", "why": "Whole clause: which, not what.", "why_it": "Tutta la frase: which, non what." },
+    { "type": "correct_mistake", "rule": "pronoun", "prompt": "We have a customer who's parts are all kiss-cut.", "answers": ["We have a customer whose parts are all kiss-cut."], "it": "Abbiamo un cliente i cui pezzi sono tutti a mezzo taglio.", "why": "Possession: whose (who's = who is).", "why_it": "Possesso: whose (who's = who is)." },
+    { "type": "gap_fill", "rule": "omit", "prompt": "The quote ___ was valid until March; now prices are higher.", "verb": "you / receive (past)", "answers": ["you received", "that you received", "which you received"], "it": "L'offerta che avete ricevuto era valida fino a marzo; ora i prezzi sono più alti.", "why": "Object relative: the pronoun can be omitted (the quote you received).", "why_it": "Relativa oggetto: il pronome si può omettere (the quote you received)." }
+  ]
+}

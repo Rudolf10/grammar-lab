@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L07",
+  "title": "Future forms: will, going to, present continuous, present simple",
+  "group": "Tenses",
+  "rules": {
+    "will": "will for decisions made now, promises and offers",
+    "goingto": "going to for plans already decided and predictions based on evidence",
+    "prescont": "present continuous for fixed personal arrangements (meetings, visits)",
+    "schedule": "present simple for timetables and official schedules"
+  },
+  "explanation": {
+    "summary": "English has several futures. The choice depends on WHEN you decided and on how fixed the plan is: will (decided now, promise), going to (already decided, evidence), present continuous (arranged with other people), present simple (timetable).",
+    "rule": [
+      "will + base verb: a decision made at the moment of speaking, an offer or a promise: I'll send you the report today. I'll help you with the boxes.",
+      "be going to + base verb: an intention already decided before speaking (We are going to replace the old slitter), or a prediction based on something you can see now (Look at that reel: the liner is going to tear).",
+      "Present continuous: a personal arrangement with a time and other people involved (in the diary): I'm meeting the customer on Tuesday at 10.",
+      "Present simple: timetables and official schedules: The truck leaves at 7 a.m. The trade fair starts on 12 March."
+    ],
+    "why": [
+      "Italian often uses the present for all of these (\"domani vedo il cliente\"). English chooses the form according to the speaker's mind: Is it a decision of this moment? A plan? A fixed appointment? A timetable?",
+      "will is neutral and is the safest choice in formal writing (We will deliver within 3 weeks). going to sounds more like \"it is already planned\". The present continuous makes it sound fixed in the calendar.",
+      "A typical mistake: using the present simple for personal plans (I visit the customer tomorrow). Native speakers use it only for schedules and timetables."
+    ],
+    "table": {
+      "caption": "Future forms",
+      "headers": ["Form", "Use", "Example"],
+      "rows": [
+        ["will", "decision now, promise, offer", "I'll check the stock and call you back."],
+        ["going to", "plan already decided / evidence", "We're going to change supplier."],
+        ["present continuous", "fixed arrangement", "I'm visiting the plant on Monday."],
+        ["present simple", "timetable, schedule", "The courier leaves at 4 p.m."]
+      ]
+    },
+    "examples": [
+      { "en": "Don't worry, I'll send you the test report by tomorrow.", "it": "Non preoccuparti, ti mando il rapporto di prova entro domani.", "note": "promise: will" },
+      { "en": "We've decided: we're going to buy a second laminating line.", "it": "Abbiamo deciso: compreremo una seconda linea di laminazione.", "note": "plan: going to" },
+      { "en": "Look at the temperature in the warehouse: the adhesive is going to lose its tack.", "it": "Guarda la temperatura in magazzino: l'adesivo perderà il suo tack.", "note": "evidence: going to" },
+      { "en": "I'm meeting the customer in Bologna next Tuesday at 10.", "it": "Martedì prossimo alle 10 incontro il cliente a Bologna.", "note": "arrangement" },
+      { "en": "The trade fair starts on 12 March and ends on 15 March.", "it": "La fiera inizia il 12 marzo e finisce il 15 marzo.", "note": "schedule" },
+      { "en": "The phone's ringing. — I'll get it.", "it": "Squilla il telefono. — Rispondo io.", "note": "decision now" },
+      { "en": "We won't be able to deliver before the end of the month.", "it": "Non riusciremo a consegnare prima della fine del mese.", "note": "will not = won't" }
+    ],
+    "vocabulary": [
+      { "en": "trade fair", "it": "fiera" },
+      { "en": "tack", "it": "tack, adesività iniziale" },
+      { "en": "slitter", "it": "taglierina (per bobine)" },
+      { "en": "supplier audit", "it": "audit al fornitore" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Wait, I help you with the pallet.", "right": "Wait, I'll help you with the pallet.", "why": "An offer made now: will." },
+      { "wrong": "We visit the customer next Monday.", "right": "We are visiting the customer next Monday.", "why": "A personal arrangement: present continuous (or going to)." },
+      { "wrong": "The training will starts at 9.", "right": "The training starts at 9. / The training will start at 9.", "why": "After will, the base verb; for schedules the present simple is natural." },
+      { "wrong": "Look at the reel: the liner is going tear.", "right": "Look at the reel: the liner is going to tear.", "why": "going TO + base verb." }
+    ],
+    "false_friends": [
+      { "word": "to assist", "looks_like_it": "assistere (a un evento)", "actually_means_it": "aiutare", "note": "\"Assistere a una riunione\" = attend a meeting." }
+    ],
+    "exceptions": [
+      "shall is used in questions for offers and suggestions: Shall I send you the datasheet?",
+      "In formal written commitments will is the standard: The supplier will notify any change of process."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "will", "prompt": "The boxes are heavy? Don't worry, I ___ you.", "verb": "help", "answers": ["will help", "'ll help"], "it": "Le scatole sono pesanti? Non preoccuparti, ti aiuto io.", "why": "An offer decided at the moment of speaking: will.", "why_it": "Un'offerta decisa nel momento in cui si parla: will." },
+    { "type": "gap_fill", "rule": "goingto", "prompt": "I've already decided: I ___ the supplier for a better price.", "verb": "ask", "answers": ["am going to ask", "'m going to ask"], "it": "Ho già deciso: chiederò al fornitore un prezzo migliore.", "why": "A plan decided before speaking (\"I've already decided\"): going to.", "why_it": "Un piano deciso prima di parlare (\"I've already decided\"): going to." },
+    { "type": "gap_fill", "rule": "prescont", "prompt": "I ___ the customer in Bologna next Tuesday at 10.", "verb": "meet", "answers": ["am meeting", "'m meeting", "am going to meet", "'m going to meet"], "it": "Martedì prossimo alle 10 incontro il cliente a Bologna.", "why": "A fixed arrangement with a day, a time and another person: present continuous (going to is also possible).", "why_it": "Un appuntamento fissato con giorno, ora e un'altra persona: present continuous (va bene anche going to)." },
+    { "type": "gap_fill", "rule": "goingto", "prompt": "Look at the temperature in the warehouse: the adhesive ___ its tack.", "verb": "lose", "answers": ["is going to lose", "'s going to lose"], "it": "Guarda la temperatura in magazzino: l'adesivo perderà il suo tack.", "why": "A prediction based on evidence you can see now: going to.", "why_it": "Una previsione basata su un indizio visibile ora: going to." },
+    { "type": "gap_fill", "rule": "will", "prompt": "Thank you for your order. We ___ you the confirmation today.", "verb": "send", "answers": ["will send", "'ll send"], "it": "Grazie per l'ordine. Vi invieremo la conferma oggi.", "why": "A promise / formal commitment: will.", "why_it": "Una promessa / impegno formale: will." },
+    { "type": "multiple_choice", "rule": "schedule", "prompt": "According to the schedule, the truck ___ at 7 a.m. tomorrow.", "options": ["leaves", "will leaving", "leave"], "answer": "leaves", "it": "Secondo il programma, il camion parte domani alle 7.", "why": "A schedule: present simple with -s (the truck = it). \"will leaving\" does not exist.", "why_it": "Un orario programmato: present simple con -s (the truck = it). \"will leaving\" non esiste." },
+    { "type": "multiple_choice", "rule": "will", "prompt": "The phone is ringing. — I ___ get it.", "options": ["will", "am going to", "am"], "answer": "will", "it": "Squilla il telefono. — Rispondo io.", "why": "A decision made at this moment: will ('ll).", "why_it": "Una decisione presa in questo momento: will ('ll)." },
+    { "type": "multiple_choice", "rule": "goingto", "prompt": "The line is very slow today. We ___ finish the order on time.", "options": ["aren't going to", "don't", "aren't"], "answer": "aren't going to", "it": "La linea oggi è molto lenta. Non finiremo l'ordine in tempo.", "why": "A prediction based on present evidence (the slow line): going to.", "why_it": "Una previsione basata su un indizio presente (la linea lenta): going to." },
+    { "type": "multiple_choice", "rule": "prescont", "prompt": "I can't come to the meeting tomorrow: I ___ a supplier audit in Turin.", "options": ["am doing", "will do", "do"], "answer": "am doing", "it": "Domani non posso venire alla riunione: faccio un audit a un fornitore a Torino.", "why": "An arrangement already in the diary: present continuous.", "why_it": "Un impegno già in agenda: present continuous." },
+    { "type": "multiple_choice", "rule": "schedule", "prompt": "Our office ___ on 22 December for the holidays.", "options": ["closes", "close", "closing"], "answer": "closes", "it": "Il nostro ufficio chiude il 22 dicembre per le feste.", "why": "An official schedule: present simple, with -s (our office = it).", "why_it": "Un calendario ufficiale: present simple, con -s (our office = it)." },
+    { "type": "choose_form", "rule": "prescont", "prompt": "What ___ you doing on Friday afternoon? Can we have a call?", "options": ["are", "will"], "answer": "are", "it": "Cosa fai venerdì pomeriggio? Possiamo fare una call?", "why": "Asking about arrangements: present continuous (What are you doing...?).", "why_it": "Per chiedere degli impegni: present continuous (What are you doing...?)." },
+    { "type": "choose_form", "rule": "schedule", "prompt": "The trade fair ___ on 12 March and ends on 15 March.", "options": ["starts", "will be starting"], "answer": "starts", "it": "La fiera inizia il 12 marzo e finisce il 15 marzo.", "why": "An official event schedule: present simple.", "why_it": "Il calendario ufficiale di un evento: present simple." },
+    { "type": "choose_form", "rule": "will", "prompt": "I promise I ___ send you the test report by tomorrow.", "options": ["will", "am going to"], "answer": "will", "it": "Ti prometto che ti mando il rapporto di prova entro domani.", "why": "Promises take will.", "why_it": "Le promesse vogliono will." },
+    { "type": "correct_mistake", "rule": "will", "prompt": "Wait, I help you with the pallet.", "answers": ["Wait, I'll help you with the pallet.", "Wait, I will help you with the pallet."], "it": "Aspetta, ti aiuto io con il pallet.", "why": "An offer made now: will (I'll help), not the present simple.", "why_it": "Un'offerta fatta ora: will (I'll help), non il present simple." },
+    { "type": "correct_mistake", "rule": "prescont", "prompt": "We visit the customer's plant next Monday; the meeting is at 9.", "answers": ["We are visiting the customer's plant next Monday; the meeting is at 9.", "We're visiting the customer's plant next Monday; the meeting is at 9.", "We are going to visit the customer's plant next Monday; the meeting is at 9.", "We're going to visit the customer's plant next Monday; the meeting is at 9."], "it": "Lunedì prossimo visitiamo lo stabilimento del cliente; la riunione è alle 9.", "why": "A personal arrangement is not a timetable: present continuous (or going to).", "why_it": "Un appuntamento personale non è un orario: present continuous (o going to)." },
+    { "type": "correct_mistake", "rule": "goingto", "prompt": "Look at the reel: the liner is going tear.", "answers": ["Look at the reel: the liner is going to tear."], "it": "Guarda la bobina: il liner si strapperà.", "why": "The structure is be going TO + base verb.", "why_it": "La struttura è be going TO + verbo base." },
+    { "type": "correct_mistake", "rule": "schedule", "prompt": "The training course will starts at 9:00.", "answers": ["The training course starts at 9:00.", "The training course will start at 9:00."], "it": "Il corso di formazione inizia alle 9:00.", "why": "After will the verb has no -s; for a schedule the present simple (starts) is the most natural.", "why_it": "Dopo will il verbo non prende la -s; per un orario il present simple (starts) è il più naturale." }
+  ]
+}

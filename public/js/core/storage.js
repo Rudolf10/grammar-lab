@@ -1,23 +1,21 @@
 // Persistent state in localStorage (one versioned JSON document) plus JSON export/import.
-// The API key is stored under a separate key and is NEVER included in exports.
 
 export const STATE_KEY = 'egs.state';
-export const API_KEY_KEY = 'egs.apiKey';
 export const STATE_VERSION = 1;
 export const EXPORT_FORMAT = 'english-grammar-study';
 
 export function defaultState() {
   return {
     version: STATE_VERSION,
-    settings: { theme: 'auto', demo: false, model: 'claude-opus-5-5' },
+    settings: { theme: 'auto' },
     progress: {
       completed: {}, // planItemId → { lastRight, lastTotal, bestPct, attempts, completedAt }
       history: [], // [{ id, date, right, total, extraRight, extraTotal }]
     },
-    lessonCache: {}, // lessonId → { explanation, createdAt }
     session: null, // lesson/test in progress (see views/lesson.js)
     mistakes: {}, // ruleId → tracker entry (see core/tracker.js)
     handbook: {}, // sectionId → section (see core/handbook.js)
+    customLessons: {}, // lessonId → imported lesson file (see core/content.js)
   };
 }
 
@@ -42,10 +40,10 @@ export function migrate(raw) {
       completed: isObject(progress.completed) ? progress.completed : {},
       history: Array.isArray(progress.history) ? progress.history : [],
     },
-    lessonCache: isObject(raw.lessonCache) ? raw.lessonCache : {},
     session: isObject(raw.session) ? raw.session : null,
     mistakes: isObject(raw.mistakes) ? raw.mistakes : {},
     handbook: isObject(raw.handbook) ? raw.handbook : {},
+    customLessons: isObject(raw.customLessons) ? raw.customLessons : {},
   };
 }
 
@@ -67,7 +65,7 @@ export function saveState(storage, state) {
   storage.setItem(STATE_KEY, JSON.stringify(state));
 }
 
-/** JSON text for the export file. The API key is never part of the state. */
+/** JSON text for the export file. */
 export function exportState(state, date = new Date().toISOString()) {
   return JSON.stringify({ format: EXPORT_FORMAT, exportedAt: date, data: state }, null, 2);
 }

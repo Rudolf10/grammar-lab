@@ -1,0 +1,352 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L26",
+  "title": "Prepositions of time and place, dependent prepositions",
+  "group": "Prepositions",
+  "rules": {
+    "time": "in / on / at for time: at 9:00, on Monday / on 3 May, in March / in 2025 / in the morning",
+    "period": "by (deadline) vs until (continuous up to), within (no later than), during (inside a period), for (duration)",
+    "place": "in / on / at for place: in the warehouse, on the label / on the second floor, at the customer's / at the gate",
+    "dependent": "dependent prepositions: responsible for, compliant with, resistant to, depend on, increase in, interested in, similar to"
+  },
+  "explanation": {
+    "summary": "Prepositions rarely translate one-to-one from Italian. Learn the main systems (in / on / at for time and place) and learn adjectives, verbs and nouns together with their preposition, as one block: compliant with, resistant to, depend on.",
+    "rule": [
+      "Time: at + clock time and points (at 3 p.m., at the end of the month, at the weekend UK); on + days and dates (on Friday, on 12 March, on Monday morning); in + months, years, seasons, parts of the day (in July, in 2026, in the afternoon). No preposition before next, last, this, every: next week, last Monday.",
+      "by = not later than (a deadline): Please reply by Friday. until = the situation continues up to that moment: The plant is closed until 7 January. within = in a maximum period: within 30 days. during + noun (not + clause): during the audit. for + duration: for two weeks.",
+      "Place: in = inside an area or container (in the warehouse, in Italy, in the box); on = on a surface or line (on the label, on the drawing, on the second floor, on the website); at = a point or a place where an activity happens (at the gate, at the customer's site, at the trade fair, at reception).",
+      "Dependent prepositions: responsible for, compliant with, resistant to, suitable for, similar to, different from, depend on, consist of, apply to, comply with, focus on, an increase / decrease in (price), the reason for, the difference between, interested in, good at."
+    ],
+    "why": [
+      "Italian \"entro\" can mean by (a deadline) or within (a period): entro venerdì = by Friday; entro 30 giorni = within 30 days. \"Fino a\" = until.",
+      "\"Dipende da\" = depends on, not depends from. \"Resistente a\" = resistant to. \"Conforme a\" = compliant with. Because Italian uses da / a / di, direct translation almost always gives the wrong preposition.",
+      "Dependent prepositions are best learned as vocabulary chunks: write the preposition every time you write the word in your notes."
+    ],
+    "table": {
+      "caption": "in, on, at",
+      "headers": [
+        "",
+        "at",
+        "on",
+        "in"
+      ],
+      "rows": [
+        [
+          "Time",
+          "at 9:00, at the end of May",
+          "on Monday, on 3 May",
+          "in May, in 2026, in the morning"
+        ],
+        [
+          "Place",
+          "at the gate, at the fair",
+          "on the label, on the 2nd floor",
+          "in the warehouse, in Germany"
+        ],
+        [
+          "Documents / web",
+          "at the top of the page",
+          "on page 4, on the website",
+          "in the report, in the email"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "The truck will arrive at 8:30 on Tuesday.",
+        "it": "Il camion arriverà alle 8:30 di martedì.",
+        "note": "at + time, on + day"
+      },
+      {
+        "en": "Please send us the signed quote by Friday.",
+        "it": "Per favore inviateci l'offerta firmata entro venerdì.",
+        "note": "by = deadline"
+      },
+      {
+        "en": "Our warehouse is closed until 7 January.",
+        "it": "Il nostro magazzino è chiuso fino al 7 gennaio.",
+        "note": "until = continues up to"
+      },
+      {
+        "en": "Payment must be made within 60 days of the invoice date.",
+        "it": "Il pagamento deve essere effettuato entro 60 giorni dalla data fattura.",
+        "note": "within a period"
+      },
+      {
+        "en": "The lot number is printed on the label.",
+        "it": "Il numero di lotto è stampato sull'etichetta.",
+        "note": "on a surface"
+      },
+      {
+        "en": "This tape is compliant with UL 94 V-0 and resistant to most solvents.",
+        "it": "Questo nastro è conforme alla UL 94 V-0 e resistente alla maggior parte dei solventi.",
+        "note": "compliant with, resistant to"
+      },
+      {
+        "en": "The price depends on the quantity and the width of the roll.",
+        "it": "Il prezzo dipende dalla quantità e dalla larghezza della bobina.",
+        "note": "depend on"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "deadline",
+        "it": "scadenza"
+      },
+      {
+        "en": "reception",
+        "it": "reception, portineria"
+      },
+      {
+        "en": "invoice date",
+        "it": "data fattura"
+      },
+      {
+        "en": "to comply with",
+        "it": "rispettare, essere conforme a"
+      },
+      {
+        "en": "flame retardant",
+        "it": "ritardante di fiamma, autoestinguente"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "It depends from the quantity.",
+        "right": "It depends on the quantity.",
+        "why": "depend on."
+      },
+      {
+        "wrong": "Please reply until Friday.",
+        "right": "Please reply by Friday.",
+        "why": "A deadline = by. Until = a continuing situation."
+      },
+      {
+        "wrong": "The meeting is in Monday at 10.",
+        "right": "The meeting is on Monday at 10.",
+        "why": "Days: on."
+      },
+      {
+        "wrong": "The tape is resistant at solvents.",
+        "right": "The tape is resistant to solvents.",
+        "why": "resistant to."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "within",
+        "looks_like_it": "con dentro",
+        "actually_means_it": "entro (un periodo), all'interno di",
+        "note": "within 30 days = entro 30 giorni; by 30 May = entro il 30 maggio."
+      }
+    ],
+    "exceptions": [
+      "In American English: on the weekend; in British English: at the weekend.",
+      "In time = early enough; on time = at the planned time, punctual.",
+      "Arrive in a city / country, arrive at a building or point; never arrive to."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "time",
+      "prompt": "The new prices will apply from 1 January, so please place your orders ___ December.",
+      "verb": "in / on / at",
+      "answers": [
+        "in"
+      ],
+      "it": "I nuovi prezzi si applicheranno dal 1° gennaio, quindi per favore inviate i vostri ordini a dicembre.",
+      "why": "Months: in.",
+      "why_it": "Mesi: in."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "period",
+      "prompt": "We need your approval ___ Wednesday, otherwise we will miss the production slot.",
+      "verb": "by / until",
+      "answers": [
+        "by"
+      ],
+      "it": "Ci serve la vostra approvazione entro mercoledì, altrimenti perderemo lo slot di produzione.",
+      "why": "A deadline: by.",
+      "why_it": "Una scadenza: by."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "dependent",
+      "prompt": "Who is responsible ___ the incoming inspection?",
+      "verb": "preposition",
+      "answers": [
+        "for"
+      ],
+      "it": "Chi è responsabile del controllo in accettazione?",
+      "why": "responsible for.",
+      "why_it": "responsible for."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "place",
+      "prompt": "The driver is waiting ___ gate 4.",
+      "verb": "in / on / at",
+      "answers": [
+        "at"
+      ],
+      "it": "L'autista sta aspettando al cancello 4.",
+      "why": "A precise point: at.",
+      "why_it": "Un punto preciso: at."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "time",
+      "prompt": "The audit starts at 9 a.m. ___ Thursday.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": "on",
+      "it": "L'audit inizia alle 9 di giovedì.",
+      "why": "Days: on (at + clock time).",
+      "why_it": "Giorni: on (at + orario)."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "period",
+      "prompt": "The line will be stopped for maintenance ___ the end of the week.",
+      "options": [
+        "until",
+        "by",
+        "within"
+      ],
+      "answer": "until",
+      "it": "La linea resterà ferma per manutenzione fino alla fine della settimana.",
+      "why": "A situation that continues up to a moment: until.",
+      "why_it": "Una situazione che continua fino a un momento: until."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "dependent",
+      "prompt": "All our materials are compliant ___ RoHS and REACH.",
+      "options": [
+        "with",
+        "to",
+        "at"
+      ],
+      "answer": "with",
+      "it": "Tutti i nostri materiali sono conformi a RoHS e REACH.",
+      "why": "compliant with.",
+      "why_it": "compliant with."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "place",
+      "prompt": "You can find the full specification ___ page 3 of the datasheet.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": "on",
+      "it": "Puoi trovare la specifica completa a pagina 3 della scheda tecnica.",
+      "why": "Pages: on page 3.",
+      "why_it": "Pagine: on page 3."
+    },
+    {
+      "type": "choose_form",
+      "rule": "period",
+      "prompt": "Several defects were found ___ the incoming inspection.",
+      "options": [
+        "during",
+        "while"
+      ],
+      "answer": "during",
+      "it": "Durante il controllo in accettazione sono stati trovati diversi difetti.",
+      "why": "during + noun; while + subject + verb.",
+      "why_it": "during + nome; while + soggetto + verbo."
+    },
+    {
+      "type": "choose_form",
+      "rule": "dependent",
+      "prompt": "There has been a sharp increase ___ the price of silicone.",
+      "options": [
+        "in",
+        "of"
+      ],
+      "answer": "in",
+      "it": "C'è stato un forte aumento del prezzo del silicone.",
+      "why": "an increase in (something).",
+      "why_it": "an increase in (qualcosa)."
+    },
+    {
+      "type": "choose_form",
+      "rule": "place",
+      "prompt": "The samples are ___ the grey box on my desk.",
+      "options": [
+        "in",
+        "at"
+      ],
+      "answer": "in",
+      "it": "I campioni sono nella scatola grigia sulla mia scrivania.",
+      "why": "Inside a container: in.",
+      "why_it": "Dentro un contenitore: in."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "dependent",
+      "prompt": "The final price depends from the annual volume.",
+      "answers": [
+        "The final price depends on the annual volume."
+      ],
+      "it": "Il prezzo finale dipende dal volume annuo.",
+      "why": "depend on.",
+      "why_it": "depend on."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "period",
+      "prompt": "Please return the signed contract until 15 May.",
+      "answers": [
+        "Please return the signed contract by 15 May."
+      ],
+      "it": "Per favore restituite il contratto firmato entro il 15 maggio.",
+      "why": "A deadline: by.",
+      "why_it": "Una scadenza: by."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "time",
+      "prompt": "We will visit your plant on next week.",
+      "answers": [
+        "We will visit your plant next week.",
+        "We'll visit your plant next week."
+      ],
+      "it": "Visiteremo il vostro stabilimento la settimana prossima.",
+      "why": "No preposition before next / last / this.",
+      "why_it": "Nessuna preposizione prima di next / last / this."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "place",
+      "prompt": "We met their purchasing manager in the trade fair in Munich.",
+      "answers": [
+        "We met their purchasing manager at the trade fair in Munich."
+      ],
+      "it": "Abbiamo incontrato il loro responsabile acquisti alla fiera di Monaco.",
+      "why": "An event or place of activity: at the trade fair.",
+      "why_it": "Un evento o luogo di attività: at the trade fair."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "dependent",
+      "prompt": "This foam is very similar ___ the one we used for the previous project.",
+      "verb": "preposition",
+      "answers": [
+        "to"
+      ],
+      "it": "Questa schiuma è molto simile a quella che abbiamo usato per il progetto precedente.",
+      "why": "similar to.",
+      "why_it": "similar to."
+    }
+  ]
+}

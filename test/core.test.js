@@ -7,10 +7,9 @@ import {
   fallbackVerdict, score, wrongRules, matchesAccepted,
 } from '../public/js/core/grading.js';
 import { recordMistake, topRecurring, slugify, isRecurring, ruleCatalog, deleteRule } from '../public/js/core/tracker.js';
-import { sectionFromExplanation, upsertSection, applyGapUpdate, searchHandbook, orderedSections } from '../public/js/core/handbook.js';
+import { sectionFromExplanation, upsertSection, searchHandbook, orderedSections } from '../public/js/core/handbook.js';
 import { defaultState, migrate, loadState, saveState, exportState, importState, STATE_KEY } from '../public/js/core/storage.js';
 import { LESSONS, TESTS, PLAN, getPlanItem, previousLesson, nextPlanItem, planItemAfter } from '../public/js/core/curriculum.js';
-import { BANK } from '../public/js/core/mock.js';
 
 // ---------- grading ----------
 
@@ -79,14 +78,6 @@ test('fallbackVerdict, score, wrongRules', () => {
   assert.deepEqual(wrongRules(results).map((r) => r.id), ['present-perfect-yet', 'lft']);
 });
 
-test('every mock bank item is gradable with its own answers', () => {
-  for (const item of BANK) {
-    assert.ok(matchesAccepted(item.answers[0], item.answers), item.prompt);
-    if (item.type !== 'correct_mistake') assert.equal(item.prompt.split('___').length, 2, item.prompt);
-    if (item.options.length) assert.ok(item.options.includes(item.answers[0]), item.prompt);
-  }
-});
-
 // ---------- tracker ----------
 
 test('tracker counts by rule and marks recurring at 2+', () => {
@@ -144,29 +135,15 @@ test('handbook: lesson section created, then merged without duplicates', () => {
   assert.equal(r.handbook.L04.createdAt, 'd1');
 });
 
-test('handbook: gap updates create or expand sections by id or title', () => {
-  let hb = {};
-  const update = { section_id: 'uncountable-nouns', title: 'Uncountable nouns', summary: 's', rule: ['r'],
-    examples: [{ en: 'The information is correct.', it: "L'informazione è corretta.", note: '' }], italian_mistakes: [] };
-  let r = applyGapUpdate(hb, update, 'd1');
-  assert.equal(r.change.action, 'created');
-  hb = r.handbook;
-  assert.equal(hb['uncountable-nouns'].group, 'Extra topics');
-  r = applyGapUpdate(hb, { ...update, section_id: 'other-id', examples: [{ en: 'Equipment is expensive.', it: 'x', note: '' }] }, 'd2');
-  assert.equal(r.change.action, 'expanded'); // matched by title
-  assert.equal(r.change.id, 'uncountable-nouns');
-  assert.equal(r.handbook['uncountable-nouns'].examples.length, 2);
-});
-
 test('handbook: search matches content, not field names; ordering', () => {
   const lesson = getPlanItem('L04');
   let hb = upsertSection({}, sectionFromExplanation(lesson, explanation)).handbook;
-  hb = applyGapUpdate(hb, { section_id: 'articles', title: 'Articles', summary: 'zero article', rule: [], examples: [], italian_mistakes: [] }).handbook;
-  assert.equal(searchHandbook(hb, 'yesterday').length, 1);
-  assert.equal(searchHandbook(hb, 'ieri spedito').length, 1); // Italian text too, all words
+  hb = upsertSection(hb, sectionFromExplanation(getPlanItem('L24'), { ...explanation, summary: 'zero article', examples: [], italian_mistakes: [] })).handbook;
+  assert.equal(searchHandbook(hb, 'zero article').length, 1);
+  assert.equal(searchHandbook(hb, 'ieri spedito').length, 1); // Italian text too, all words (only L04 has the example)
   assert.equal(searchHandbook(hb, 'examples').length, 0); // field name is not content
   assert.equal(searchHandbook(hb, '').length, 2);
-  assert.deepEqual(orderedSections(hb).map((s) => s.id), ['L04', 'articles']);
+  assert.deepEqual(orderedSections(hb).map((s) => s.id), ['L04', 'L24']);
 });
 
 // ---------- storage ----------
@@ -200,7 +177,6 @@ test('storage: export/import round trip, no session, validation errors', () => {
   state.progress.completed.L01 = { lastRight: 8, lastTotal: 10, bestPct: 80, attempts: 1, completedAt: 'x' };
   state.session = { planId: 'L02' };
   const text = exportState(state);
-  assert.ok(!/apiKey|sk-ant/.test(text));
   const back = importState(text);
   assert.equal(back.progress.completed.L01.bestPct, 80);
   assert.equal(back.session, null);

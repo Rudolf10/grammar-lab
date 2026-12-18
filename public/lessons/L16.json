@@ -1,0 +1,358 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L16",
+  "title": "Mixed conditionals, wish and if only",
+  "group": "Conditionals",
+  "rules": {
+    "mixed": "mixed conditionals: past condition → present result, present condition → past result",
+    "wishnow": "wish / if only + past simple (were): a wish about the present",
+    "wishpast": "wish / if only + past perfect: regret about the past",
+    "wishwould": "wish + would: irritation, wanting someone else to change behaviour"
+  },
+  "explanation": {
+    "summary": "Mixed conditionals combine the second and third conditional when the time of the condition and of the result are different. Wish and if only use the same step back in time: past simple for the present, past perfect for the past.",
+    "rule": [
+      "Past condition, present result: if + past perfect, would + base form. If we had bought the slitter last year (past), we wouldn't need to outsource now (present).",
+      "Present condition, past result: if + past simple, would have + past participle. If I spoke German (always), I would have understood the audit (yesterday).",
+      "wish / if only + past simple = I'm sorry that the present situation is not different: I wish we had more stock. With be: I wish the lead time were shorter.",
+      "wish / if only + past perfect = regret about the past: I wish I had read the contract more carefully. If only we hadn't accepted that deadline!",
+      "wish + someone + would = I'd like another person (or thing) to change: I wish the supplier would answer my emails. Not with I: I wish I could... (not I wish I would)."
+    ],
+    "why": [
+      "The verb form shows the time of each part: past perfect points to the past, would + base form points to now. Mixing them is logical when the past has consequences today.",
+      "Italian uses \"vorrei che\" + congiuntivo or \"magari\": Magari avessimo più scorte = I wish / If only we had more stock. English has no congiuntivo, so it uses the past.",
+      "If only is stronger and more emotional than I wish."
+    ],
+    "table": {
+      "caption": "Wish: time and form",
+      "headers": [
+        "About",
+        "Form",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Present",
+          "wish + past simple / were / could",
+          "I wish we had a bigger warehouse."
+        ],
+        [
+          "Past",
+          "wish + past perfect",
+          "I wish we had ordered earlier."
+        ],
+        [
+          "Someone's behaviour",
+          "wish + subject + would",
+          "I wish the courier would call before delivery."
+        ],
+        [
+          "Mixed (past → now)",
+          "if + past perfect, would + base form",
+          "If we had hired him, we would have an expert now."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "If we had signed the framework agreement, we would have a fixed price now.",
+        "it": "Se avessimo firmato l'accordo quadro, ora avremmo un prezzo fisso.",
+        "note": "past condition → present result"
+      },
+      {
+        "en": "If I weren't so busy, I would have joined the trade fair.",
+        "it": "Se non fossi così impegnato, sarei andato alla fiera.",
+        "note": "present condition → past result"
+      },
+      {
+        "en": "I wish we had a cutting plotter for prototypes.",
+        "it": "Vorrei che avessimo un plotter da taglio per i prototipi.",
+        "note": "wish about now"
+      },
+      {
+        "en": "If only the lead time were shorter!",
+        "it": "Magari il tempo di consegna fosse più breve!",
+        "note": "if only + were"
+      },
+      {
+        "en": "I wish I had asked for the test report before the meeting.",
+        "it": "Vorrei aver chiesto il rapporto di prova prima della riunione.",
+        "note": "regret about the past"
+      },
+      {
+        "en": "I wish the supplier would confirm the delivery dates.",
+        "it": "Vorrei che il fornitore confermasse le date di consegna.",
+        "note": "wish + would"
+      },
+      {
+        "en": "I wish I could visit the customer's plant in Germany.",
+        "it": "Mi piacerebbe poter visitare lo stabilimento del cliente in Germania.",
+        "note": "wish + could"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "framework agreement",
+        "it": "accordo quadro"
+      },
+      {
+        "en": "to outsource",
+        "it": "esternalizzare"
+      },
+      {
+        "en": "trade fair",
+        "it": "fiera di settore"
+      },
+      {
+        "en": "cutting plotter",
+        "it": "plotter da taglio"
+      },
+      {
+        "en": "to hire",
+        "it": "assumere"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "I wish we have more stock.",
+        "right": "I wish we had more stock.",
+        "why": "Wish about the present: past simple."
+      },
+      {
+        "wrong": "I wish I would have read the contract.",
+        "right": "I wish I had read the contract.",
+        "why": "Regret about the past: wish + past perfect."
+      },
+      {
+        "wrong": "I wish I would speak German.",
+        "right": "I wish I spoke / could speak German.",
+        "why": "Not wish + I + would: use the past or could."
+      },
+      {
+        "wrong": "If we had bought the machine, we wouldn't have this problem yesterday.",
+        "right": "If we had bought the machine, we wouldn't have had this problem yesterday.",
+        "why": "Past result: would have + past participle. Present result: would + base form, without yesterday."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "to attend",
+        "looks_like_it": "attendere",
+        "actually_means_it": "partecipare a, frequentare",
+        "note": "\"Attendere\" = to wait (for)."
+      }
+    ],
+    "exceptions": [
+      "I hope + present / will is for real possibilities: I hope the parts arrive tomorrow (not I wish).",
+      "I wish you a happy new year: here wish + noun means \"augurare\", not a regret.",
+      "If only can also be followed by would: If only the line would start!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "mixed",
+      "prompt": "If we had renewed the certification last year, we ___ able to bid for this project now.",
+      "verb": "be",
+      "answers": [
+        "would be",
+        "'d be"
+      ],
+      "it": "Se avessimo rinnovato la certificazione l'anno scorso, ora potremmo partecipare alla gara per questo progetto.",
+      "why": "Past condition, present result: would + base form.",
+      "why_it": "Condizione passata, risultato presente: would + forma base."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "wishnow",
+      "prompt": "I wish our ERP system ___ faster: every quote takes ages.",
+      "verb": "be",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "it": "Vorrei che il nostro gestionale fosse più veloce: ogni offerta richiede un'eternità.",
+      "why": "Wish about the present: past simple (were).",
+      "why_it": "Desiderio sul presente: past simple (were)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "wishpast",
+      "prompt": "I wish I ___ the customer about the price increase earlier.",
+      "verb": "tell",
+      "answers": [
+        "had told",
+        "'d told"
+      ],
+      "it": "Vorrei aver detto prima al cliente dell'aumento di prezzo.",
+      "why": "Regret about the past: wish + past perfect.",
+      "why_it": "Rimpianto sul passato: wish + past perfect."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "wishwould",
+      "prompt": "I wish the forwarder ___ the tracking number without me asking every time.",
+      "verb": "send",
+      "answers": [
+        "would send"
+      ],
+      "it": "Vorrei che lo spedizioniere mandasse il numero di tracking senza che io debba chiederlo ogni volta.",
+      "why": "Irritation about someone's behaviour: wish + would.",
+      "why_it": "Irritazione per il comportamento di qualcuno: wish + would."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "mixed",
+      "prompt": "If I spoke Chinese, I ___ the supplier's answer yesterday.",
+      "options": [
+        "would have understood",
+        "would understand",
+        "had understood"
+      ],
+      "answer": "would have understood",
+      "it": "Se parlassi cinese, avrei capito la risposta del fornitore ieri.",
+      "why": "Present condition (I don't speak it), past result: would have + past participle.",
+      "why_it": "Condizione presente (non lo parlo), risultato passato: would have + participio passato."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "wishnow",
+      "prompt": "If only we ___ more people in the technical office!",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "answer": "had",
+      "it": "Magari avessimo più persone nell'ufficio tecnico!",
+      "why": "If only + past simple about the present.",
+      "why_it": "If only + past simple per il presente."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "wishpast",
+      "prompt": "If only we ___ that deadline! Now the whole team is working on Saturday.",
+      "options": [
+        "hadn't accepted",
+        "didn't accept",
+        "wouldn't accept"
+      ],
+      "answer": "hadn't accepted",
+      "it": "Magari non avessimo accettato quella scadenza! Ora tutto il team lavora di sabato.",
+      "why": "Regret about the past: if only + past perfect.",
+      "why_it": "Rimpianto sul passato: if only + past perfect."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "wishwould",
+      "prompt": "I wish the printer ___ jamming every time I print a drawing.",
+      "options": [
+        "would stop",
+        "stops",
+        "will stop"
+      ],
+      "answer": "would stop",
+      "it": "Vorrei che la stampante smettesse di incepparsi ogni volta che stampo un disegno.",
+      "why": "Wanting something to change: wish + would.",
+      "why_it": "Volere che qualcosa cambi: wish + would."
+    },
+    {
+      "type": "choose_form",
+      "rule": "wishnow",
+      "prompt": "I wish I ___ attend the trade fair, but I have an audit that week.",
+      "options": [
+        "could",
+        "would"
+      ],
+      "answer": "could",
+      "it": "Vorrei poter andare alla fiera, ma quella settimana ho un audit.",
+      "why": "With I, use could (ability), not would.",
+      "why_it": "Con I si usa could (possibilità), non would."
+    },
+    {
+      "type": "choose_form",
+      "rule": "mixed",
+      "prompt": "If we hadn't lost the key account, our sales ___ much higher this year.",
+      "options": [
+        "would be",
+        "would have been"
+      ],
+      "answer": "would be",
+      "it": "Se non avessimo perso il cliente chiave, le nostre vendite quest'anno sarebbero molto più alte.",
+      "why": "Past condition, present result (this year): would + base form.",
+      "why_it": "Condizione passata, risultato presente (quest'anno): would + forma base."
+    },
+    {
+      "type": "choose_form",
+      "rule": "wishpast",
+      "prompt": "I wish we ___ the rolls in the warehouse before the storm.",
+      "options": [
+        "had moved",
+        "would move"
+      ],
+      "answer": "had moved",
+      "it": "Vorrei che avessimo spostato le bobine in magazzino prima del temporale.",
+      "why": "Regret about a past action: past perfect.",
+      "why_it": "Rimpianto per un'azione passata: past perfect."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "wishnow",
+      "prompt": "I wish we have a cleaner production area.",
+      "answers": [
+        "I wish we had a cleaner production area."
+      ],
+      "it": "Vorrei che avessimo un'area di produzione più pulita.",
+      "why": "Wish about the present: past simple.",
+      "why_it": "Desiderio sul presente: past simple."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "wishpast",
+      "prompt": "I wish I would have checked the units on the drawing.",
+      "answers": [
+        "I wish I had checked the units on the drawing.",
+        "I wish I'd checked the units on the drawing."
+      ],
+      "it": "Vorrei aver controllato le unità di misura sul disegno.",
+      "why": "Regret: wish + past perfect, not would have.",
+      "why_it": "Rimpianto: wish + past perfect, non would have."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "wishwould",
+      "prompt": "I wish my colleagues will update the shared file.",
+      "answers": [
+        "I wish my colleagues would update the shared file."
+      ],
+      "it": "Vorrei che i miei colleghi aggiornassero il file condiviso.",
+      "why": "Wish + would for behaviour you want to change.",
+      "why_it": "Wish + would per un comportamento che vorresti cambiasse."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "mixed",
+      "prompt": "If we had hired a quality engineer, we wouldn't have had so many complaints now.",
+      "answers": [
+        "If we had hired a quality engineer, we wouldn't have so many complaints now."
+      ],
+      "it": "Se avessimo assunto un ingegnere qualità, ora non avremmo così tanti reclami.",
+      "why": "Past condition, present result (now): would + base form, not would have had.",
+      "why_it": "Condizione passata, risultato presente (now): would + forma base, non would have had."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "mixed",
+      "prompt": "If the material weren't so expensive, we ___ it for the last project.",
+      "verb": "choose",
+      "answers": [
+        "would have chosen",
+        "'d have chosen"
+      ],
+      "it": "Se il materiale non fosse così caro, l'avremmo scelto per l'ultimo progetto.",
+      "why": "Present condition (it is expensive), past result: would have + past participle.",
+      "why_it": "Condizione presente (è caro), risultato passato: would have + participio passato."
+    }
+  ]
+}

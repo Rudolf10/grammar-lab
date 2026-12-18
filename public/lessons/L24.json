@@ -1,0 +1,343 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L24",
+  "title": "Articles: a/an, the and zero article",
+  "group": "Nouns",
+  "rules": {
+    "aan": "a / an: one of many, first mention, jobs (She's an engineer), a / an by sound (an hour, a unit)",
+    "the": "the: something already known, specific or unique, superlatives, of-phrases (the quality of the bond)",
+    "zero": "zero article for general plurals and uncountables (Adhesives are..., Silicone resists...)",
+    "fixed": "fixed expressions without an article: by email, by truck, at work, in production, next week, company and country names"
+  },
+  "explanation": {
+    "summary": "Italian uses the article much more than English. In English, when you speak about things in general (all adhesives, silicone as a material) you use no article. The is only for something specific that the listener can identify.",
+    "rule": [
+      "a / an = one, not specific, or first mention: We received a complaint yesterday. Jobs: I'm a sales engineer. Choose by sound: an hour, an MSDS (em-), a unit, a European supplier (you-).",
+      "the = the listener knows which one: The complaint we received is about delamination. Unique things and superlatives: the best price, the first sample, the same supplier. Noun + of: the thickness of the foam.",
+      "No article for things in general: plural countable nouns (Foams are compressible) and uncountable nouns (Silicone resists high temperatures; Quality is our priority). Italian: Il silicone resiste = Silicone resists.",
+      "No article in many fixed expressions and names: by email / by truck / by air, at work, in production, on time, next week, last year, most companies; company and country names (Bosch, Germany), except plural/union names (the USA, the Netherlands)."
+    ],
+    "why": [
+      "English the is \"pointing\": it says \"you know which one\". Italian il/la also expresses general meaning, which English does without an article. This is the most frequent article mistake of Italian speakers.",
+      "Test: can you add \"in general\" or \"all\"? Then no article. Can the listener answer \"which one?\" from context? Then the.",
+      "A / an also introduces a new topic in a conversation; after that, the same thing becomes the."
+    ],
+    "table": {
+      "caption": "General vs specific",
+      "headers": [
+        "General (no article)",
+        "Specific (the)"
+      ],
+      "rows": [
+        [
+          "Silicone adhesives resist 200 °C.",
+          "The silicone adhesive you sent us failed at 180 °C."
+        ],
+        [
+          "Price is important.",
+          "The price in your quote is too high."
+        ],
+        [
+          "Customers want shorter lead times.",
+          "The customers we visited want shorter lead times."
+        ],
+        [
+          "Polyurethane foam is used for sealing.",
+          "The polyurethane foam on this part is 2 mm thick."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "en": "Acrylic adhesives have excellent UV resistance.",
+        "it": "Gli adesivi acrilici hanno un'eccellente resistenza agli UV.",
+        "note": "general plural: no article"
+      },
+      {
+        "en": "Silicone remains flexible at very low temperatures.",
+        "it": "Il silicone rimane flessibile a temperature molto basse.",
+        "note": "uncountable, general"
+      },
+      {
+        "en": "We received a complaint yesterday. The complaint is about wrong labels.",
+        "it": "Ieri abbiamo ricevuto un reclamo. Il reclamo riguarda etichette sbagliate.",
+        "note": "first mention → the"
+      },
+      {
+        "en": "The thickness of the foam is 1.5 mm.",
+        "it": "Lo spessore della schiuma è 1,5 mm.",
+        "note": "the + of"
+      },
+      {
+        "en": "She's an application engineer at a German company.",
+        "it": "È un'ingegnera applicativa in un'azienda tedesca.",
+        "note": "jobs: a / an"
+      },
+      {
+        "en": "We will send the documents by email and the parts by truck.",
+        "it": "Manderemo i documenti via email e i pezzi con il camion.",
+        "note": "by + means: no article"
+      },
+      {
+        "en": "This is the thinnest foam we can laminate.",
+        "it": "Questa è la schiuma più sottile che possiamo laminare.",
+        "note": "superlative: the"
+      }
+    ],
+    "vocabulary": [
+      {
+        "en": "MSDS / SDS (safety data sheet)",
+        "it": "scheda di sicurezza"
+      },
+      {
+        "en": "sealing",
+        "it": "tenuta, sigillatura"
+      },
+      {
+        "en": "thickness",
+        "it": "spessore"
+      },
+      {
+        "en": "UV resistance",
+        "it": "resistenza agli UV"
+      }
+    ],
+    "italian_mistakes": [
+      {
+        "wrong": "The silicone resists high temperatures.",
+        "right": "Silicone resists high temperatures.",
+        "why": "Material in general: no article."
+      },
+      {
+        "wrong": "I'm engineer.",
+        "right": "I'm an engineer.",
+        "why": "Jobs need a / an."
+      },
+      {
+        "wrong": "The customers always want the lower prices.",
+        "right": "Customers always want lower prices.",
+        "why": "General statement: no article."
+      },
+      {
+        "wrong": "We'll send it by the courier next week.",
+        "right": "We'll send it by courier next week.",
+        "why": "by + means of transport: no article."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "actual",
+        "looks_like_it": "attuale",
+        "actually_means_it": "reale, effettivo",
+        "note": "\"Attuale\" = current. The actual thickness = lo spessore effettivo."
+      }
+    ],
+    "exceptions": [
+      "Some uncountables become specific with of or a clause: the quality of the cut, the information you sent.",
+      "Institutions used for their purpose: go to work, be in hospital (UK), at school, but the hospital when you mean the building.",
+      "Abbreviations: an FMEA, an R&D project, a UL listing: choose a / an by the first sound."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "gap_fill",
+      "rule": "aan",
+      "prompt": "The supplier needs ___ hour to prepare the documents.",
+      "verb": "a / an",
+      "answers": [
+        "an"
+      ],
+      "it": "Il fornitore ha bisogno di un'ora per preparare i documenti.",
+      "why": "Hour begins with a vowel sound (silent h): an.",
+      "why_it": "Hour inizia con un suono vocalico (h muta): an."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "the",
+      "prompt": "___ samples you sent last week passed all the tests.",
+      "verb": "a / the / –",
+      "answers": [
+        "The"
+      ],
+      "it": "I campioni che avete mandato la settimana scorsa hanno superato tutte le prove.",
+      "why": "Specific samples (the ones you sent): the.",
+      "why_it": "Campioni specifici (quelli che avete mandato): the."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "zero",
+      "prompt": "___ can withstand temperatures above 250 °C, so it is used in flexible circuits.",
+      "verb": "polyimide / the polyimide",
+      "answers": [
+        "Polyimide"
+      ],
+      "it": "La poliimmide resiste a temperature superiori a 250 °C, quindi è usata nei circuiti flessibili.",
+      "why": "Material in general: no article (–).",
+      "why_it": "Materiale in generale: nessun articolo (–)."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "aan",
+      "prompt": "We are looking for ___ European supplier of conductive foam.",
+      "verb": "a / an",
+      "answers": [
+        "a"
+      ],
+      "it": "Cerchiamo un fornitore europeo di schiuma conduttiva.",
+      "why": "European begins with the sound /j/ (you): a.",
+      "why_it": "European inizia con il suono /j/ (you): a."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "zero",
+      "prompt": "___ are widely used in battery packs for cell-to-cell insulation.",
+      "options": [
+        "Polyester films",
+        "The polyester films",
+        "A polyester films"
+      ],
+      "answer": "Polyester films",
+      "it": "I film in poliestere sono ampiamente usati nei pacchi batteria per l'isolamento tra le celle.",
+      "why": "General plural: no article.",
+      "why_it": "Plurale generale: nessun articolo."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "the",
+      "prompt": "This is ___ best result we have ever had in the salt spray test.",
+      "options": [
+        "the",
+        "a",
+        "–"
+      ],
+      "answer": "the",
+      "it": "Questo è il miglior risultato che abbiamo mai avuto nella prova in nebbia salina.",
+      "why": "Superlative: the.",
+      "why_it": "Superlativo: the."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "fixed",
+      "prompt": "The spare parts will be sent ___.",
+      "options": [
+        "by air",
+        "by the air",
+        "with the air"
+      ],
+      "answer": "by air",
+      "it": "I ricambi saranno spediti per via aerea.",
+      "why": "by + means of transport: no article.",
+      "why_it": "by + mezzo di trasporto: nessun articolo."
+    },
+    {
+      "type": "multiple_choice",
+      "rule": "aan",
+      "prompt": "My colleague Giulia is ___ quality engineer.",
+      "options": [
+        "a",
+        "the",
+        "–"
+      ],
+      "answer": "a",
+      "it": "La mia collega Giulia è un'ingegnera della qualità.",
+      "why": "Jobs: a / an.",
+      "why_it": "Professioni: a / an."
+    },
+    {
+      "type": "choose_form",
+      "rule": "zero",
+      "prompt": "___ is the main reason for adhesion failure on this kind of plastic.",
+      "options": [
+        "Contamination",
+        "The contamination"
+      ],
+      "answer": "Contamination",
+      "it": "La contaminazione è la causa principale del distacco su questo tipo di plastica.",
+      "why": "Uncountable, general meaning: no article.",
+      "why_it": "Non numerabile, significato generale: nessun articolo."
+    },
+    {
+      "type": "choose_form",
+      "rule": "the",
+      "prompt": "Could you check ___ width of the rolls before shipping?",
+      "options": [
+        "the",
+        "a"
+      ],
+      "answer": "the",
+      "it": "Potresti controllare la larghezza delle bobine prima della spedizione?",
+      "why": "Noun + of + specific thing: the.",
+      "why_it": "Nome + of + cosa specifica: the."
+    },
+    {
+      "type": "choose_form",
+      "rule": "fixed",
+      "prompt": "We have a meeting with ___ next week.",
+      "options": [
+        "Siemens",
+        "the Siemens"
+      ],
+      "answer": "Siemens",
+      "it": "Abbiamo una riunione con Siemens la settimana prossima.",
+      "why": "Company names: no article.",
+      "why_it": "Nomi di aziende: nessun articolo."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "zero",
+      "prompt": "The silicone has better thermal stability than the acrylic.",
+      "answers": [
+        "Silicone has better thermal stability than acrylic."
+      ],
+      "it": "Il silicone ha una stabilità termica migliore dell'acrilico.",
+      "why": "Materials in general: no article.",
+      "why_it": "Materiali in generale: nessun articolo."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "aan",
+      "prompt": "I work as engineer in a converting company.",
+      "answers": [
+        "I work as an engineer in a converting company."
+      ],
+      "it": "Lavoro come ingegnere in un'azienda di trasformazione.",
+      "why": "Jobs: as an engineer.",
+      "why_it": "Professioni: as an engineer."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "fixed",
+      "prompt": "Please send me the drawing by the email.",
+      "answers": [
+        "Please send me the drawing by email."
+      ],
+      "it": "Per favore mandami il disegno via email.",
+      "why": "by email: no article.",
+      "why_it": "by email: nessun articolo."
+    },
+    {
+      "type": "correct_mistake",
+      "rule": "the",
+      "prompt": "Quality of the cut is not acceptable.",
+      "answers": [
+        "The quality of the cut is not acceptable."
+      ],
+      "it": "La qualità del taglio non è accettabile.",
+      "why": "Specific (of the cut): the quality.",
+      "why_it": "Specifica (del taglio): the quality."
+    },
+    {
+      "type": "gap_fill",
+      "rule": "fixed",
+      "prompt": "Most of our customers are in ___ Netherlands and Germany.",
+      "verb": "the / –",
+      "answers": [
+        "the"
+      ],
+      "it": "La maggior parte dei nostri clienti è nei Paesi Bassi e in Germania.",
+      "why": "Plural country names take the: the Netherlands (but Germany).",
+      "why_it": "I nomi di paesi plurali vogliono the: the Netherlands (ma Germany)."
+    }
+  ]
+}

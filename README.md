@@ -1,56 +1,84 @@
-# GrammarLab: English Grammar Study
+# GrammarLab: grammatica inglese B1+ per il lavoro tecnico
 
-App per studiare la grammatica inglese (livello B1+), con lezioni, esercizi e correzioni generati da Claude ed esempi presi dal lavoro: nastri adesivi, fustellatura, datasheet, reclami, thermal pad, BESS.
-
-È un sito statico: si apre dal browser (anche dal telefono) e i dati restano salvati nel browser di quel dispositivo. Non ci sono account né server.
+App web per studiare la grammatica inglese con esempi dal mondo dei nastri adesivi, delle schiume e dei film tecnici (Electronics, Battery/BESS, Automotive).
+Funziona nel browser, anche dal telefono, **senza account, senza server e senza intelligenza artificiale**.
 
 ## Come si usa
 
-1. Apri il link del sito dal telefono o dal computer.
-2. Vai in **Settings** e incolla la tua chiave della Claude API. Se vuoi solo provare l'app, attiva invece **Demo mode**.
-3. Dal **Dashboard** premi **Start**.
+1. Apri il link dell'app (GitHub Pages).
+2. Sul telefono puoi aggiungerla alla schermata Home:
+   - su iPhone, in Safari, scegli Condividi → "Aggiungi alla schermata Home";
+   - su Android, in Chrome, scegli il menu ⋮ → "Aggiungi a schermata Home".
+3. Premi **Start**: ogni lezione segue questo ordine.
+   - Ripasso: 3 frasi sulla lezione precedente e sugli errori ricorrenti.
+   - Spiegazione: regola, tabella, esempi tradotti, errori tipici degli italiani, false friends.
+   - 10 esercizi.
+   - Correzione con spiegazione e traduzione.
+   - Giro extra di 5 frasi sulle regole sbagliate.
+   - Fine, con il punteggio.
 
-Sul telefono puoi aggiungere l'app alla schermata Home: in Safari usa Condividi → "Aggiungi a Home", in Chrome il menu ⋮ → "Aggiungi a schermata Home".
+Contenuti:
 
-## La chiave API
+- **30 lezioni** già pronte, divise in 3 blocchi da 10. Dopo ogni blocco c'è un **test di ripasso** di 20 frasi.
+- **Handbook**: il tuo manuale di grammatica, che cresce da solo a ogni lezione. Puoi cercare e stampare in PDF.
+- **Mistakes**: gli errori raggruppati per regola. Da 2 errori sulla stessa regola, la regola diventa "ricorrente" e torna nei ripassi e nei test.
 
-- Si crea nella [Claude Console](https://platform.claude.com), alla voce API Keys.
-- Consigliato: crea una chiave usata solo da questa app e imposta un **limite di spesa mensile** nella Console.
-- La chiave viene salvata solo nel browser del dispositivo, in chiaro, e viene inviata solo ad api.anthropic.com. Non è nel codice e non finisce nel file di export.
+### Dove sono i miei dati?
 
-## I tuoi dati
+I dati restano **solo nel browser del dispositivo** che usi (localStorage), quindi telefono e PC non si sincronizzano tra loro.
 
-- Sono salvati nel browser di ogni dispositivo. Telefono e computer hanno quindi dati separati.
-- Per fare un backup, o per passare i dati da un dispositivo all'altro: **Settings → Export JSON**, poi sull'altro dispositivo **Import JSON**.
-- Se cancelli i dati di navigazione del browser, perdi anche i dati dell'app: esporta ogni tanto.
+- Per fare un backup o passare su un altro dispositivo, usa **Settings → Export my data**: scarica un file `.json`.
+- Sull'altro dispositivo usa **Import my data**.
+- Cancellare i dati di navigazione del browser cancella anche i progressi, quindi conviene esportare ogni tanto.
 
-## Contenuto
+### Aggiungere lezioni nuove
 
-- 30 lezioni progressive più 3 test di ripasso da 20 frasi (dopo le lezioni 10, 20 e 30).
-- Ogni lezione: ripasso (3 frasi) → spiegazione → 10 esercizi → correzione → extra round sulle regole sbagliate → fine.
-- Handbook di grammatica che cresce da solo, con ricerca, indice e stampa in PDF.
-- Mistake tracker per regola: le regole sbagliate 2 o più volte diventano "recurring" e tornano nei ripassi e nei test.
+1. Vai su **Plan → Add lessons → Download the template** (file `lessons/TEMPLATE.json`).
+2. Modifica il file con un editor di testo seguendo le istruzioni nel campo `_help`.
+3. Caricalo con **Import lesson file**.
 
----
+Note sull'import:
+
+- Le lezioni importate compaiono in fondo al piano, nel gruppo "My lessons", e si possono rimuovere con ✕.
+- Se il file contiene un errore, l'app spiega quale esercizio correggere.
+
+### Limiti da conoscere
+
+- La correzione è automatica ma **non intelligente**: accetta le risposte previste nel file della lezione (spesso più di una), tollera maiuscole, contrazioni (doesn't = does not) e piccoli errori di battitura, che vengono segnalati. Una risposta corretta ma non prevista viene segnata come sbagliata: in quel caso leggi la spiegazione e giudica tu.
+- Gli esercizi di ogni lezione sono 15–17: ripetendo una lezione alcune frasi tornano (è voluto, per il ripasso).
 
 ## Per sviluppatori
 
-Solo file statici in `public/` (HTML, CSS e moduli JavaScript, senza build). Il browser chiama direttamente la Claude API (`public/js/core/claude.js`). Modello predefinito: `claude-opus-5-5`, modificabile in Settings.
+HTML, CSS e JavaScript (moduli ES) senza build e senza dipendenze. Tutto il sito è nella cartella `public/`.
 
 ```
-public/js/core/   logica pura, testata in Node: curriculum, grading, tracker, handbook,
-                  storage, prompts, schemas (JSON schema + validatore), claude (chiamata API),
-                  tasks (prompt → Claude o demo → validazione → pulizia), mock (contenuti demo)
-public/js/        lesson-engine.js (flusso della lezione), views/ (pagine), app.js (router)
-public/sw.js      service worker (apertura offline, network-first)
-scripts/serve.js  piccolo server locale per sviluppo e test
+public/
+  index.html, manifest.webmanifest, sw.js, css/, icons/
+  js/app.js            router e avvio (carica le lezioni da lessons/index.json)
+  js/lesson-engine.js  flusso della lezione: ripasso, esercizi, correzione, extra, fine
+  js/core/             logica pura, testata in Node: content, grading, tracker, handbook, storage, curriculum
+  js/views/            pagine: dashboard, plan, lesson, handbook, mistakes, settings
+  lessons/             L01.json … L30.json, index.json, TEMPLATE.json
+scripts/serve.js       piccolo server statico per provare in locale
+test/                  test unitari (node:test) e test end-to-end (Playwright)
 ```
+
+Comandi (serve Node 18 o successivo):
 
 ```bash
 npm start          # http://localhost:8080
-npm test           # test unitari (nessuna chiamata API)
-npm run test:e2e   # lezione completa in un browser headless, in demo mode
-                   # richiede: npm install --no-save playwright && npx playwright install chromium
+npm test           # test unitari + validazione di tutte le lezioni
+npm run test:e2e   # test nel browser (serve Playwright: npm install --no-save playwright && npx playwright install chromium)
 ```
 
-Pubblicazione: il contenuto di `public/` viene pubblicato su GitHub Pages dal branch `gh-pages`.
+Il test `content.test.js` controlla ogni file in `public/lessons/`:
+
+- la spiegazione deve essere completa;
+- ci devono essere almeno 15 esercizi, dei 4 tipi;
+- ogni regola deve essere usata almeno 2 volte;
+- ogni risposta prevista deve essere corretta per il correttore;
+- non ci devono essere frasi duplicate tra lezioni.
+
+Per aggiungere una lezione al piano integrato, aggiungi il file e il suo nome in `lessons/index.json`, poi la voce in `js/core/curriculum.js`.
+
+Pubblicazione: il contenuto di `public/` va servito come sito statico (per esempio con GitHub Pages). Non ci sono chiavi né segreti.

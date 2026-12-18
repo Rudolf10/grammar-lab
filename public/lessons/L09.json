@@ -1,0 +1,86 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L09",
+  "title": "Question forms",
+  "group": "Questions",
+  "rules": {
+    "aux": "word order: (question word) + auxiliary + subject + verb",
+    "subj": "subject questions: Who / What / Which + verb, without do / did",
+    "qwords": "question words: how long, how often, how much / many, which, whose",
+    "prep": "prepositions at the end of questions (Who did you send it to?)"
+  },
+  "explanation": {
+    "summary": "English questions need an auxiliary before the subject: (question word) + auxiliary + subject + main verb. Without another auxiliary, use do / does / did. Exception: when Who or What is the subject, there is no do.",
+    "rule": [
+      "Word order: Question word + auxiliary + subject + verb. When will the parts arrive? Have you seen the drawing? Why did the customer reject the parts?",
+      "If the verb has no auxiliary (present or past simple), add do / does / did and use the base verb: How many parts does the customer need? Why did the parts fail?",
+      "Subject questions: if who / what / which is the subject, use normal order and no do: Who cancelled the order? Which machine produced the defective parts? Compare: Who did you call? (who is the object).",
+      "Question words: how long (duration), how often (frequency), how much (+ uncountable), how many (+ plural), which (choice between a limited number), whose (possession).",
+      "Prepositions usually go at the end: What are you working on? Who did you send the samples to? What is the complaint about?"
+    ],
+    "why": [
+      "Italian makes questions with intonation alone (\"Il cliente ha rifiutato i pezzi?\"). English moves the auxiliary in front of the subject, and if there is no auxiliary it borrows do. That is why \"Why the customer rejected the parts?\" sounds wrong.",
+      "In subject questions the question word is already the subject, so nothing has to move: Who told you? = Somebody told you. That is why do is not needed.",
+      "Putting the preposition at the end is normal spoken and written English. \"About what is the complaint?\" sounds very unnatural."
+    ],
+    "table": {
+      "caption": "Question structure",
+      "headers": ["Question word", "Auxiliary", "Subject", "Verb / rest"],
+      "rows": [
+        ["When", "will", "the parts", "arrive?"],
+        ["How many rolls", "does", "the customer", "need?"],
+        ["Why", "did", "the samples", "fail?"],
+        ["—", "Have", "you", "seen the drawing?"],
+        ["Who (subject)", "—", "—", "cancelled the order?"]
+      ]
+    },
+    "examples": [
+      { "en": "How many parts does the customer need per month?", "it": "Quanti pezzi al mese servono al cliente?", "note": "does + base verb" },
+      { "en": "Why did the customer reject the parts?", "it": "Perché il cliente ha rifiutato i pezzi?", "note": "did + base verb" },
+      { "en": "Who cancelled the order?", "it": "Chi ha annullato l'ordine?", "note": "subject question: no did" },
+      { "en": "Who did you call at the supplier?", "it": "Chi hai chiamato dal fornitore?", "note": "object question: did" },
+      { "en": "How often does the customer order?", "it": "Ogni quanto ordina il cliente?", "note": "frequency" },
+      { "en": "Which adhesive do you recommend, the acrylic or the silicone one?", "it": "Quale adesivo consiglia, l'acrilico o il siliconico?", "note": "limited choice" },
+      { "en": "What are you working on at the moment?", "it": "Su cosa stai lavorando in questo momento?", "note": "preposition at the end" }
+    ],
+    "vocabulary": [
+      { "en": "to reject", "it": "rifiutare, scartare" },
+      { "en": "in stock", "it": "a magazzino, disponibile" },
+      { "en": "to recommend", "it": "consigliare" },
+      { "en": "defective", "it": "difettoso" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "Why the customer rejected the parts?", "right": "Why did the customer reject the parts?", "why": "A question needs an auxiliary before the subject." },
+      { "wrong": "Which machine did produce the defective parts?", "right": "Which machine produced the defective parts?", "why": "Subject question: no did." },
+      { "wrong": "How long you have worked with this supplier?", "right": "How long have you worked with this supplier?", "why": "Auxiliary (have) before the subject." },
+      { "wrong": "How much samples do you need?", "right": "How many samples do you need?", "why": "samples is plural: how many." }
+    ],
+    "false_friends": [
+      { "word": "to pretend", "looks_like_it": "pretendere", "actually_means_it": "fingere", "note": "\"Pretendere\" = demand, insist on." }
+    ],
+    "exceptions": [
+      "In very informal speech a statement with rising intonation can be a question (You sent it?), but not in writing.",
+      "What vs which: what for an open choice (What material is it?), which for a choice from a few options."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "aux", "prompt": "How many parts ___ the customer need per month?", "verb": "do", "answers": ["does"], "it": "Quanti pezzi al mese servono al cliente?", "why": "Present simple question with a he/she/it subject: does + subject + base verb.", "why_it": "Domanda al present simple con soggetto he/she/it: does + soggetto + verbo base." },
+    { "type": "gap_fill", "rule": "aux", "prompt": "What time ___ the samples arrive yesterday?", "verb": "do", "answers": ["did"], "it": "A che ora sono arrivati ieri i campioni?", "why": "Past simple question (yesterday): did + subject + base verb.", "why_it": "Domanda al past simple (yesterday): did + soggetto + verbo base." },
+    { "type": "gap_fill", "rule": "subj", "prompt": "Who ___ the order last night?", "verb": "cancel", "answers": ["cancelled", "canceled"], "it": "Chi ha annullato l'ordine ieri sera?", "why": "Who is the subject: no did, the verb is in the past simple (cancelled).", "why_it": "Who è il soggetto: niente did, il verbo va al past simple (cancelled)." },
+    { "type": "gap_fill", "rule": "aux", "prompt": "___ you seen the new drawing from the customer?", "verb": "have", "answers": ["Have"], "it": "Hai visto il nuovo disegno del cliente?", "why": "Present perfect question: Have + subject + past participle.", "why_it": "Domanda al present perfect: Have + soggetto + participio passato." },
+    { "type": "multiple_choice", "rule": "subj", "prompt": "Who ___ you about the price increase?", "options": ["told", "did tell", "did told"], "answer": "told", "it": "Chi ti ha detto dell'aumento di prezzo?", "why": "Who is the subject (someone told you): no did.", "why_it": "Who è il soggetto (qualcuno te l'ha detto): niente did." },
+    { "type": "multiple_choice", "rule": "subj", "prompt": "Who ___ you call at the supplier?", "options": ["did", "have", "are"], "answer": "did", "it": "Chi hai chiamato dal fornitore?", "why": "Here who is the object (you called someone): did + subject + base verb.", "why_it": "Qui who è l'oggetto (hai chiamato qualcuno): did + soggetto + verbo base." },
+    { "type": "multiple_choice", "rule": "qwords", "prompt": "___ does the customer order? — Every two months.", "options": ["How often", "How long", "How much"], "answer": "How often", "it": "Ogni quanto ordina il cliente? — Ogni due mesi.", "why": "The answer is a frequency: how often.", "why_it": "La risposta è una frequenza: how often." },
+    { "type": "multiple_choice", "rule": "qwords", "prompt": "___ adhesive do you recommend, the acrylic or the silicone one?", "options": ["Which", "Whose", "How"], "answer": "Which", "it": "Quale adesivo consiglia, l'acrilico o il siliconico?", "why": "A choice between a limited number of options: which.", "why_it": "Una scelta tra un numero limitato di opzioni: which." },
+    { "type": "choose_form", "rule": "qwords", "prompt": "How ___ tape do you need for the prototype?", "options": ["much", "many"], "answer": "much", "it": "Quanto nastro ti serve per il prototipo?", "why": "tape (as material) is uncountable: how much.", "why_it": "tape (come materiale) è non numerabile: how much." },
+    { "type": "choose_form", "rule": "qwords", "prompt": "How ___ rolls do we have in stock?", "options": ["much", "many"], "answer": "many", "it": "Quanti rotoli abbiamo a magazzino?", "why": "rolls is a countable plural: how many.", "why_it": "rolls è un plurale numerabile: how many." },
+    { "type": "choose_form", "rule": "prep", "prompt": "Who did you send the samples ___?", "options": ["to", "at"], "answer": "to", "it": "A chi hai mandato i campioni?", "why": "send something TO someone; the preposition goes at the end of the question.", "why_it": "send something TO someone; la preposizione va alla fine della domanda." },
+    { "type": "choose_form", "rule": "prep", "prompt": "What are you working ___ at the moment?", "options": ["on", "at"], "answer": "on", "it": "Su cosa stai lavorando in questo momento?", "why": "work on a project / a task; the preposition stays at the end.", "why_it": "work on a project / a task; la preposizione resta alla fine." },
+    { "type": "correct_mistake", "rule": "aux", "prompt": "Why the customer rejected the parts?", "answers": ["Why did the customer reject the parts?"], "it": "Perché il cliente ha rifiutato i pezzi?", "why": "A past simple question needs did before the subject, and the base verb (reject).", "why_it": "Una domanda al past simple vuole did prima del soggetto e il verbo base (reject)." },
+    { "type": "correct_mistake", "rule": "subj", "prompt": "Which machine did produce the defective parts?", "answers": ["Which machine produced the defective parts?"], "it": "Quale macchina ha prodotto i pezzi difettosi?", "why": "\"Which machine\" is the subject: no did, past simple produced.", "why_it": "\"Which machine\" è il soggetto: niente did, past simple produced." },
+    { "type": "correct_mistake", "rule": "aux", "prompt": "How long you have worked with this supplier?", "answers": ["How long have you worked with this supplier?", "How long have you been working with this supplier?"], "it": "Da quanto tempo lavori con questo fornitore?", "why": "The auxiliary (have) goes before the subject (you).", "why_it": "L'ausiliare (have) va prima del soggetto (you)." },
+    { "type": "correct_mistake", "rule": "qwords", "prompt": "How much samples do you need?", "answers": ["How many samples do you need?"], "it": "Quanti campioni ti servono?", "why": "samples is a countable plural: how many.", "why_it": "samples è un plurale numerabile: how many." },
+    { "type": "correct_mistake", "rule": "prep", "prompt": "About what is the customer's complaint?", "answers": ["What is the customer's complaint about?"], "it": "Di cosa tratta il reclamo del cliente?", "why": "In natural English the preposition goes at the end: What is it about?", "why_it": "Nell'inglese naturale la preposizione va alla fine: What is it about?" }
+  ]
+}

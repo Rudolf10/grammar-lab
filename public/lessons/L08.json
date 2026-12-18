@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L08",
+  "title": "Future continuous, future perfect and time clauses",
+  "group": "Tenses",
+  "rules": {
+    "timeclause": "when / as soon as / until / before / after + present (not will) for the future",
+    "futperf": "future perfect (will have + past participle) for actions completed before a future time",
+    "futcont": "future continuous (will be + -ing) for actions in progress at a future time",
+    "byuntil": "by (not later than) vs until (up to that moment)"
+  },
+  "explanation": {
+    "summary": "After time words like when, as soon as, until, before and after, English uses the present for the future, not will. Use will have done for something completed before a future moment, and will be doing for something in progress at a future moment.",
+    "rule": [
+      "Time clauses: when / as soon as / until / before / after / once + present simple (or present perfect) with future meaning: We will ship the parts as soon as the lab finishes the test. The main clause keeps will.",
+      "Future perfect: will have + past participle. The action will be complete before a future time, usually with by: By Friday we will have cut all 10,000 gaskets.",
+      "Future continuous: will be + -ing. An action in progress at a specific future moment: This time tomorrow I'll be flying to Germany. It is also a polite way to ask about plans: Will you be visiting the plant next week?",
+      "by + time = not later than (entro): Send the samples by Friday. until + time = up to that moment, continuously (fino a): The line will run until 10 p.m."
+    ],
+    "why": [
+      "In a time clause the time word already shows the future, so English does not repeat it with will. Italian uses the future (\"quando arriverà\"), so \"when it will arrive\" is a very typical mistake.",
+      "Future perfect and future continuous look at a point in the future. Future perfect looks back from that point (done by then); future continuous looks at what is happening at that point.",
+      "by and until both translate \"entro / fino a\" in some cases: if the action happens once before a deadline, it is by; if a state continues up to a moment, it is until."
+    ],
+    "table": {
+      "caption": "Looking at the future",
+      "headers": ["Structure", "Form", "Example"],
+      "rows": [
+        ["Time clause", "when / as soon as + present", "As soon as the material arrives, we'll start."],
+        ["Future perfect", "will have + past participle", "By Friday we'll have finished."],
+        ["Future continuous", "will be + -ing", "At 10 tomorrow we'll be doing the audit."],
+        ["by", "deadline (entro)", "Please confirm by Monday."],
+        ["until", "up to a moment (fino a)", "Wait until 5 p.m."]
+      ]
+    },
+    "examples": [
+      { "en": "We will ship the parts as soon as the lab finishes the test.", "it": "Spediremo i pezzi non appena il laboratorio finirà il test.", "note": "as soon as + present" },
+      { "en": "When the new machine arrives, we will double our capacity.", "it": "Quando arriverà la nuova macchina, raddoppieremo la capacità.", "note": "when + present" },
+      { "en": "By the end of the month the supplier will have installed the new line.", "it": "Entro fine mese il fornitore avrà installato la nuova linea.", "note": "future perfect" },
+      { "en": "This time tomorrow I'll be flying to the customer's plant.", "it": "Domani a quest'ora starò volando verso lo stabilimento del cliente.", "note": "future continuous" },
+      { "en": "Please don't start production until the customer approves the drawing.", "it": "Per favore non avviate la produzione finché il cliente non approva il disegno.", "note": "until + present" },
+      { "en": "The report will be ready by Monday at the latest.", "it": "Il rapporto sarà pronto entro lunedì al più tardi.", "note": "by = deadline" },
+      { "en": "Will you be using the clean room tomorrow morning?", "it": "Userai la camera bianca domani mattina?", "note": "polite question about plans" }
+    ],
+    "vocabulary": [
+      { "en": "as soon as", "it": "non appena" },
+      { "en": "at the latest", "it": "al più tardi" },
+      { "en": "capacity", "it": "capacità produttiva" },
+      { "en": "clean room", "it": "camera bianca" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "We will send the invoice as soon as the goods will arrive.", "right": "We will send the invoice as soon as the goods arrive.", "why": "After as soon as, the present for the future." },
+      { "wrong": "If you need anything when I will be on holiday, call Luca.", "right": "If you need anything when I am on holiday, call Luca.", "why": "when + present, even if Italian uses \"quando sarò\"." },
+      { "wrong": "Please send us the samples until Friday.", "right": "Please send us the samples by Friday.", "why": "A deadline is by; until is for a continuing situation." }
+    ],
+    "false_friends": [
+      { "word": "to attend", "looks_like_it": "attendere", "actually_means_it": "partecipare a, frequentare", "note": "\"Attendere\" = wait." }
+    ],
+    "exceptions": [
+      "The present perfect is also fine in time clauses to stress completion: as soon as the lab has finished the test.",
+      "In if-clauses the same rule applies (lesson 14): If the material arrives tomorrow, we will start."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "timeclause", "prompt": "We will ship the parts as soon as the lab ___ the test.", "verb": "finish", "answers": ["finishes", "has finished", "'s finished"], "it": "Spediremo i pezzi non appena il laboratorio finirà il test.", "why": "After as soon as, the present (or present perfect) for the future, not will.", "why_it": "Dopo as soon as si usa il presente (o il present perfect) per il futuro, non will." },
+    { "type": "gap_fill", "rule": "timeclause", "prompt": "Please don't start production until the customer ___ the drawing.", "verb": "approve", "answers": ["approves", "has approved", "'s approved"], "it": "Per favore non avviate la produzione finché il cliente non avrà approvato il disegno.", "why": "until + present for the future.", "why_it": "until + presente per il futuro." },
+    { "type": "gap_fill", "rule": "futperf", "prompt": "By Friday we ___ all 10,000 gaskets.", "verb": "cut", "answers": ["will have cut", "'ll have cut"], "it": "Entro venerdì avremo tagliato tutte le 10.000 guarnizioni.", "why": "By + a future time, action completed before then: future perfect (will have + participle).", "why_it": "By + un momento futuro, azione completata prima: future perfect (will have + participio)." },
+    { "type": "gap_fill", "rule": "futcont", "prompt": "This time tomorrow I ___ to the customer's plant in Germany.", "verb": "fly", "answers": ["will be flying", "'ll be flying"], "it": "Domani a quest'ora starò volando verso lo stabilimento del cliente in Germania.", "why": "An action in progress at a precise future moment: future continuous.", "why_it": "Un'azione in corso in un preciso momento futuro: future continuous." },
+    { "type": "gap_fill", "rule": "timeclause", "prompt": "When the new machine ___, we will double our capacity.", "verb": "arrive", "answers": ["arrives", "has arrived", "'s arrived"], "it": "Quando arriverà la nuova macchina, raddoppieremo la nostra capacità.", "why": "when + present with future meaning; will goes only in the main clause.", "why_it": "when + presente con valore futuro; will va solo nella frase principale." },
+    { "type": "gap_fill", "rule": "futperf", "prompt": "By the end of the month the supplier ___ the new production line.", "verb": "install", "answers": ["will have installed", "'ll have installed"], "it": "Entro la fine del mese il fornitore avrà installato la nuova linea di produzione.", "why": "Completed before a future time (by the end of the month): future perfect.", "why_it": "Completato prima di un momento futuro (entro fine mese): future perfect." },
+    { "type": "multiple_choice", "rule": "timeclause", "prompt": "I'll call you after I ___ the quotation.", "options": ["will finish", "finish", "finished"], "answer": "finish", "it": "Ti chiamo dopo aver finito l'offerta.", "why": "after + present for the future.", "why_it": "after + presente per il futuro." },
+    { "type": "multiple_choice", "rule": "futcont", "prompt": "Don't call me at 3: I ___ in the audit with the customer.", "options": ["will be sitting", "will sit", "sit"], "answer": "will be sitting", "it": "Non chiamarmi alle 3: sarò in riunione per l'audit con il cliente.", "why": "In progress at 3 o'clock tomorrow: future continuous.", "why_it": "In corso alle 3 di domani: future continuous." },
+    { "type": "multiple_choice", "rule": "byuntil", "prompt": "The report will be ready ___ Monday at the latest.", "options": ["until", "by", "within"], "answer": "by", "it": "Il rapporto sarà pronto entro lunedì al più tardi.", "why": "A deadline (not later than Monday): by.", "why_it": "Una scadenza (non oltre lunedì): by." },
+    { "type": "choose_form", "rule": "futperf", "prompt": "By the time you read this email, I ___ for Milan.", "options": ["will have left", "will leave"], "answer": "will have left", "it": "Quando leggerai questa email, sarò già partito per Milano.", "why": "Completed before another future moment (when you read): future perfect.", "why_it": "Completato prima di un altro momento futuro (quando leggerai): future perfect." },
+    { "type": "choose_form", "rule": "futcont", "prompt": "At 10 tomorrow we ___ the peel tests, so the lab will be busy.", "options": ["will be doing", "will have done"], "answer": "will be doing", "it": "Domani alle 10 staremo facendo i peel test, quindi il laboratorio sarà occupato.", "why": "In progress at 10 tomorrow (the lab is busy): future continuous.", "why_it": "In corso domani alle 10 (il laboratorio è occupato): future continuous." },
+    { "type": "choose_form", "rule": "byuntil", "prompt": "Can you wait ___ 5 p.m.? The courier comes at 5.", "options": ["until", "by"], "answer": "until", "it": "Puoi aspettare fino alle 17? Il corriere arriva alle 17.", "why": "Waiting continues up to 5 p.m.: until.", "why_it": "L'attesa continua fino alle 17: until." },
+    { "type": "correct_mistake", "rule": "timeclause", "prompt": "We will send the invoice as soon as the goods will arrive.", "answers": ["We will send the invoice as soon as the goods arrive.", "We will send the invoice as soon as the goods have arrived."], "it": "Invieremo la fattura non appena arriverà la merce.", "why": "No will after as soon as: use the present (arrive).", "why_it": "Niente will dopo as soon as: si usa il presente (arrive)." },
+    { "type": "correct_mistake", "rule": "futperf", "prompt": "By the end of the year we will have hire two new operators.", "answers": ["By the end of the year we will have hired two new operators."], "it": "Entro la fine dell'anno avremo assunto due nuovi operatori.", "why": "Future perfect = will have + PAST PARTICIPLE (hired).", "why_it": "Future perfect = will have + PARTICIPIO PASSATO (hired)." },
+    { "type": "correct_mistake", "rule": "timeclause", "prompt": "If you need anything when I will be on holiday, call Luca.", "answers": ["If you need anything when I am on holiday, call Luca.", "If you need anything when I'm on holiday, call Luca."], "it": "Se ti serve qualcosa quando sarò in ferie, chiama Luca.", "why": "when + present for the future: when I am on holiday.", "why_it": "when + presente per il futuro: when I am on holiday." },
+    { "type": "correct_mistake", "rule": "byuntil", "prompt": "Please send us the samples until Friday.", "answers": ["Please send us the samples by Friday."], "it": "Per favore inviateci i campioni entro venerdì.", "why": "Friday is a deadline: by, not until.", "why_it": "Venerdì è una scadenza: by, non until." },
+    { "type": "multiple_choice", "rule": "futcont", "prompt": "___ you be using the clean room tomorrow morning? I need it for an hour.", "options": ["Will", "Are", "Do"], "answer": "Will", "it": "Userai la camera bianca domani mattina? Mi serve per un'ora.", "why": "Will you be + -ing is a polite way to ask about someone's plans.", "why_it": "Will you be + -ing è un modo cortese per chiedere dei programmi di qualcuno." }
+  ]
+}

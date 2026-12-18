@@ -1,0 +1,84 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L03",
+  "title": "Past simple",
+  "group": "Tenses",
+  "rules": {
+    "reg": "past simple of regular verbs: -ed and spelling (stopped, applied)",
+    "irreg": "past simple of irregular verbs (send → sent, cut → cut)",
+    "did": "did in questions and negatives + base verb",
+    "time": "past simple with finished time: yesterday, last week, ago, in 2023"
+  },
+  "explanation": {
+    "summary": "The past simple describes finished actions at a finished time in the past: We shipped the samples yesterday. Questions and negatives use did + base verb.",
+    "rule": [
+      "Regular verbs add -ed: test → tested, deliver → delivered. Spelling: stop → stopped (short vowel + one consonant: double it), apply → applied (consonant + y → ied), use → used (final e: add only d).",
+      "Irregular verbs have their own form and must be learnt: send → sent, cut → cut, buy → bought, bring → brought, choose → chose, find → found, make → made, take → took, write → wrote.",
+      "Questions and negatives: did / didn't + base verb, for every person. Did you receive the order? We didn't receive it. The past is already in did, so the main verb stays in the base form.",
+      "Typical time expressions: yesterday, last week / month / year, two days ago, in 2022, on Monday, when I was..."
+    ],
+    "why": [
+      "The past simple puts the action in a closed box: it happened, it finished, and the time is finished too. Italian often uses the passato prossimo (\"ho spedito\") for this; in English, a finished time requires the past simple.",
+      "The -ed (or the irregular form) is the only past marker. That is why after did the verb goes back to the base form: did ships or did shipped would mark the past twice.",
+      "ago always goes after the period and always with the past simple: three days ago (= tre giorni fa)."
+    ],
+    "table": {
+      "caption": "Past simple",
+      "headers": ["Form", "Regular", "Irregular"],
+      "rows": [
+        ["Positive", "We delivered the parts.", "We sent the parts."],
+        ["Negative", "We didn't deliver the parts.", "We didn't send the parts."],
+        ["Question", "Did you deliver the parts?", "Did you send the parts?"],
+        ["Spelling", "stop → stopped, apply → applied, use → used", "cut → cut, buy → bought, choose → chose"]
+      ]
+    },
+    "examples": [
+      { "en": "We shipped the samples last Tuesday.", "it": "Abbiamo spedito i campioni martedì scorso.", "note": "finished time" },
+      { "en": "The supplier sent the new datasheet two days ago.", "it": "Il fornitore ha inviato la nuova scheda tecnica due giorni fa.", "note": "ago + past simple" },
+      { "en": "The parts didn't pass the humidity test.", "it": "I pezzi non hanno superato il test di umidità.", "note": "didn't + base verb" },
+      { "en": "Did the customer approve the first samples?", "it": "Il cliente ha approvato i primi campioni?", "note": "did + base verb" },
+      { "en": "We bought a new rotary die-cutter in 2022.", "it": "Abbiamo comprato una nuova fustellatrice rotativa nel 2022.", "note": "irregular: buy → bought" },
+      { "en": "The operator stopped the line because the liner tore.", "it": "L'operatore ha fermato la linea perché il liner si è strappato.", "note": "stop → stopped, tear → tore" },
+      { "en": "When did you start working here?", "it": "Quando hai iniziato a lavorare qui?", "note": "when + past simple" }
+    ],
+    "vocabulary": [
+      { "en": "batch", "it": "lotto" },
+      { "en": "rotary die-cutter", "it": "fustellatrice rotativa" },
+      { "en": "to tear (tore, torn)", "it": "strappare / strapparsi" },
+      { "en": "to peel off", "it": "staccarsi, spellarsi" },
+      { "en": "lead time", "it": "tempo di consegna" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "We have received your order yesterday.", "right": "We received your order yesterday.", "why": "\"Ieri\" is a finished time: past simple, not present perfect." },
+      { "wrong": "The customer didn't approved the samples.", "right": "The customer didn't approve the samples.", "why": "After didn't, the base verb." },
+      { "wrong": "We choosed the silicone version.", "right": "We chose the silicone version.", "why": "choose is irregular: choose, chose, chosen." },
+      { "wrong": "Three days ago we have shipped the parts.", "right": "Three days ago we shipped the parts.", "why": "ago always takes the past simple." }
+    ],
+    "false_friends": [
+      { "word": "eventually", "looks_like_it": "eventualmente", "actually_means_it": "alla fine, infine", "note": "\"Eventualmente\" = if necessary, possibly." }
+    ],
+    "exceptions": [
+      "In British English cancel → cancelled, travel → travelled; in American English canceled, traveled. Both are correct.",
+      "Some verbs do not change: cut → cut, put → put, set → set, cost → cost, hit → hit."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "reg", "prompt": "We ___ the samples to the customer last Tuesday.", "verb": "ship", "answers": ["shipped"], "it": "Abbiamo spedito i campioni al cliente martedì scorso.", "why": "Finished time (last Tuesday): past simple. ship → shipped (short vowel + one consonant: double the p).", "why_it": "Tempo concluso (last Tuesday): past simple. ship → shipped (vocale breve + una consonante: si raddoppia la p)." },
+    { "type": "gap_fill", "rule": "irreg", "prompt": "The supplier ___ us the new datasheet two days ago.", "verb": "send", "answers": ["sent"], "it": "Il fornitore ci ha inviato la nuova scheda tecnica due giorni fa.", "why": "\"Two days ago\": past simple. send is irregular: send → sent.", "why_it": "\"Two days ago\": past simple. send è irregolare: send → sent." },
+    { "type": "gap_fill", "rule": "did", "prompt": "The parts ___ the peel test yesterday.", "verb": "not pass", "answers": ["didn't pass", "did not pass"], "it": "I pezzi non hanno superato il peel test ieri.", "why": "Negative past simple: didn't + base verb (pass, not passed).", "why_it": "Negativa al past simple: didn't + verbo base (pass, non passed)." },
+    { "type": "gap_fill", "rule": "irreg", "prompt": "Last week we ___ the foam into 5,000 gaskets.", "verb": "cut", "answers": ["cut"], "it": "La settimana scorsa abbiamo tagliato la schiuma in 5.000 guarnizioni.", "why": "cut is irregular and does not change: cut → cut.", "why_it": "cut è irregolare e non cambia: cut → cut." },
+    { "type": "gap_fill", "rule": "reg", "prompt": "Last month the customer ___ the order because of the long lead time.", "verb": "cancel", "answers": ["cancelled", "canceled"], "it": "Il mese scorso il cliente ha annullato l'ordine a causa del lungo tempo di consegna.", "why": "Finished time (last month): past simple. British spelling cancelled, American canceled.", "why_it": "Tempo concluso (last month): past simple. Grafia britannica cancelled, americana canceled." },
+    { "type": "gap_fill", "rule": "irreg", "prompt": "At yesterday's meeting the engineer ___ some samples of the new liner.", "verb": "bring", "answers": ["brought"], "it": "Alla riunione di ieri l'ingegnere ha portato alcuni campioni del nuovo liner.", "why": "Finished time: past simple. bring is irregular: bring → brought.", "why_it": "Tempo concluso: past simple. bring è irregolare: bring → brought." },
+    { "type": "multiple_choice", "rule": "did", "prompt": "___ you receive the certificate last week?", "options": ["Did", "Have", "Do"], "answer": "Did", "it": "Hai ricevuto il certificato la settimana scorsa?", "why": "Question about a finished time (last week): Did + subject + base verb.", "why_it": "Domanda su un tempo concluso (last week): Did + soggetto + verbo base." },
+    { "type": "multiple_choice", "rule": "irreg", "prompt": "We ___ a new die-cutting machine in 2022.", "options": ["buyed", "bought", "brought"], "answer": "bought", "it": "Abbiamo comprato una nuova fustellatrice nel 2022.", "why": "buy is irregular: buy → bought. Do not confuse it with bring → brought.", "why_it": "buy è irregolare: buy → bought. Non confonderlo con bring → brought." },
+    { "type": "multiple_choice", "rule": "time", "prompt": "The customer's complaint arrived ___.", "options": ["since Monday", "three days ago", "yet"], "answer": "three days ago", "it": "Il reclamo del cliente è arrivato tre giorni fa.", "why": "With the past simple we use a finished time: three days ago. since and yet go with the present perfect.", "why_it": "Con il past simple si usa un tempo concluso: three days ago. since e yet vanno con il present perfect." },
+    { "type": "multiple_choice", "rule": "time", "prompt": "We ___ the price list in January.", "options": ["updated", "have updated", "update"], "answer": "updated", "it": "Abbiamo aggiornato il listino a gennaio.", "why": "\"In January\" is a finished time: past simple.", "why_it": "\"In January\" è un tempo concluso: past simple." },
+    { "type": "choose_form", "rule": "reg", "prompt": "After the humidity test the adhesive ___ off the panel.", "options": ["peeled", "pealed"], "answer": "peeled", "it": "Dopo il test di umidità l'adesivo si è staccato dal pannello.", "why": "peel is regular: peel → peeled (ee, like the base form).", "why_it": "peel è regolare: peel → peeled (ee, come nella forma base)." },
+    { "type": "choose_form", "rule": "did", "prompt": "Why didn't the operator ___ the liner before lamination?", "options": ["remove", "removed"], "answer": "remove", "it": "Perché l'operatore non ha rimosso il liner prima della laminazione?", "why": "After didn't, the base verb: remove.", "why_it": "Dopo didn't, il verbo base: remove." },
+    { "type": "correct_mistake", "rule": "irreg", "prompt": "We choosed the silicone adhesive for the high-temperature version.", "answers": ["We chose the silicone adhesive for the high-temperature version."], "it": "Abbiamo scelto l'adesivo siliconico per la versione alta temperatura.", "why": "choose is irregular: choose → chose → chosen.", "why_it": "choose è irregolare: choose → chose → chosen." },
+    { "type": "correct_mistake", "rule": "did", "prompt": "The customer didn't approved the first samples.", "answers": ["The customer didn't approve the first samples.", "The customer did not approve the first samples."], "it": "Il cliente non ha approvato i primi campioni.", "why": "After didn't the verb is in the base form: approve.", "why_it": "Dopo didn't il verbo è nella forma base: approve." },
+    { "type": "correct_mistake", "rule": "reg", "prompt": "The quality manager stoped the line to check the parts.", "answers": ["The quality manager stopped the line to check the parts."], "it": "Il responsabile qualità ha fermato la linea per controllare i pezzi.", "why": "stop: short vowel + one consonant, so the p doubles: stopped.", "why_it": "stop: vocale breve + una consonante, quindi la p raddoppia: stopped." },
+    { "type": "correct_mistake", "rule": "time", "prompt": "We have received your order yesterday.", "answers": ["We received your order yesterday."], "it": "Abbiamo ricevuto il vostro ordine ieri.", "why": "\"Yesterday\" is a finished time: past simple, not present perfect.", "why_it": "\"Yesterday\" è un tempo concluso: past simple, non present perfect." }
+  ]
+}

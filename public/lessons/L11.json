@@ -1,0 +1,88 @@
+{
+  "format": "grammarlab-lesson",
+  "version": 1,
+  "id": "L11",
+  "title": "Ability, permission and possibility",
+  "group": "Modals",
+  "rules": {
+    "ability": "can / can't / be able to for ability (will be able to, have been able to)",
+    "pastability": "could (general past ability) vs was able to / managed to (one specific success)",
+    "permission": "can / could / may for permission and polite requests",
+    "possibility": "may / might / could for possibility (not sure)"
+  },
+  "explanation": {
+    "summary": "Modal verbs (can, could, may, might) are followed by the base form without to and never take -s. Can has no future or perfect form, so we use be able to. For one specific success in the past we use was able to or managed to, not could.",
+    "rule": [
+      "Modal + base form, no to, no -s: She can cut 2,000 parts per hour (not she cans / can to cut). Questions and negatives without do: Can you...? We can't...",
+      "Can has no infinitive, -ing or participle: use be able to. We will be able to ship on Monday. We haven't been able to reach the supplier. I'd like to be able to...",
+      "Past ability: could = general ability (Our old press could cut 1 mm steel). One specific success = was able to / managed to (We were able to deliver on time despite the strike). In the negative both are fine: We couldn't / weren't able to find the cause.",
+      "Permission and requests: Can I...? (neutral), Could I / Could you...? (more polite), May I...? (formal). Answer: Yes, of course / Sure. Refuse: I'm afraid you can't.",
+      "Possibility (about 50% or less): may, might, could. The shipment may / might / could be late. Negative: may not / might not (not could not, which means impossible)."
+    ],
+    "why": [
+      "English modals come from old verbs that never had the -s or the infinitive, so they cannot be combined with will or have: be able to replaces them in those tenses.",
+      "Could says that the ability existed, not that the action happened. When you want to say that you actually did something difficult once, you need was able to / managed to (Italian: \"siamo riusciti a\").",
+      "May not and might not = maybe not. Couldn't = it is impossible. The difference matters in emails about delivery dates."
+    ],
+    "table": {
+      "caption": "Can and be able to in different tenses",
+      "headers": ["Tense", "Form", "Example"],
+      "rows": [
+        ["Present", "can / am able to", "We can laminate rolls up to 1,500 mm wide."],
+        ["Past (general)", "could", "Our old line could only slit 50 m rolls."],
+        ["Past (one success)", "was able to / managed to", "We were able to recover the delay."],
+        ["Future", "will be able to", "We'll be able to quote by Friday."],
+        ["Present perfect", "have been able to", "We haven't been able to contact them."]
+      ]
+    },
+    "examples": [
+      { "en": "Our rotary line can die-cut 3,000 parts per hour.", "it": "La nostra linea rotativa può fustellare 3.000 pezzi all'ora.", "note": "ability, present" },
+      { "en": "We'll be able to send the samples next week.", "it": "Riusciremo a inviare i campioni la settimana prossima.", "note": "future: be able to" },
+      { "en": "Despite the strike, we were able to deliver on time.", "it": "Nonostante lo sciopero, siamo riusciti a consegnare in tempo.", "note": "one specific success" },
+      { "en": "The old cutter could handle only thin films.", "it": "La vecchia taglierina poteva lavorare solo film sottili.", "note": "general past ability" },
+      { "en": "Could you send me the updated drawing, please?", "it": "Potrebbe inviarmi il disegno aggiornato, per favore?", "note": "polite request" },
+      { "en": "The adhesive may lose tack below −20 °C.", "it": "L'adesivo potrebbe perdere appiccicosità sotto i −20 °C.", "note": "possibility" },
+      { "en": "We haven't been able to reproduce the defect.", "it": "Non siamo riusciti a riprodurre il difetto.", "note": "present perfect: been able to" }
+    ],
+    "vocabulary": [
+      { "en": "tack", "it": "appiccicosità iniziale (tack)" },
+      { "en": "to manage to (do)", "it": "riuscire a (fare)" },
+      { "en": "to reproduce a defect", "it": "riprodurre un difetto" },
+      { "en": "rotary die-cutting", "it": "fustellatura rotativa" },
+      { "en": "to handle", "it": "lavorare, gestire (un materiale)" }
+    ],
+    "italian_mistakes": [
+      { "wrong": "We will can ship on Monday.", "right": "We will be able to ship on Monday.", "why": "Can has no future: will be able to." },
+      { "wrong": "Yesterday we could fix the machine after three hours.", "right": "Yesterday we were able to / managed to fix the machine after three hours.", "why": "One specific success in the past: was able to / managed to." },
+      { "wrong": "She can to speak German.", "right": "She can speak German.", "why": "No to after a modal." },
+      { "wrong": "Can you to send me the datasheet?", "right": "Can you send me the datasheet?", "why": "Modal + base form, without to." }
+    ],
+    "false_friends": [
+      { "word": "eventually", "looks_like_it": "eventualmente", "actually_means_it": "alla fine, finalmente", "note": "\"Eventualmente\" = if necessary / possibly." },
+      { "word": "possibly", "looks_like_it": "possibilmente (= se possibile)", "actually_means_it": "forse, può darsi", "note": "\"Possibilmente entro venerdì\" = if possible by Friday / ideally by Friday." }
+    ],
+    "exceptions": [
+      "With verbs of perception (see, hear, smell, understand) could is fine for a specific moment: I could see the bubbles under the film.",
+      "May I...? is formal; in everyday business English Can I / Could I...? are more common.",
+      "Might is a little less sure than may, but in practice they are often interchangeable."
+    ]
+  },
+  "exercises": [
+    { "type": "gap_fill", "rule": "ability", "prompt": "We ___ send the revised quote by Friday, I promise.", "verb": "be able to / send", "answers": ["will be able to", "'ll be able to"], "it": "Riusciremo a mandare l'offerta rivista entro venerdì, lo prometto.", "why": "Future ability: will be able to (can has no future).", "why_it": "Capacità futura: will be able to (can non ha il futuro)." },
+    { "type": "gap_fill", "rule": "ability", "prompt": "So far we ___ reach anyone at the supplier's office.", "verb": "not / be able to", "answers": ["haven't been able to", "have not been able to"], "it": "Finora non siamo riusciti a contattare nessuno all'ufficio del fornitore.", "why": "So far = present perfect, so have been able to (can has no participle).", "why_it": "So far = present perfect, quindi have been able to (can non ha il participio)." },
+    { "type": "gap_fill", "rule": "pastability", "prompt": "After two days of tests, the lab finally ___ find the cause of the delamination.", "verb": "manage to", "answers": ["managed to", "was able to"], "it": "Dopo due giorni di prove, il laboratorio è finalmente riuscito a trovare la causa della delaminazione.", "why": "One specific success in the past: managed to / was able to, not could.", "why_it": "Un singolo successo nel passato: managed to / was able to, non could." },
+    { "type": "gap_fill", "rule": "possibility", "prompt": "Take an umbrella to the plant visit: it ___ rain later.", "verb": "might", "answers": ["might", "may", "could"], "it": "Prendi un ombrello per la visita in stabilimento: potrebbe piovere più tardi.", "why": "Possibility, not certain: might / may / could + base form.", "why_it": "Possibilità non certa: might / may / could + forma base." },
+    { "type": "multiple_choice", "rule": "ability", "prompt": "Our new laminator ___ process rolls up to 1,600 mm wide.", "options": ["can", "cans", "can to"], "answer": "can", "it": "Il nostro nuovo laminatore può lavorare bobine larghe fino a 1.600 mm.", "why": "Modal + base form: no -s, no to.", "why_it": "Modale + forma base: niente -s, niente to." },
+    { "type": "multiple_choice", "rule": "pastability", "prompt": "When I was a student, I ___ read technical German quite well.", "options": ["could", "managed to", "was able"], "answer": "could", "it": "Quando ero studente, sapevo leggere abbastanza bene il tedesco tecnico.", "why": "General ability in the past: could.", "why_it": "Capacità generale nel passato: could." },
+    { "type": "multiple_choice", "rule": "permission", "prompt": "___ I ask you a question about the PPAP documents?", "options": ["May", "Must", "Will"], "answer": "May", "it": "Posso farle una domanda sui documenti PPAP?", "why": "Asking for permission politely: May I...? (or Can / Could I...?).", "why_it": "Chiedere il permesso in modo cortese: May I...? (o Can / Could I...?)." },
+    { "type": "multiple_choice", "rule": "possibility", "prompt": "I'm not sure, but the truck ___ arrive before noon.", "options": ["might not", "couldn't", "mustn't"], "answer": "might not", "it": "Non sono sicuro, ma il camion potrebbe non arrivare prima di mezzogiorno.", "why": "Negative possibility (maybe not): might not / may not. Couldn't = impossible.", "why_it": "Possibilità negativa (forse no): might not / may not. Couldn't = impossibile." },
+    { "type": "choose_form", "rule": "pastability", "prompt": "Last Monday the operators ___ finish the urgent order in one shift.", "options": ["were able to", "could"], "answer": "were able to", "it": "Lunedì scorso gli operatori sono riusciti a finire l'ordine urgente in un turno.", "why": "One specific achievement: were able to.", "why_it": "Un risultato specifico: were able to." },
+    { "type": "choose_form", "rule": "permission", "prompt": "___ you check the roll width before slitting, please?", "options": ["Could", "May"], "answer": "Could", "it": "Potresti controllare la larghezza della bobina prima del taglio, per favore?", "why": "Polite request to another person: Could you...? May is for asking permission (May I...?).", "why_it": "Richiesta cortese a un'altra persona: Could you...? May si usa per chiedere il permesso (May I...?)." },
+    { "type": "choose_form", "rule": "possibility", "prompt": "The higher temperature ___ explain the loss of adhesion.", "options": ["could", "can to"], "answer": "could", "it": "La temperatura più alta potrebbe spiegare la perdita di adesione.", "why": "Possible explanation: could + base form.", "why_it": "Spiegazione possibile: could + forma base." },
+    { "type": "correct_mistake", "rule": "ability", "prompt": "Next month we will can offer a shorter lead time.", "answers": ["Next month we will be able to offer a shorter lead time.", "Next month we'll be able to offer a shorter lead time."], "it": "Il mese prossimo potremo offrire un tempo di consegna più breve.", "why": "Can has no future form: will be able to.", "why_it": "Can non ha il futuro: will be able to." },
+    { "type": "correct_mistake", "rule": "permission", "prompt": "Can I to use your meeting room this afternoon?", "answers": ["Can I use your meeting room this afternoon?"], "it": "Posso usare la vostra sala riunioni oggi pomeriggio?", "why": "No to after a modal: Can I use...?", "why_it": "Niente to dopo un modale: Can I use...?" },
+    { "type": "correct_mistake", "rule": "pastability", "prompt": "In the end we could convince the customer to accept the new liner.", "answers": ["In the end we were able to convince the customer to accept the new liner.", "In the end we managed to convince the customer to accept the new liner."], "it": "Alla fine siamo riusciti a convincere il cliente ad accettare il nuovo liner.", "why": "A specific success: were able to / managed to.", "why_it": "Un successo specifico: were able to / managed to." },
+    { "type": "correct_mistake", "rule": "possibility", "prompt": "The supplier mights increase prices in January.", "answers": ["The supplier might increase prices in January.", "The supplier may increase prices in January."], "it": "Il fornitore potrebbe aumentare i prezzi a gennaio.", "why": "Modals never take -s: might increase.", "why_it": "I modali non prendono mai la -s: might increase." },
+    { "type": "gap_fill", "rule": "permission", "prompt": "Visitors ___ enter the clean room without a gown. I'm sorry, it's the rule.", "verb": "not / can", "answers": ["can't", "cannot", "can not", "may not"], "it": "I visitatori non possono entrare nella camera bianca senza camice. Mi dispiace, è la regola.", "why": "Refusing permission: can't / may not.", "why_it": "Negare il permesso: can't / may not." }
+  ]
+}
